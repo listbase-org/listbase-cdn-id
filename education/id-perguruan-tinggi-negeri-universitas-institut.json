@@ -1,0 +1,720 @@
+{
+  "id": "id-perguruan-tinggi-negeri-universitas-institut",
+  "name": "Daftar Perguruan Tinggi Negeri (Universitas, Institut, dan Akademi Komunitas) di Indonesia",
+  "title": "Daftar Perguruan Tinggi Negeri (Universitas, Institut, dan Akademi Komunitas) di Indonesia",
+  "description": "Daftar universitas negeri, institut negeri, dan akademi komunitas negeri di bawah Kemendiktisaintek beserta kode PT, singkatan, tahun berdiri, dan provinsi lokasi.",
+  "category": "education",
+  "source": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_negeri_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_negeri_di_Indonesia",
+  "updated": "2026-11",
+  "record_count": 83,
+  "columns": [
+    {
+      "key": "kode",
+      "label": "Kode",
+      "type": "number"
+    },
+    {
+      "key": "nama",
+      "label": "Nama",
+      "type": "string"
+    },
+    {
+      "key": "singkatan",
+      "label": "Singkatan",
+      "type": "string"
+    },
+    {
+      "key": "tahun_berdiri",
+      "label": "Tahun Berdiri",
+      "type": "number"
+    },
+    {
+      "key": "lokasi",
+      "label": "Lokasi",
+      "type": "string"
+    },
+    {
+      "key": "jenis",
+      "label": "Jenis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kode": "001001",
+      "nama": "Universitas Gadjah Mada",
+      "singkatan": "UGM",
+      "tahun_berdiri": 1949,
+      "lokasi": "Daerah Istimewa Yogyakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001002",
+      "nama": "Universitas Indonesia",
+      "singkatan": "UI",
+      "tahun_berdiri": 1950,
+      "lokasi": "DKI Jakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001003",
+      "nama": "Universitas Sumatera Utara",
+      "singkatan": "USU",
+      "tahun_berdiri": 1952,
+      "lokasi": "Sumatera Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001004",
+      "nama": "Universitas Airlangga",
+      "singkatan": "UNAIR",
+      "tahun_berdiri": 1954,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001005",
+      "nama": "Universitas Hasanuddin",
+      "singkatan": "UNHAS",
+      "tahun_berdiri": 1956,
+      "lokasi": "Sulawesi Selatan",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001006",
+      "nama": "Universitas Andalas",
+      "singkatan": "UNAND",
+      "tahun_berdiri": 1956,
+      "lokasi": "Sumatera Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001007",
+      "nama": "Universitas Padjadjaran",
+      "singkatan": "UNPAD",
+      "tahun_berdiri": 1957,
+      "lokasi": "Jawa Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001008",
+      "nama": "Universitas Diponegoro",
+      "singkatan": "UNDIP",
+      "tahun_berdiri": 1957,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001009",
+      "nama": "Universitas Sriwijaya",
+      "singkatan": "UNSRI",
+      "tahun_berdiri": 1960,
+      "lokasi": "Sumatera Selatan",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001010",
+      "nama": "Universitas Lambung Mangkurat",
+      "singkatan": "ULM",
+      "tahun_berdiri": 1958,
+      "lokasi": "Kalimantan Selatan",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001011",
+      "nama": "Universitas Syiah Kuala",
+      "singkatan": "USK",
+      "tahun_berdiri": 1961,
+      "lokasi": "Aceh",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001012",
+      "nama": "Universitas Sam Ratulangi",
+      "singkatan": "UNSRAT",
+      "tahun_berdiri": 1961,
+      "lokasi": "Sulawesi Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001013",
+      "nama": "Universitas Udayana",
+      "singkatan": "UNUD",
+      "tahun_berdiri": 1962,
+      "lokasi": "Bali",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001014",
+      "nama": "Universitas Nusa Cendana",
+      "singkatan": "UNDANA",
+      "tahun_berdiri": 1962,
+      "lokasi": "Nusa Tenggara Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001015",
+      "nama": "Universitas Mulawarman",
+      "singkatan": "UNMUL",
+      "tahun_berdiri": 1962,
+      "lokasi": "Kalimantan Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001016",
+      "nama": "Universitas Mataram",
+      "singkatan": "UNRAM",
+      "tahun_berdiri": 1962,
+      "lokasi": "Nusa Tenggara Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001017",
+      "nama": "Universitas Riau",
+      "singkatan": "UNRI",
+      "tahun_berdiri": 1962,
+      "lokasi": "Riau",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001018",
+      "nama": "Universitas Cenderawasih",
+      "singkatan": "UNCEN",
+      "tahun_berdiri": 1962,
+      "lokasi": "Papua",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001019",
+      "nama": "Universitas Brawijaya",
+      "singkatan": "UB",
+      "tahun_berdiri": 1963,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001020",
+      "nama": "Universitas Jambi",
+      "singkatan": "UNJA",
+      "tahun_berdiri": 1963,
+      "lokasi": "Jambi",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001021",
+      "nama": "Universitas Pattimura",
+      "singkatan": "UNPATTI",
+      "tahun_berdiri": 1955,
+      "lokasi": "Maluku",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001022",
+      "nama": "Universitas Tanjungpura",
+      "singkatan": "UNTAN",
+      "tahun_berdiri": 1959,
+      "lokasi": "Kalimantan Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001023",
+      "nama": "Universitas Jenderal Soedirman",
+      "singkatan": "UNSOED",
+      "tahun_berdiri": 1963,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001024",
+      "nama": "Universitas Palangka Raya",
+      "singkatan": "UPR",
+      "tahun_berdiri": 1963,
+      "lokasi": "Kalimantan Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001025",
+      "nama": "Universitas Jember",
+      "singkatan": "UNEJ",
+      "tahun_berdiri": 1964,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001026",
+      "nama": "Universitas Lampung",
+      "singkatan": "UNILA",
+      "tahun_berdiri": 1965,
+      "lokasi": "Lampung",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001027",
+      "nama": "Universitas Sebelas Maret",
+      "singkatan": "UNS",
+      "tahun_berdiri": 1976,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001028",
+      "nama": "Universitas Tadulako",
+      "singkatan": "UNTAD",
+      "tahun_berdiri": 1981,
+      "lokasi": "Sulawesi Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001029",
+      "nama": "Universitas Halu Oleo",
+      "singkatan": "UHO",
+      "tahun_berdiri": 1981,
+      "lokasi": "Sulawesi Tenggara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001030",
+      "nama": "Universitas Bengkulu",
+      "singkatan": "UNIB",
+      "tahun_berdiri": 1982,
+      "lokasi": "Bengkulu",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001031",
+      "nama": "Universitas Terbuka",
+      "singkatan": "UT",
+      "tahun_berdiri": 1984,
+      "lokasi": "Banten",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001032",
+      "nama": "Universitas Negeri Padang",
+      "singkatan": "UNP",
+      "tahun_berdiri": 1954,
+      "lokasi": "Sumatera Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001033",
+      "nama": "Universitas Negeri Malang",
+      "singkatan": "UM",
+      "tahun_berdiri": 1954,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001034",
+      "nama": "Universitas Pendidikan Indonesia",
+      "singkatan": "UPI",
+      "tahun_berdiri": 1954,
+      "lokasi": "Jawa Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001035",
+      "nama": "Universitas Negeri Manado",
+      "singkatan": "UNIMA",
+      "tahun_berdiri": 1955,
+      "lokasi": "Sulawesi Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001036",
+      "nama": "Universitas Negeri Makassar",
+      "singkatan": "UNM",
+      "tahun_berdiri": 1961,
+      "lokasi": "Sulawesi Selatan",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001037",
+      "nama": "Universitas Negeri Jakarta",
+      "singkatan": "UNJ",
+      "tahun_berdiri": 1964,
+      "lokasi": "DKI Jakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001038",
+      "nama": "Universitas Negeri Yogyakarta",
+      "singkatan": "UNY",
+      "tahun_berdiri": 1964,
+      "lokasi": "Daerah Istimewa Yogyakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001039",
+      "nama": "Universitas Negeri Surabaya",
+      "singkatan": "UNESA",
+      "tahun_berdiri": 1964,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001040",
+      "nama": "Universitas Negeri Medan",
+      "singkatan": "UNIMED",
+      "tahun_berdiri": 1963,
+      "lokasi": "Sumatera Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001041",
+      "nama": "Universitas Negeri Semarang",
+      "singkatan": "UNNES",
+      "tahun_berdiri": 1965,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001042",
+      "nama": "Universitas Sultan Ageng Tirtayasa",
+      "singkatan": "UNTIRTA",
+      "tahun_berdiri": 1981,
+      "lokasi": "Banten",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001043",
+      "nama": "Universitas Trunojoyo Madura",
+      "singkatan": "UTM",
+      "tahun_berdiri": 1981,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001044",
+      "nama": "Universitas Khairun",
+      "singkatan": "UNKHAIR",
+      "tahun_berdiri": 1964,
+      "lokasi": "Maluku Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001045",
+      "nama": "Universitas Papua",
+      "singkatan": "UNIPA",
+      "tahun_berdiri": 2000,
+      "lokasi": "Papua Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001046",
+      "nama": "Universitas Malikussaleh",
+      "singkatan": "UNIMAL",
+      "tahun_berdiri": 1969,
+      "lokasi": "Aceh",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001047",
+      "nama": "Universitas Negeri Gorontalo",
+      "singkatan": "UNG",
+      "tahun_berdiri": 1963,
+      "lokasi": "Gorontalo",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001048",
+      "nama": "Universitas Pendidikan Ganesha",
+      "singkatan": "UNDIKSHA",
+      "tahun_berdiri": 2001,
+      "lokasi": "Bali",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001049",
+      "nama": "Universitas Bangka Belitung",
+      "singkatan": "UBB",
+      "tahun_berdiri": 2006,
+      "lokasi": "Bangka Belitung",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001050",
+      "nama": "Universitas Borneo Tarakan",
+      "singkatan": "UBT",
+      "tahun_berdiri": 1999,
+      "lokasi": "Kalimantan Utara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001051",
+      "nama": "Universitas Musamus Merauke",
+      "singkatan": "UNMUS",
+      "tahun_berdiri": 2006,
+      "lokasi": "Papua Selatan",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001052",
+      "nama": "Universitas Maritim Raja Ali Haji",
+      "singkatan": "UMRAH",
+      "tahun_berdiri": 2007,
+      "lokasi": "Kepulauan Riau",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001053",
+      "nama": "Universitas Samudra",
+      "singkatan": "UNSAM",
+      "tahun_berdiri": 1972,
+      "lokasi": "Aceh",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001054",
+      "nama": "Universitas Sulawesi Barat",
+      "singkatan": "UNSULBAR",
+      "tahun_berdiri": 2007,
+      "lokasi": "Sulawesi Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001055",
+      "nama": "Universitas Sembilanbelas November",
+      "singkatan": "USN",
+      "tahun_berdiri": 1984,
+      "lokasi": "Sulawesi Tenggara",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001056",
+      "nama": "Universitas Tidar",
+      "singkatan": "UNTIDAR",
+      "tahun_berdiri": 1979,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001057",
+      "nama": "Universitas Siliwangi",
+      "singkatan": "UNSIL",
+      "tahun_berdiri": 1980,
+      "lokasi": "Jawa Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001058",
+      "nama": "Universitas Teuku Umar",
+      "singkatan": "UTU",
+      "tahun_berdiri": 2006,
+      "lokasi": "Aceh",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001059",
+      "nama": "Universitas Pembangunan Nasional \"Veteran\" Jawa Timur",
+      "singkatan": "UPNVJT",
+      "tahun_berdiri": 1959,
+      "lokasi": "Jawa Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001060",
+      "nama": "Universitas Timor",
+      "singkatan": "UNIMOR",
+      "tahun_berdiri": 2000,
+      "lokasi": "Nusa Tenggara Timur",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001061",
+      "nama": "Universitas Pembangunan Nasional \"Veteran\" Jakarta",
+      "singkatan": "UPNVJ",
+      "tahun_berdiri": 1958,
+      "lokasi": "DKI Jakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001062",
+      "nama": "Universitas Pembangunan Nasional \"Veteran\" Yogyakarta",
+      "singkatan": "UPNVYK",
+      "tahun_berdiri": 1958,
+      "lokasi": "Daerah Istimewa Yogyakarta",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "001063",
+      "nama": "Universitas Singaperbangsa Karawang",
+      "singkatan": "UNSIKA",
+      "tahun_berdiri": 1982,
+      "lokasi": "Jawa Barat",
+      "jenis": "Universitas"
+    },
+    {
+      "kode": "002001",
+      "nama": "Institut Teknologi Bandung",
+      "singkatan": "ITB",
+      "tahun_berdiri": 1920,
+      "lokasi": "Jawa Barat",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002002",
+      "nama": "Institut Teknologi Sepuluh Nopember",
+      "singkatan": "ITS",
+      "tahun_berdiri": 1957,
+      "lokasi": "Jawa Timur",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002003",
+      "nama": "Institut Pertanian Bogor",
+      "singkatan": "IPB",
+      "tahun_berdiri": 1963,
+      "lokasi": "Jawa Barat",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002005",
+      "nama": "Institut Seni Indonesia Yogyakarta",
+      "singkatan": "ISI Yogyakarta",
+      "tahun_berdiri": 1984,
+      "lokasi": "Daerah Istimewa Yogyakarta",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002007",
+      "nama": "Institut Seni Indonesia Bali",
+      "singkatan": "ISI Bali",
+      "tahun_berdiri": 1967,
+      "lokasi": "Bali",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002008",
+      "nama": "Institut Seni Indonesia Surakarta",
+      "singkatan": "ISI Surakarta",
+      "tahun_berdiri": 1964,
+      "lokasi": "Jawa Tengah",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002009",
+      "nama": "Institut Seni Indonesia Padang Panjang",
+      "singkatan": "ISI Padang Panjang",
+      "tahun_berdiri": 1965,
+      "lokasi": "Sumatera Barat",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002010",
+      "nama": "Institut Seni Budaya Indonesia Bandung",
+      "singkatan": "ISBI Bandung",
+      "tahun_berdiri": 1968,
+      "lokasi": "Jawa Barat",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002011",
+      "nama": "Institut Seni Budaya Indonesia Aceh",
+      "singkatan": "ISBI Aceh",
+      "tahun_berdiri": 2014,
+      "lokasi": "Aceh",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002012",
+      "nama": "Institut Seni Budaya Indonesia Tanah Papua",
+      "singkatan": "ISBI Tanah Papua",
+      "tahun_berdiri": 2014,
+      "lokasi": "Papua",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002013",
+      "nama": "Institut Teknologi Kalimantan",
+      "singkatan": "ITK",
+      "tahun_berdiri": 2014,
+      "lokasi": "Kalimantan Timur",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002014",
+      "nama": "Institut Teknologi Sumatera",
+      "singkatan": "ITERA",
+      "tahun_berdiri": 2012,
+      "lokasi": "Lampung",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002015",
+      "nama": "Institut Teknologi Bacharuddin Jusuf Habibie",
+      "singkatan": "ITH",
+      "tahun_berdiri": 2014,
+      "lokasi": "Sulawesi Selatan",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002016",
+      "nama": "Institut Seni Budaya Indonesia Kalimantan Timur",
+      "singkatan": "ISBI Kaltim",
+      "tahun_berdiri": 2025,
+      "lokasi": "Kalimantan Timur",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "002017",
+      "nama": "Institut Seni Budaya Indonesia Sulawesi Selatan",
+      "singkatan": "ISBI Sulsel",
+      "tahun_berdiri": 2025,
+      "lokasi": "Sulawesi Selatan",
+      "jenis": "Institut"
+    },
+    {
+      "kode": "006001",
+      "nama": "Akademi Komunitas Negeri Pacitan",
+      "singkatan": "AKN Pacitan",
+      "tahun_berdiri": 2013,
+      "lokasi": "Jawa Timur",
+      "jenis": "Akademi Komunitas"
+    },
+    {
+      "kode": "006002",
+      "nama": "Akademi Komunitas Negeri Putra Sang Fajar Blitar",
+      "singkatan": "AKB",
+      "tahun_berdiri": 2014,
+      "lokasi": "Jawa Timur",
+      "jenis": "Akademi Komunitas"
+    },
+    {
+      "kode": "006003",
+      "nama": "Akademi Komunitas Negeri Aceh Barat",
+      "singkatan": "AKN Aceh Barat",
+      "tahun_berdiri": 2014,
+      "lokasi": "Aceh",
+      "jenis": "Akademi Komunitas"
+    },
+    {
+      "kode": "006004",
+      "nama": "Akademi Komunitas Negeri Rejang Lebong",
+      "singkatan": "AKREL",
+      "tahun_berdiri": 2018,
+      "lokasi": "Bengkulu",
+      "jenis": "Akademi Komunitas"
+    },
+    {
+      "kode": "006005",
+      "nama": "Akademi Komunitas Negeri Seni dan Budaya Yogyakarta",
+      "singkatan": "AKNSB Yogyakarta",
+      "tahun_berdiri": 2020,
+      "lokasi": "Daerah Istimewa Yogyakarta",
+      "jenis": "Akademi Komunitas"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Perguruan Tinggi Negeri (Universitas, Institut, dan Akademi Komunitas) di Indonesia - Free Download",
+    "description": "Daftar universitas negeri, institut negeri, dan akademi komunitas negeri di bawah Kemendiktisaintek beserta kode PT, singkatan, tahun berdiri, dan provinsi lokasi. Contains 83 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Perguruan Tinggi Negeri (Universitas, Institut, dan Akademi Komunitas) di Indonesia | ListBase",
+    "seo_description": "Download Daftar Perguruan Tinggi Negeri (Universitas, Institut, dan Akademi Komunitas) di Indonesia — 83 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 83 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_negeri_di_Indonesia"
+    ]
+  }
+}
