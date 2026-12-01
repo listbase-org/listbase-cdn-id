@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-01T02:13:57.919Z",
-  "total_datasets": 683,
-  "total_records": 662972,
+  "generated": "2026-12-01T02:14:06.488Z",
+  "total_datasets": 684,
+  "total_records": 663260,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1519,6 +1519,33 @@
         "xlsx": {
           "name": "id-penerbit_ID.xlsx",
           "size": 60532
+        }
+      }
+    },
+    {
+      "id": "id-sinetron-menurut-jumlah-episode",
+      "name": "Daftar Sinetron dan Serial Televisi Indonesia Menurut Jumlah Episode",
+      "category": "entertainment",
+      "record_count": 288,
+      "columns": [
+        "judul",
+        "stasiun_tv",
+        "jumlah_episode",
+        "jumlah_musim",
+        "rumah_produksi",
+        "episode_perdana"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_serial_televisi_Indonesia_menurut_jumlah_episode",
+      "updated": "2026-12",
+      "size": 64989,
+      "files": {
+        "csv": {
+          "name": "id-sinetron-menurut-jumlah-episode_ID.csv",
+          "size": 21458
+        },
+        "xlsx": {
+          "name": "id-sinetron-menurut-jumlah-episode_ID.xlsx",
+          "size": 19987
         }
       }
     },
