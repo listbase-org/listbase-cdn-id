@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-11-30T02:16:01.089Z",
-  "total_datasets": 681,
-  "total_records": 662760,
+  "generated": "2026-12-01T02:13:48.209Z",
+  "total_datasets": 682,
+  "total_records": 662943,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1387,6 +1387,34 @@
         "xlsx": {
           "name": "id-film-indonesia-2025_ID.xlsx",
           "size": 30567
+        }
+      }
+    },
+    {
+      "id": "id-film-indonesia-2026",
+      "name": "Daftar Film Indonesia Tahun 2026",
+      "category": "entertainment",
+      "record_count": 183,
+      "columns": [
+        "tanggal_tayang",
+        "judul",
+        "sutradara",
+        "pemeran",
+        "genre",
+        "produksi",
+        "penonton"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_film_Indonesia_tahun_2026",
+      "updated": "2026-12",
+      "size": 53543,
+      "files": {
+        "csv": {
+          "name": "id-film-indonesia-2026_ID.csv",
+          "size": 25315
+        },
+        "xlsx": {
+          "name": "id-film-indonesia-2026_ID.xlsx",
+          "size": 22641
         }
       }
     },
