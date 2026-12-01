@@ -1,0 +1,186 @@
+{
+  "id": "id-pengadilan-tinggi-agama",
+  "name": "Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia",
+  "title": "Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia",
+  "description": "Daftar pengadilan tingkat banding di lingkungan peradilan agama di Indonesia (Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Aceh) beserta wilayah yurisdiksi dan situs resminya.",
+  "category": "law",
+  "source": "https://id.wikipedia.org/wiki/Pengadilan_Tinggi_Agama",
+  "source_url": "https://id.wikipedia.org/wiki/Pengadilan_Tinggi_Agama",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "nama_pengadilan",
+      "label": "Nama Pengadilan",
+      "type": "string"
+    },
+    {
+      "key": "yurisdiksi",
+      "label": "Yurisdiksi",
+      "type": "string"
+    },
+    {
+      "key": "situs_resmi",
+      "label": "Situs Resmi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama_pengadilan": "Mahkamah Syar'iyah Provinsi Aceh",
+      "yurisdiksi": "Provinsi Aceh",
+      "situs_resmi": "http://www.ms-aceh.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sumatera Utara",
+      "yurisdiksi": "Provinsi Sumatera Utara",
+      "situs_resmi": "http://www.pta-medan.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sumatera Barat",
+      "yurisdiksi": "Provinsi Sumatera Barat",
+      "situs_resmi": "http://www.pta-padang.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Riau",
+      "yurisdiksi": "Provinsi Riau · Provinsi Kepulauan Riau",
+      "situs_resmi": "http://www.pta-pekanbaru.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Jambi",
+      "yurisdiksi": "Provinsi Jambi",
+      "situs_resmi": "http://www.pta-jambi.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sumatera Selatan",
+      "yurisdiksi": "Provinsi Sumatera Selatan",
+      "situs_resmi": "http://www.pta-palembang.net/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Kepulauan Bangka Belitung",
+      "yurisdiksi": "Provinsi Bangka Belitung",
+      "situs_resmi": "http://www.pta-babel.net/ Diarsipkan 2014-03-02 di Wayback Machine"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Bengkulu",
+      "yurisdiksi": "Provinsi Bengkulu",
+      "situs_resmi": "http://www.pta-bengkulu.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Lampung",
+      "yurisdiksi": "Provinsi Lampung",
+      "situs_resmi": "http://www.pta-bandarlampung.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Banten",
+      "yurisdiksi": "Provinsi Banten",
+      "situs_resmi": "http://www.pta-banten.go.id/ Diarsipkan 2014-03-18 di Wayback Machine"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama DKI Jakarta",
+      "yurisdiksi": "Provinsi DKI Jakarta",
+      "situs_resmi": "http://www.pta-jakarta.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Jawa Barat",
+      "yurisdiksi": "Provinsi Jawa Barat",
+      "situs_resmi": "http://www.pta-bandung.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Jawa Tengah",
+      "yurisdiksi": "Provinsi Jawa Tengah",
+      "situs_resmi": "http://www.pta-semarang.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama DI. Yogyakarta",
+      "yurisdiksi": "Provinsi Daerah Istimewa Yogyakarta",
+      "situs_resmi": "http://www.pta-yogyakarta.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Jawa Timur",
+      "yurisdiksi": "Provinsi Jawa Timur",
+      "situs_resmi": "http://www.pta-surabaya.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Kalimantan Selatan",
+      "yurisdiksi": "Provinsi Kalimantan Selatan",
+      "situs_resmi": "http://www.pta-banjarmasin.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Kalimantan Tengah",
+      "yurisdiksi": "Provinsi Kalimantan Tengah",
+      "situs_resmi": "http://www.pta-palangkaraya.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Kalimantan Barat",
+      "yurisdiksi": "Provinsi Kalimantan Barat",
+      "situs_resmi": "http://www.pta-pontianak.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Kalimantan Timur",
+      "yurisdiksi": "Provinsi Kalimantan Timur · Provinsi Kalimantan Utara",
+      "situs_resmi": "http://www.pta-samarinda.net/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sulawesi Selatan",
+      "yurisdiksi": "Provinsi Sulawesi Selatan · Provinsi Sulawesi Barat",
+      "situs_resmi": "http://www.pta-makassarkota.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sulawesi Tengah",
+      "yurisdiksi": "Provinsi Sulawesi Tengah",
+      "situs_resmi": "http://www.pta-palu.net/ Diarsipkan 2014-01-04 di Wayback Machine"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sulawesi Tenggara",
+      "yurisdiksi": "Provinsi Sulawesi Tenggara",
+      "situs_resmi": "http://www.ptakendari.net/ Diarsipkan 2011-01-08 di Wayback Machine"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Sulawesi Utara",
+      "yurisdiksi": "Provinsi Sulawesi Utara",
+      "situs_resmi": "http://www.pta-manado.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Gorontalo",
+      "yurisdiksi": "Provinsi Gorontalo",
+      "situs_resmi": "http://www.pta-gorontalo.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Nusa Tenggara Barat",
+      "yurisdiksi": "Provinsi Nusa Tenggara Barat · Provinsi Bali",
+      "situs_resmi": "http://www.pta-mataram.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Nusa Tenggara Timur",
+      "yurisdiksi": "Provinsi Nusa Tenggara Timur",
+      "situs_resmi": "http://www.pta-kupang.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Maluku",
+      "yurisdiksi": "Provinsi Maluku",
+      "situs_resmi": "http://www.pta-ambon.go.id/"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Maluku Utara",
+      "yurisdiksi": "Provinsi Maluku Utara",
+      "situs_resmi": "http://www.ptamalut.net Diarsipkan 2014-12-18 di Wayback Machine"
+    },
+    {
+      "nama_pengadilan": "Pengadilan Tinggi Agama Papua",
+      "yurisdiksi": "Provinsi Papua · Provinsi Papua Barat",
+      "situs_resmi": "http://www.pta-jayapura.go.id/"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia - Free Download",
+    "description": "Daftar pengadilan tingkat banding di lingkungan peradilan agama di Indonesia (Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Aceh) beserta wilayah yurisdiksi dan situs resminya. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia | ListBase",
+    "seo_description": "Download Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Pengadilan_Tinggi_Agama"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-01T02:13:48.209Z",
-  "total_datasets": 682,
-  "total_records": 662943,
+  "generated": "2026-12-01T02:13:57.919Z",
+  "total_datasets": 683,
+  "total_records": 662972,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -7952,6 +7952,30 @@
         "xlsx": {
           "name": "id-menteri-hukum_ID.xlsx",
           "size": 9905
+        }
+      }
+    },
+    {
+      "id": "id-pengadilan-tinggi-agama",
+      "name": "Daftar Pengadilan Tinggi Agama dan Mahkamah Syar'iyah Provinsi di Indonesia",
+      "category": "law",
+      "record_count": 29,
+      "columns": [
+        "nama_pengadilan",
+        "yurisdiksi",
+        "situs_resmi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Pengadilan_Tinggi_Agama",
+      "updated": "2026-12",
+      "size": 7282,
+      "files": {
+        "csv": {
+          "name": "id-pengadilan-tinggi-agama_ID.csv",
+          "size": 3158
+        },
+        "xlsx": {
+          "name": "id-pengadilan-tinggi-agama_ID.xlsx",
+          "size": 7855
         }
       }
     },
