@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-01T02:14:06.488Z",
-  "total_datasets": 684,
-  "total_records": 663260,
+  "generated": "2026-12-02T02:22:17.034Z",
+  "total_datasets": 685,
+  "total_records": 663389,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -8212,6 +8212,33 @@
         "xlsx": {
           "name": "id-artis-billboard_ID.xlsx",
           "size": 8956
+        }
+      }
+    },
+    {
+      "id": "id-finalis-dangdut-academy",
+      "name": "Finalis D'Academy (Dangdut Academy) Musim 1–7",
+      "category": "music",
+      "record_count": 129,
+      "columns": [
+        "musim",
+        "tahun",
+        "peringkat",
+        "peserta",
+        "asal_kota",
+        "provinsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Dangdut_Academy",
+      "updated": "2026-12",
+      "size": 25065,
+      "files": {
+        "csv": {
+          "name": "id-finalis-dangdut-academy_ID.csv",
+          "size": 8071
+        },
+        "xlsx": {
+          "name": "id-finalis-dangdut-academy_ID.xlsx",
+          "size": 12121
         }
       }
     },
