@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-02T02:22:17.034Z",
-  "total_datasets": 685,
-  "total_records": 663389,
+  "generated": "2026-12-02T02:22:26.217Z",
+  "total_datasets": 686,
+  "total_records": 663446,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -16457,6 +16457,33 @@
         "xlsx": {
           "name": "id-klub-sepak-bola_ID.xlsx",
           "size": 59421
+        }
+      }
+    },
+    {
+      "id": "id-medali-sea-games-2025-per-cabang",
+      "name": "Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga",
+      "category": "sports",
+      "record_count": 57,
+      "columns": [
+        "cabang_olahraga",
+        "emas",
+        "perak",
+        "perunggu",
+        "total",
+        "peringkat_indonesia"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Indonesia_pada_Pesta_Olahraga_Asia_Tenggara_2025",
+      "updated": "2026-12",
+      "size": 11072,
+      "files": {
+        "csv": {
+          "name": "id-medali-sea-games-2025-per-cabang_ID.csv",
+          "size": 1918
+        },
+        "xlsx": {
+          "name": "id-medali-sea-games-2025-per-cabang_ID.xlsx",
+          "size": 8607
         }
       }
     },

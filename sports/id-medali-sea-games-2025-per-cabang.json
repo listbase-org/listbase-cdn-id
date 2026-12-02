@@ -1,0 +1,512 @@
+{
+  "id": "id-medali-sea-games-2025-per-cabang",
+  "name": "Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga",
+  "title": "Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga",
+  "description": "Jumlah medali emas, perak, dan perunggu yang diraih kontingen Indonesia pada Pesta Olahraga Asia Tenggara (SEA Games) 2025 di Thailand menurut cabang olahraga, beserta peringkat Indonesia di tiap cabang.",
+  "category": "sports",
+  "source": "https://id.wikipedia.org/wiki/Indonesia_pada_Pesta_Olahraga_Asia_Tenggara_2025",
+  "source_url": "https://id.wikipedia.org/wiki/Indonesia_pada_Pesta_Olahraga_Asia_Tenggara_2025",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "cabang_olahraga",
+      "label": "Cabang Olahraga",
+      "type": "string"
+    },
+    {
+      "key": "emas",
+      "label": "Emas",
+      "type": "number"
+    },
+    {
+      "key": "perak",
+      "label": "Perak",
+      "type": "number"
+    },
+    {
+      "key": "perunggu",
+      "label": "Perunggu",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    },
+    {
+      "key": "peringkat_indonesia",
+      "label": "Peringkat Indonesia",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "cabang_olahraga": "Atletik",
+      "emas": 9,
+      "perak": 5,
+      "perunggu": 6,
+      "total": 20,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Menembak",
+      "emas": 6,
+      "perak": 9,
+      "perunggu": 8,
+      "total": 23,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Panahan",
+      "emas": 6,
+      "perak": 0,
+      "perunggu": 2,
+      "total": 8,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Wushu",
+      "emas": 5,
+      "perak": 3,
+      "perunggu": 1,
+      "total": 9,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Panjat tebing",
+      "emas": 4,
+      "perak": 3,
+      "perunggu": 1,
+      "total": 8,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Judo",
+      "emas": 4,
+      "perak": 2,
+      "perunggu": 1,
+      "total": 7,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Perahu naga",
+      "emas": 4,
+      "perak": 2,
+      "perunggu": 0,
+      "total": 6,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Pencak silat",
+      "emas": 4,
+      "perak": 1,
+      "perunggu": 7,
+      "total": 12,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Balap sepeda",
+      "emas": 3,
+      "perak": 4,
+      "perunggu": 4,
+      "total": 11,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Angkat besi",
+      "emas": 3,
+      "perak": 4,
+      "perunggu": 1,
+      "total": 8,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Renang",
+      "emas": 3,
+      "perak": 3,
+      "perunggu": 5,
+      "total": 11,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Bulu tangkis",
+      "emas": 3,
+      "perak": 3,
+      "perunggu": 4,
+      "total": 10,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Dayung",
+      "emas": 3,
+      "perak": 3,
+      "perunggu": 1,
+      "total": 7,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Tenis",
+      "emas": 3,
+      "perak": 0,
+      "perunggu": 6,
+      "total": 9,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Akuatlon",
+      "emas": 3,
+      "perak": 0,
+      "perunggu": 0,
+      "total": 3,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Kano",
+      "emas": 2,
+      "perak": 5,
+      "perunggu": 6,
+      "total": 13,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Karate",
+      "emas": 2,
+      "perak": 4,
+      "perunggu": 3,
+      "total": 9,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Taekwondo",
+      "emas": 2,
+      "perak": 2,
+      "perunggu": 6,
+      "total": 10,
+      "peringkat_indonesia": 4
+    },
+    {
+      "cabang_olahraga": "Berkuda",
+      "emas": 2,
+      "perak": 2,
+      "perunggu": 2,
+      "total": 6,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Triatlon",
+      "emas": 2,
+      "perak": 2,
+      "perunggu": 1,
+      "total": 5,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Duatlon",
+      "emas": 2,
+      "perak": 1,
+      "perunggu": 0,
+      "total": 3,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Gulat",
+      "emas": 1,
+      "perak": 6,
+      "perunggu": 3,
+      "total": 10,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Tinju",
+      "emas": 1,
+      "perak": 4,
+      "perunggu": 4,
+      "total": 9,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Kabaddi",
+      "emas": 1,
+      "perak": 4,
+      "perunggu": 1,
+      "total": 6,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Pentatlon modern",
+      "emas": 1,
+      "perak": 4,
+      "perunggu": 1,
+      "total": 6,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Pétanque",
+      "emas": 1,
+      "perak": 2,
+      "perunggu": 3,
+      "total": 6,
+      "peringkat_indonesia": 4
+    },
+    {
+      "cabang_olahraga": "Catur",
+      "emas": 1,
+      "perak": 2,
+      "perunggu": 4,
+      "total": 7,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Senam",
+      "emas": 1,
+      "perak": 2,
+      "perunggu": 1,
+      "total": 4,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Ski air",
+      "emas": 1,
+      "perak": 2,
+      "perunggu": 0,
+      "total": 3,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Kickboxing",
+      "emas": 1,
+      "perak": 1,
+      "perunggu": 4,
+      "total": 6,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Futsal",
+      "emas": 1,
+      "perak": 1,
+      "perunggu": 0,
+      "total": 2,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Seluncur papan",
+      "emas": 1,
+      "perak": 1,
+      "perunggu": 0,
+      "total": 2,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Hoki dalam ruangan",
+      "emas": 1,
+      "perak": 0,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Jetski",
+      "emas": 1,
+      "perak": 0,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Bola basket 3x3",
+      "emas": 1,
+      "perak": 0,
+      "perunggu": 0,
+      "total": 1,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Bola voli pantai",
+      "emas": 1,
+      "perak": 0,
+      "perunggu": 0,
+      "total": 1,
+      "peringkat_indonesia": 1
+    },
+    {
+      "cabang_olahraga": "Hoki es",
+      "emas": 1,
+      "perak": 0,
+      "perunggu": 0,
+      "total": 1,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Woodball",
+      "emas": 0,
+      "perak": 4,
+      "perunggu": 2,
+      "total": 6,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Seluncur cepat lintasan pendek",
+      "emas": 0,
+      "perak": 3,
+      "perunggu": 3,
+      "total": 6,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Teqball",
+      "emas": 0,
+      "perak": 3,
+      "perunggu": 2,
+      "total": 5,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Biliar dan snoker",
+      "emas": 0,
+      "perak": 2,
+      "perunggu": 3,
+      "total": 5,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Boling",
+      "emas": 0,
+      "perak": 2,
+      "perunggu": 2,
+      "total": 4,
+      "peringkat_indonesia": 6
+    },
+    {
+      "cabang_olahraga": "Olahraga elektronik",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 4,
+      "total": 5,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Muay Thai",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 4,
+      "total": 5,
+      "peringkat_indonesia": 6
+    },
+    {
+      "cabang_olahraga": "Sepak takraw",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 4,
+      "total": 5,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Kriket",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 4
+    },
+    {
+      "cabang_olahraga": "Golf",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Hoki5s",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Bola voli",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Polo air",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 1,
+      "total": 2,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Bisbol5",
+      "emas": 0,
+      "perak": 1,
+      "perunggu": 0,
+      "total": 1,
+      "peringkat_indonesia": 2
+    },
+    {
+      "cabang_olahraga": "Renang indah",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 2,
+      "total": 2,
+      "peringkat_indonesia": 4
+    },
+    {
+      "cabang_olahraga": "Squash",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 2,
+      "total": 2,
+      "peringkat_indonesia": 4
+    },
+    {
+      "cabang_olahraga": "Ju-jitsu",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 2,
+      "total": 2,
+      "peringkat_indonesia": 6
+    },
+    {
+      "cabang_olahraga": "Bisbol",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 1,
+      "total": 1,
+      "peringkat_indonesia": 3
+    },
+    {
+      "cabang_olahraga": "Loncat indah",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 1,
+      "total": 1,
+      "peringkat_indonesia": 5
+    },
+    {
+      "cabang_olahraga": "Bola tangan",
+      "emas": 0,
+      "perak": 0,
+      "perunggu": 1,
+      "total": 1,
+      "peringkat_indonesia": 4
+    }
+  ],
+  "meta": {
+    "title": "Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga - Free Download",
+    "description": "Jumlah medali emas, perak, dan perunggu yang diraih kontingen Indonesia pada Pesta Olahraga Asia Tenggara (SEA Games) 2025 di Thailand menurut cabang olahraga, beserta peringkat Indonesia di tiap cabang. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga | ListBase",
+    "seo_description": "Download Perolehan Medali Indonesia di SEA Games 2025 per Cabang Olahraga — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Indonesia_pada_Pesta_Olahraga_Asia_Tenggara_2025"
+    ]
+  }
+}
