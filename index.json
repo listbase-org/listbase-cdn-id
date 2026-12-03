@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-02T02:22:26.217Z",
-  "total_datasets": 686,
-  "total_records": 663446,
+  "generated": "2026-12-03T02:19:55.734Z",
+  "total_datasets": 687,
+  "total_records": 663458,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -17284,6 +17284,30 @@
         "xlsx": {
           "name": "id-bulan-kalender_ID.xlsx",
           "size": 9066
+        }
+      }
+    },
+    {
+      "id": "id-bulan-kalender-sunda",
+      "name": "Nama Bulan dalam Kalender Sunda",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "no",
+        "nama_bulan",
+        "jumlah_hari"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Kalender_Sunda",
+      "updated": "2026-12",
+      "size": 2449,
+      "files": {
+        "csv": {
+          "name": "id-bulan-kalender-sunda_ID.csv",
+          "size": 256
+        },
+        "xlsx": {
+          "name": "id-bulan-kalender-sunda_ID.xlsx",
+          "size": 6985
         }
       }
     },

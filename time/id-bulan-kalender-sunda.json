@@ -1,0 +1,101 @@
+{
+  "id": "id-bulan-kalender-sunda",
+  "name": "Nama Bulan dalam Kalender Sunda",
+  "title": "Nama Bulan dalam Kalender Sunda",
+  "description": "Dua belas nama bulan dalam penanggalan Sunda (Kala Candra) beserta jumlah hari tiap bulan; total satu tahun 354/355 hari.",
+  "category": "time",
+  "source": "https://id.wikipedia.org/wiki/Kalender_Sunda",
+  "source_url": "https://id.wikipedia.org/wiki/Kalender_Sunda",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "nama_bulan",
+      "label": "Nama Bulan",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_hari",
+      "label": "Jumlah Hari",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "nama_bulan": "Kartika",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 2,
+      "nama_bulan": "Margasira",
+      "jumlah_hari": "29"
+    },
+    {
+      "no": 3,
+      "nama_bulan": "Posya",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 4,
+      "nama_bulan": "Maga",
+      "jumlah_hari": "29"
+    },
+    {
+      "no": 5,
+      "nama_bulan": "Palguna",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 6,
+      "nama_bulan": "Setra",
+      "jumlah_hari": "29"
+    },
+    {
+      "no": 7,
+      "nama_bulan": "Wesaka",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 8,
+      "nama_bulan": "Yesta",
+      "jumlah_hari": "29"
+    },
+    {
+      "no": 9,
+      "nama_bulan": "Asada",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 10,
+      "nama_bulan": "Srawana",
+      "jumlah_hari": "29"
+    },
+    {
+      "no": 11,
+      "nama_bulan": "Badra",
+      "jumlah_hari": "30"
+    },
+    {
+      "no": 12,
+      "nama_bulan": "Asuji",
+      "jumlah_hari": "29/(30)"
+    }
+  ],
+  "meta": {
+    "title": "Nama Bulan dalam Kalender Sunda - Free Download",
+    "description": "Dua belas nama bulan dalam penanggalan Sunda (Kala Candra) beserta jumlah hari tiap bulan; total satu tahun 354/355 hari. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nama Bulan dalam Kalender Sunda | ListBase",
+    "seo_description": "Download Nama Bulan dalam Kalender Sunda — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Kalender_Sunda"
+    ]
+  }
+}
