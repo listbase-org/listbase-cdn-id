@@ -1,0 +1,94 @@
+{
+  "id": "id-nama-tahun-kalender-sunda",
+  "name": "Nama Tahun dalam Kalender Sunda",
+  "title": "Nama Tahun dalam Kalender Sunda",
+  "description": "Delapan nama tahun dalam penanggalan Sunda (siklus 8 tahun, total 2.835 hari) dalam bahasa Sunda beserta artinya dalam bahasa Indonesia dan jumlah hari tiap tahun.",
+  "category": "time",
+  "source": "https://id.wikipedia.org/wiki/Kalender_Sunda",
+  "source_url": "https://id.wikipedia.org/wiki/Kalender_Sunda",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "nama_tahun_sunda",
+      "label": "Nama Tahun Sunda",
+      "type": "string"
+    },
+    {
+      "key": "arti",
+      "label": "Arti",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_hari",
+      "label": "Jumlah Hari",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "nama_tahun_sunda": "Kebo",
+      "arti": "Kerbau",
+      "jumlah_hari": 354
+    },
+    {
+      "no": 2,
+      "nama_tahun_sunda": "Monyét",
+      "arti": "Monyet",
+      "jumlah_hari": 355
+    },
+    {
+      "no": 3,
+      "nama_tahun_sunda": "Hurang Tembey",
+      "arti": "Udang Pertama",
+      "jumlah_hari": 354
+    },
+    {
+      "no": 4,
+      "nama_tahun_sunda": "Kalabang",
+      "arti": "Kelabang",
+      "jumlah_hari": 354
+    },
+    {
+      "no": 5,
+      "nama_tahun_sunda": "Embé",
+      "arti": "Kambing",
+      "jumlah_hari": 355
+    },
+    {
+      "no": 6,
+      "nama_tahun_sunda": "Keuyeup",
+      "arti": "Kepiting",
+      "jumlah_hari": 354
+    },
+    {
+      "no": 7,
+      "nama_tahun_sunda": "Cacing",
+      "arti": "Cacing",
+      "jumlah_hari": 354
+    },
+    {
+      "no": 8,
+      "nama_tahun_sunda": "Hurang Tutug",
+      "arti": "Udang Kedua",
+      "jumlah_hari": 355
+    }
+  ],
+  "meta": {
+    "title": "Nama Tahun dalam Kalender Sunda - Free Download",
+    "description": "Delapan nama tahun dalam penanggalan Sunda (siklus 8 tahun, total 2.835 hari) dalam bahasa Sunda beserta artinya dalam bahasa Indonesia dan jumlah hari tiap tahun. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nama Tahun dalam Kalender Sunda | ListBase",
+    "seo_description": "Download Nama Tahun dalam Kalender Sunda — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Kalender_Sunda"
+    ]
+  }
+}
