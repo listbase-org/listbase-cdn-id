@@ -1,12 +1,12 @@
 {
   "lang": "id",
-  "generated": "2026-12-03T02:20:03.776Z",
-  "total_datasets": 688,
-  "total_records": 663466,
+  "generated": "2026-12-04T02:13:50.767Z",
+  "total_datasets": 689,
+  "total_records": 663587,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -153,6 +153,31 @@
         "xlsx": {
           "name": "id-harga-beras-historis_ID.xlsx",
           "size": 7128
+        }
+      }
+    },
+    {
+      "id": "id-jenis-kayu-perdagangan",
+      "name": "Daftar Jenis Kayu Perdagangan di Indonesia",
+      "category": "agriculture",
+      "record_count": 121,
+      "columns": [
+        "nama_perdagangan",
+        "nama_ilmiah",
+        "nama_daerah",
+        "kelompok"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kayu_di_Indonesia",
+      "updated": "2026-12",
+      "size": 33362,
+      "files": {
+        "csv": {
+          "name": "id-jenis-kayu-perdagangan_ID.csv",
+          "size": 19361
+        },
+        "xlsx": {
+          "name": "id-jenis-kayu-perdagangan_ID.xlsx",
+          "size": 15332
         }
       }
     },
