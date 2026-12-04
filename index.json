@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-04T02:14:01.568Z",
-  "total_datasets": 690,
-  "total_records": 663731,
+  "generated": "2026-12-04T02:14:11.860Z",
+  "total_datasets": 691,
+  "total_records": 663771,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -652,6 +652,30 @@
         "xlsx": {
           "name": "id-tokoh-wayang_ID.xlsx",
           "size": 17118
+        }
+      }
+    },
+    {
+      "id": "id-urutan-tanda-kehormatan",
+      "name": "Urutan Tanda Kehormatan Republik Indonesia",
+      "category": "culture",
+      "record_count": 40,
+      "columns": [
+        "urutan",
+        "nama",
+        "keterangan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_tanda_kehormatan_Indonesia",
+      "updated": "2026-12",
+      "size": 6158,
+      "files": {
+        "csv": {
+          "name": "id-urutan-tanda-kehormatan_ID.csv",
+          "size": 2006
+        },
+        "xlsx": {
+          "name": "id-urutan-tanda-kehormatan_ID.xlsx",
+          "size": 7796
         }
       }
     },
