@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-04T02:13:50.767Z",
-  "total_datasets": 689,
-  "total_records": 663587,
+  "generated": "2026-12-04T02:14:01.568Z",
+  "total_datasets": 690,
+  "total_records": 663731,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -17844,6 +17844,29 @@
         "xlsx": {
           "name": "id-taman-nasional_ID.xlsx",
           "size": 9513
+        }
+      }
+    },
+    {
+      "id": "id-taman-wisata-alam",
+      "name": "Daftar Taman Wisata Alam di Indonesia",
+      "category": "tourism",
+      "record_count": 144,
+      "columns": [
+        "nama",
+        "provinsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_taman_wisata_alam_di_Indonesia",
+      "updated": "2026-12",
+      "size": 15237,
+      "files": {
+        "csv": {
+          "name": "id-taman-wisata-alam_ID.csv",
+          "size": 7153
+        },
+        "xlsx": {
+          "name": "id-taman-wisata-alam_ID.xlsx",
+          "size": 9765
         }
       }
     },
