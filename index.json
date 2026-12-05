@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-04T02:14:11.860Z",
-  "total_datasets": 691,
-  "total_records": 663771,
+  "generated": "2026-12-05T02:16:28.463Z",
+  "total_datasets": 692,
+  "total_records": 663812,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -7314,6 +7314,30 @@
         "xlsx": {
           "name": "id-kabupaten-kota-menurut-waktu-pembentukan_ID.xlsx",
           "size": 28576
+        }
+      }
+    },
+    {
+      "id": "id-kecelakaan-pesawat-penumpang",
+      "name": "Daftar Kecelakaan dan Insiden Pesawat Penumpang di Indonesia",
+      "category": "history",
+      "record_count": 41,
+      "columns": [
+        "tahun",
+        "tanggal",
+        "keterangan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kecelakaan_dan_insiden_pesawat_penumpang_di_Indonesia",
+      "updated": "2026-12",
+      "size": 14503,
+      "files": {
+        "csv": {
+          "name": "id-kecelakaan-pesawat-penumpang_ID.csv",
+          "size": 10054
+        },
+        "xlsx": {
+          "name": "id-kecelakaan-pesawat-penumpang_ID.xlsx",
+          "size": 10841
         }
       }
     },
