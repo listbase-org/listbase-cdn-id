@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-05T02:16:28.463Z",
-  "total_datasets": 692,
-  "total_records": 663812,
+  "generated": "2026-12-05T02:16:37.391Z",
+  "total_datasets": 693,
+  "total_records": 663840,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -7314,6 +7314,30 @@
         "xlsx": {
           "name": "id-kabupaten-kota-menurut-waktu-pembentukan_ID.xlsx",
           "size": 28576
+        }
+      }
+    },
+    {
+      "id": "id-kecelakaan-kapal",
+      "name": "Daftar Kecelakaan dan Insiden Kapal di Indonesia",
+      "category": "history",
+      "record_count": 28,
+      "columns": [
+        "tahun",
+        "tanggal",
+        "keterangan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kecelakaan_dan_insiden_kapal_di_Indonesia",
+      "updated": "2026-12",
+      "size": 9492,
+      "files": {
+        "csv": {
+          "name": "id-kecelakaan-kapal_ID.csv",
+          "size": 5980
+        },
+        "xlsx": {
+          "name": "id-kecelakaan-kapal_ID.xlsx",
+          "size": 9679
         }
       }
     },
