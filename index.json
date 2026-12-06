@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-05T02:16:37.391Z",
-  "total_datasets": 693,
-  "total_records": 663840,
+  "generated": "2026-12-06T02:21:54.990Z",
+  "total_datasets": 694,
+  "total_records": 664083,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1169,6 +1169,33 @@
         "xlsx": {
           "name": "id-perguruan-tinggi-negeri-universitas-institut_ID.xlsx",
           "size": 10734
+        }
+      }
+    },
+    {
+      "id": "id-perguruan-tinggi-swasta",
+      "name": "Daftar Perguruan Tinggi Swasta di Indonesia",
+      "category": "education",
+      "record_count": 243,
+      "columns": [
+        "nama",
+        "nama_inggris",
+        "akronim",
+        "tahun_berdiri",
+        "lokasi",
+        "provinsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_swasta_di_Indonesia",
+      "updated": "2026-12",
+      "size": 56891,
+      "files": {
+        "csv": {
+          "name": "id-perguruan-tinggi-swasta_ID.csv",
+          "size": 24367
+        },
+        "xlsx": {
+          "name": "id-perguruan-tinggi-swasta_ID.xlsx",
+          "size": 18622
         }
       }
     },

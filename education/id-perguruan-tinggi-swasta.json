@@ -1,0 +1,2000 @@
+{
+  "id": "id-perguruan-tinggi-swasta",
+  "name": "Daftar Perguruan Tinggi Swasta di Indonesia",
+  "title": "Daftar Perguruan Tinggi Swasta di Indonesia",
+  "description": "Daftar perguruan tinggi swasta (universitas, institut, sekolah tinggi) di Indonesia per provinsi dengan nama dalam bahasa Inggris, akronim, tahun berdiri, dan lokasi.",
+  "category": "education",
+  "source": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_swasta_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_swasta_di_Indonesia",
+  "updated": "2026-12",
+  "record_count": 243,
+  "columns": [
+    {
+      "key": "nama",
+      "label": "Nama",
+      "type": "string"
+    },
+    {
+      "key": "nama_inggris",
+      "label": "Nama Inggris",
+      "type": "string"
+    },
+    {
+      "key": "akronim",
+      "label": "Akronim",
+      "type": "string"
+    },
+    {
+      "key": "tahun_berdiri",
+      "label": "Tahun Berdiri",
+      "type": "number"
+    },
+    {
+      "key": "lokasi",
+      "label": "Lokasi",
+      "type": "string"
+    },
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama": "Universitas Al Muslim Peusangan",
+      "nama_inggris": "Almuslim University",
+      "akronim": "UMUSLIM",
+      "tahun_berdiri": 2003,
+      "lokasi": "Kabupaten Bireuen",
+      "provinsi": "Aceh"
+    },
+    {
+      "nama": "Universitas Bina Bangsa Getsempena",
+      "nama_inggris": "University of Bina Bangsa Getsempena",
+      "akronim": "UBBG",
+      "tahun_berdiri": 2021,
+      "lokasi": "Kota Banda Aceh",
+      "provinsi": "Aceh"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Sumatera Utara",
+      "nama_inggris": "University of Muhammadiyah Sumatera Utara",
+      "akronim": "UMSU",
+      "tahun_berdiri": 1957,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Medan Area",
+      "nama_inggris": "University of Medan Area",
+      "akronim": "UMA",
+      "tahun_berdiri": 1983,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Potensi Utama",
+      "nama_inggris": "University of Potensi Utama",
+      "akronim": "UPU",
+      "tahun_berdiri": 2003,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Tjut Nyak Dhien",
+      "nama_inggris": "Tjut Nyak Dhien University",
+      "akronim": "UTND",
+      "tahun_berdiri": 1956,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas HKBP Nommensen",
+      "nama_inggris": "HKBP Nommensen University",
+      "akronim": "",
+      "tahun_berdiri": 1954,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Methodist Indonesia",
+      "nama_inggris": "Methodist University of Indonesia",
+      "akronim": "UMI",
+      "tahun_berdiri": 1965,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Islam Sumatera Utara",
+      "nama_inggris": "Islamic University of North Sumatra",
+      "akronim": "UISU",
+      "tahun_berdiri": 1953,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Katolik Santo Thomas",
+      "nama_inggris": "Santo Thomas Catholic University",
+      "akronim": "UST",
+      "tahun_berdiri": 1984,
+      "lokasi": "Kota Medan",
+      "provinsi": "Sumatera Utara"
+    },
+    {
+      "nama": "Universitas Ibnu Sina",
+      "nama_inggris": "Ibnu Sina University",
+      "akronim": "UIS",
+      "tahun_berdiri": 2019,
+      "lokasi": "Kota Batam",
+      "provinsi": "Kepulauan Riau"
+    },
+    {
+      "nama": "STISIP Bunda Tanah Melayu",
+      "nama_inggris": "",
+      "akronim": "STISIP BTM",
+      "tahun_berdiri": 2013,
+      "lokasi": "Daik",
+      "provinsi": "Kepulauan Riau"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Bengkulu",
+      "nama_inggris": "Muhammadiyah University of Bengkulu",
+      "akronim": "UMB",
+      "tahun_berdiri": 1970,
+      "lokasi": "Kota Bengkulu",
+      "provinsi": "Bengkulu"
+    },
+    {
+      "nama": "Universitas Baturaja",
+      "nama_inggris": "University of Baturaja",
+      "akronim": "UNBARA",
+      "tahun_berdiri": 1998,
+      "lokasi": "Baturaja",
+      "provinsi": "Sumatera Selatan"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Palembang",
+      "nama_inggris": "Muhammadiyah University of Palembang",
+      "akronim": "UMP",
+      "tahun_berdiri": 1984,
+      "lokasi": "KotaPalembang",
+      "provinsi": "Sumatera Selatan"
+    },
+    {
+      "nama": "Universitas Bina Darma",
+      "nama_inggris": "University of Bina Darma",
+      "akronim": "UBD,Bidar",
+      "tahun_berdiri": 1993,
+      "lokasi": "KotaPalembang",
+      "provinsi": "Sumatera Selatan"
+    },
+    {
+      "nama": "Institut Informatika dan Bisnis Darmajaya",
+      "nama_inggris": "Informatics and Business Institute Darmajaya",
+      "akronim": "IBI Darmajaya",
+      "tahun_berdiri": 1997,
+      "lokasi": "Kota Bandar Lampung",
+      "provinsi": "Lampung"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Metro",
+      "nama_inggris": "Muhammadiyah University of Metro",
+      "akronim": "UM Metro",
+      "tahun_berdiri": 1991,
+      "lokasi": "Kota Metro",
+      "provinsi": "Lampung"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Kesehatan Mitra RIA Husada",
+      "nama_inggris": "Mitra RIA Husada Institute of Health Science",
+      "akronim": "MRH",
+      "tahun_berdiri": 2004,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Inti College Indonesia",
+      "nama_inggris": "Inti College Indonesia",
+      "akronim": "ICI",
+      "tahun_berdiri": 2001,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "STIE Kusuma Negara",
+      "nama_inggris": "STIE Kusuma Negara",
+      "akronim": "STIEKN",
+      "tahun_berdiri": 2013,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Komputer Inti",
+      "nama_inggris": "Inti School of Informatics",
+      "akronim": "ISI",
+      "tahun_berdiri": 2001,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Budi Luhur",
+      "nama_inggris": "Budi Luhur University",
+      "akronim": "UBL",
+      "tahun_berdiri": 1979,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Paramadina",
+      "nama_inggris": "Paramadina University",
+      "akronim": "UPM",
+      "tahun_berdiri": 2010,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Bhayangkara Jakarta Raya",
+      "nama_inggris": "Bhayangkara University of Jakarta",
+      "akronim": "UBHARA JAYA",
+      "tahun_berdiri": 1995,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Al Azhar Indonesia",
+      "nama_inggris": "Al Azhar University of Indonesia",
+      "akronim": "UAI",
+      "tahun_berdiri": 2000,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Persada Indonesia Y.A.I",
+      "nama_inggris": "University of Persada Indonesia Y.A.I",
+      "akronim": "UPI Y.A.I",
+      "tahun_berdiri": 1985,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Katolik Indonesia Atma Jaya",
+      "nama_inggris": "Atma Jaya Catholic University of Indonesia",
+      "akronim": "UNIKA Atmajaya",
+      "tahun_berdiri": 1960,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Binus",
+      "nama_inggris": "Binus University",
+      "akronim": "Binus",
+      "tahun_berdiri": 1985,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Pertamina",
+      "nama_inggris": "Pertamina University",
+      "akronim": "UP",
+      "tahun_berdiri": 2016,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Bunda Mulia",
+      "nama_inggris": "Bunda Mulia University",
+      "akronim": "UBM",
+      "tahun_berdiri": 1986,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Gunadarma",
+      "nama_inggris": "Gunadarma University",
+      "akronim": "GUNDAR",
+      "tahun_berdiri": 1981,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Kristen Indonesia",
+      "nama_inggris": "Christian University of Indonesia",
+      "akronim": "UKI",
+      "tahun_berdiri": 1953,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Kristen Krida Wacana",
+      "nama_inggris": "Krida Wacana Christian University",
+      "akronim": "UKRIDA",
+      "tahun_berdiri": 1967,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Presiden",
+      "nama_inggris": "President University",
+      "akronim": "PU",
+      "tahun_berdiri": 2001,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Jakarta",
+      "nama_inggris": "Muhammadiyah University of Jakarta",
+      "akronim": "UMJ",
+      "tahun_berdiri": 1955,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Prof. Dr. HAMKA",
+      "nama_inggris": "Muhammadiyah University of Prof. Dr. HAMKA",
+      "akronim": "UHAMKA",
+      "tahun_berdiri": 1960,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Sekolah Tinggi Teknologi Indonesia",
+      "nama_inggris": "STT Indonesia",
+      "akronim": "STTI",
+      "tahun_berdiri": 1974,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Pancasila",
+      "nama_inggris": "Pancasila University",
+      "akronim": "UP",
+      "tahun_berdiri": 1966,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Mercu Buana Jakarta",
+      "nama_inggris": "Mercu Buana University",
+      "akronim": "UMB",
+      "tahun_berdiri": 1985,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas MH Thamrin Jakarta",
+      "nama_inggris": "MH Thamrin University",
+      "akronim": "UMHT",
+      "tahun_berdiri": 1982,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Nasional",
+      "nama_inggris": "Nasional University",
+      "akronim": "UNAS",
+      "tahun_berdiri": 1949,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Tarumanagara",
+      "nama_inggris": "Tarumanagara University",
+      "akronim": "UNTAR",
+      "tahun_berdiri": 1962,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Trisakti",
+      "nama_inggris": "Trisakti University",
+      "akronim": "USAKTI",
+      "tahun_berdiri": 1965,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Bakrie",
+      "nama_inggris": "Bakrie University",
+      "akronim": "UB",
+      "tahun_berdiri": 2006,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Pembangunan Jaya",
+      "nama_inggris": "Pembangunan Jaya University",
+      "akronim": "UPJ",
+      "tahun_berdiri": 2011,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Tanri Abeng",
+      "nama_inggris": "Tanri Abeng University",
+      "akronim": "TAU",
+      "tahun_berdiri": 2012,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Bisnis Nusantara",
+      "nama_inggris": "Nusantara Institute of Business",
+      "akronim": "IBN",
+      "tahun_berdiri": 1986,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Kalbis",
+      "nama_inggris": "Kalbis Institute",
+      "akronim": "KALBIS",
+      "tahun_berdiri": 2012,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Kesenian Jakarta",
+      "nama_inggris": "Jakarta Institute of Arts",
+      "akronim": "IKJ",
+      "tahun_berdiri": 1970,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas YARSI",
+      "nama_inggris": "YARSI University",
+      "akronim": "YARSI",
+      "tahun_berdiri": 1967,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "STIMIK ESQ Business School",
+      "nama_inggris": "ESQ Business School",
+      "akronim": "ESQBS",
+      "tahun_berdiri": 2012,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Sains dan Teknologi Nasional",
+      "nama_inggris": "National Institute of Science and Technology",
+      "akronim": "ISTN",
+      "tahun_berdiri": 1950,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Univesitas Teknologi Muhammadiyah Jakarta",
+      "nama_inggris": "Muhammadiyah Technology University",
+      "akronim": "UTMJ",
+      "tahun_berdiri": 2022,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Prasetiya Mulya (Kampus S2)",
+      "nama_inggris": "Prasetiya Mulya Business School",
+      "akronim": "PRASMUL",
+      "tahun_berdiri": 1982,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Universitas Sampoerna",
+      "nama_inggris": "Sampoerna University",
+      "akronim": "SU",
+      "tahun_berdiri": 2013,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Teknologi Budi Utomo",
+      "nama_inggris": "Institut Teknologi Budi Utomo",
+      "akronim": "ITBU",
+      "tahun_berdiri": 1980,
+      "lokasi": "",
+      "provinsi": "Jakarta"
+    },
+    {
+      "nama": "Institut Teknologi Tangerang Selatan",
+      "nama_inggris": "South Tangerang Technology Institute",
+      "akronim": "ITTS",
+      "tahun_berdiri": 2019,
+      "lokasi": "Kota Tangerang Selatan",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Multimedia Nusantara",
+      "nama_inggris": "Multimedia Nusantara University",
+      "akronim": "UMN",
+      "tahun_berdiri": 2006,
+      "lokasi": "Kabupaten Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Tangerang",
+      "nama_inggris": "Tangerang Muhammadiyah University",
+      "akronim": "UMT",
+      "tahun_berdiri": 1993,
+      "lokasi": "Kota Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Pamulang",
+      "nama_inggris": "Pamulang University",
+      "akronim": "UNPAM",
+      "tahun_berdiri": 2000,
+      "lokasi": "Tangerang Selatan",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Pelita Harapan",
+      "nama_inggris": "Pelita Harapan University",
+      "akronim": "UPH",
+      "tahun_berdiri": 1993,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Muhammadiyah A.R. Fachruddin",
+      "nama_inggris": "Muhammadiyah University A.R. Fachruddin",
+      "akronim": "UNIMAR",
+      "tahun_berdiri": 2022,
+      "lokasi": "Kabupaten Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Gunadarma (Kampus K)",
+      "nama_inggris": "Gunadarma University",
+      "akronim": "UG",
+      "tahun_berdiri": 2012,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "International University Liaison Indonesia",
+      "nama_inggris": "International University Liaison Indonesia",
+      "akronim": "IULI",
+      "tahun_berdiri": 2014,
+      "lokasi": "Tangerang Selatan",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Pembangunan Jaya",
+      "nama_inggris": "Pembangunan Jaya University",
+      "akronim": "UPJ",
+      "tahun_berdiri": 2011,
+      "lokasi": "Tangerang Selatan",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Swiss German",
+      "nama_inggris": "Swiss German University",
+      "akronim": "SGU",
+      "tahun_berdiri": 2000,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Bina Nusantara (Kampus Alam Sutera)",
+      "nama_inggris": "Bina Nusantara University",
+      "akronim": "BINUS",
+      "tahun_berdiri": 2012,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Ekonomi Prasetiya Mulya",
+      "nama_inggris": "Prasetiya Mulya Business School",
+      "akronim": "PRASMUL",
+      "tahun_berdiri": 1982,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Raharja",
+      "nama_inggris": "Raharja University",
+      "akronim": "RAHARJA",
+      "tahun_berdiri": 1994,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Teknologi Nusantara",
+      "nama_inggris": "Nusantara University of Technology",
+      "akronim": "UTN",
+      "tahun_berdiri": 2002,
+      "lokasi": "Kota Cilegon",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Pramita Indonesia",
+      "nama_inggris": "",
+      "akronim": "UNPRI",
+      "tahun_berdiri": 2003,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Surya",
+      "nama_inggris": "Surya University",
+      "akronim": "SU",
+      "tahun_berdiri": 2013,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Matana",
+      "nama_inggris": "Matana University",
+      "akronim": "MU",
+      "tahun_berdiri": 2014,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Bina Bangsa",
+      "nama_inggris": "Bina Bangsa University",
+      "akronim": "UNIBA",
+      "tahun_berdiri": 2017,
+      "lokasi": "Kota Serang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Buddhi Dharma",
+      "nama_inggris": "Buddhi Dharma University",
+      "akronim": "UBD",
+      "tahun_berdiri": 2014,
+      "lokasi": "Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Banten",
+      "nama_inggris": "Banten University",
+      "akronim": "UNIV Banten",
+      "tahun_berdiri": 2022,
+      "lokasi": "Kota Serang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Islam Syekh Yusuf",
+      "nama_inggris": "Sheikh Yusuf Islamic University",
+      "akronim": "UNIS",
+      "tahun_berdiri": 1966,
+      "lokasi": "Kota Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Mathla'ul Anwar",
+      "nama_inggris": "",
+      "akronim": "UNMA",
+      "tahun_berdiri": 2001,
+      "lokasi": "Pandeglang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Sutomo",
+      "nama_inggris": "Sutomo University",
+      "akronim": "UNSUT",
+      "tahun_berdiri": 2021,
+      "lokasi": "Kota Serang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Al-Khairiyah",
+      "nama_inggris": "Al-Khairiyah University",
+      "akronim": "UNIVAL",
+      "tahun_berdiri": 2020,
+      "lokasi": "Kota Cilegon",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Serang Raya",
+      "nama_inggris": "Serang Raya University",
+      "akronim": "UNSERA",
+      "tahun_berdiri": 1994,
+      "lokasi": "Kota Serang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Primagraha",
+      "nama_inggris": "Primagraha University",
+      "akronim": "UPG",
+      "tahun_berdiri": 2020,
+      "lokasi": "Kota Serang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Universitas Salakanagara",
+      "nama_inggris": "Salakanagara University",
+      "akronim": "UNSAKA",
+      "tahun_berdiri": 2024,
+      "lokasi": "Kota Tangerang",
+      "provinsi": "Banten"
+    },
+    {
+      "nama": "Institut Teknologi Nasional",
+      "nama_inggris": "National Institute of Technology",
+      "akronim": "ITENAS",
+      "tahun_berdiri": 1972,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Katolik Parahyangan",
+      "nama_inggris": "Parahyangan Catholic University",
+      "akronim": "UNPAR",
+      "tahun_berdiri": 1955,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Advent Indonesia",
+      "nama_inggris": "Adventist University of Indonesia",
+      "akronim": "UNAI",
+      "tahun_berdiri": 1949,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Islam Nusantara",
+      "nama_inggris": "Nusantara Islamic Of University",
+      "akronim": "UNINUS",
+      "tahun_berdiri": 1959,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Swadaya Gunung Jati",
+      "nama_inggris": "Gunung Jati University",
+      "akronim": "UGJ",
+      "tahun_berdiri": 1960,
+      "lokasi": "Cirebon",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Ibn Khaldun Bogor",
+      "nama_inggris": "Bogor Ibn Khaldun University",
+      "akronim": "UIKA",
+      "tahun_berdiri": 1961,
+      "lokasi": "Bogor",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Kristen Maranatha",
+      "nama_inggris": "Maranatha Christian University",
+      "akronim": "UKM",
+      "tahun_berdiri": 1965,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Jenderal Achmad Yani",
+      "nama_inggris": "General Achmad Yani University",
+      "akronim": "UNJANI",
+      "tahun_berdiri": 1974,
+      "lokasi": "Cimahi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Perjuangan Siliwangi",
+      "nama_inggris": "Perjuangan Siliwangi University",
+      "akronim": "UNPERSI",
+      "tahun_berdiri": 2015,
+      "lokasi": "Tasikmalaya",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Galuh Ciamis",
+      "nama_inggris": "Galuh University",
+      "akronim": "UNIGAL",
+      "tahun_berdiri": 1998,
+      "lokasi": "Ciamis",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Gunadarma",
+      "nama_inggris": "Gunadarma University",
+      "akronim": "UG",
+      "tahun_berdiri": 1981,
+      "lokasi": "Depok",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Langlangbuana",
+      "nama_inggris": "Langlangbuana University",
+      "akronim": "UNLA",
+      "tahun_berdiri": 1982,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas 17 Agustus 1945 Cirebon",
+      "nama_inggris": "August 17th 1945 Cirebon University",
+      "akronim": "UNTAG",
+      "tahun_berdiri": 1962,
+      "lokasi": "Cirebon",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Wiralodra",
+      "nama_inggris": "Wiralodra University",
+      "akronim": "UNWIR",
+      "tahun_berdiri": 1982,
+      "lokasi": "Indramayu",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Institut Teknologi Telkom",
+      "nama_inggris": "Telkom Institute of Technology",
+      "akronim": "ITT",
+      "tahun_berdiri": 1990,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Institut Manajemen Telkom",
+      "nama_inggris": "Telkom Institute of Management",
+      "akronim": "IMT",
+      "tahun_berdiri": 1990,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Cirebon",
+      "nama_inggris": "Muhammadiyah University of Cirebon",
+      "akronim": "UMC",
+      "tahun_berdiri": 1999,
+      "lokasi": "Cirebon",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Nurtanio Bandung",
+      "nama_inggris": "Nurtanio University",
+      "akronim": "UNNUR",
+      "tahun_berdiri": 1999,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Komputer Indonesia",
+      "nama_inggris": "Indonesian Computer University",
+      "akronim": "UNIKOM",
+      "tahun_berdiri": 2001,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Kuningan",
+      "nama_inggris": "Kuningan University",
+      "akronim": "UNIKU",
+      "tahun_berdiri": 2003,
+      "lokasi": "Kuningan",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Sukabumi",
+      "nama_inggris": "Muhammadiyah University of Sukabumi",
+      "akronim": "UMMI",
+      "tahun_berdiri": 2004,
+      "lokasi": "Sukabumi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Subang",
+      "nama_inggris": "Subang University",
+      "akronim": "UNSUB",
+      "tahun_berdiri": 2005,
+      "lokasi": "Subang",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Nasional Pasim",
+      "nama_inggris": "National Pasim University",
+      "akronim": "UNAS PASIM",
+      "tahun_berdiri": 2006,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Majalengka",
+      "nama_inggris": "Majalengka University",
+      "akronim": "UNMA",
+      "tahun_berdiri": 2006,
+      "lokasi": "Majalengka",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Ekonomi STMY",
+      "nama_inggris": "STIE STMY",
+      "akronim": "STIE STMY Majalengka",
+      "tahun_berdiri": 2006,
+      "lokasi": "Majalengka",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Sekolah Tinggi Teknologi Terpadu Nurul Fikri",
+      "nama_inggris": "Nurul Fikri Integrated School of Technology",
+      "akronim": "STTNF",
+      "tahun_berdiri": 2012,
+      "lokasi": "Depok",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Telkom",
+      "nama_inggris": "Telkom University",
+      "akronim": "Tel-U",
+      "tahun_berdiri": 2013,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Bandung",
+      "nama_inggris": "Muhammadiyah University of Bandung",
+      "akronim": "UMBA",
+      "tahun_berdiri": 2016,
+      "lokasi": "Bandung",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Bogor",
+      "nama_inggris": "Muhammadiyah University of Bogor",
+      "akronim": "UMBA",
+      "tahun_berdiri": 2016,
+      "lokasi": "Bogor",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Depok",
+      "nama_inggris": "Muhammadiyah University of Depok",
+      "akronim": "UMDE",
+      "tahun_berdiri": 2017,
+      "lokasi": "Bogor",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Sukabumi Utara",
+      "nama_inggris": "Muhammadiyah University of Sukabumi Utara",
+      "akronim": "UMKA",
+      "tahun_berdiri": 2016,
+      "lokasi": "Sukabumi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Sultan Mahesa",
+      "nama_inggris": "University of Sultan Mahesa",
+      "akronim": "UMKA",
+      "tahun_berdiri": 2016,
+      "lokasi": "Sukabumi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Tasikmalaya",
+      "nama_inggris": "Muhammadiyah University of Tasikmalaya",
+      "akronim": "UMTAS",
+      "tahun_berdiri": 2018,
+      "lokasi": "Tasikmalaya",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Garut",
+      "nama_inggris": "Muhammadiyah University of Garut",
+      "akronim": "UMGA",
+      "tahun_berdiri": 2018,
+      "lokasi": "Garut",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Bekasi",
+      "nama_inggris": "Muhammadiyah University of Bekasi",
+      "akronim": "UMKAS",
+      "tahun_berdiri": 2018,
+      "lokasi": "Bekasi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Pelita Bangsa",
+      "nama_inggris": "Pelita Bangsa University",
+      "akronim": "UPB",
+      "tahun_berdiri": 2019,
+      "lokasi": "Bekasi",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Islam Bunga Bangsa Cirebon",
+      "nama_inggris": "Islamic University of Bunga Bangsa Cirebon",
+      "akronim": "UIBBC",
+      "tahun_berdiri": 1995,
+      "lokasi": "Cirebon",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas YPIB Majalengka",
+      "nama_inggris": "",
+      "akronim": "UYM",
+      "tahun_berdiri": 2022,
+      "lokasi": "Majalengka",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Institut Teknologi Petroleum Balongan",
+      "nama_inggris": "",
+      "akronim": "ITPB",
+      "tahun_berdiri": 2022,
+      "lokasi": "Indramayu",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Institut Bisnis dan Informatika Kesatuan",
+      "nama_inggris": "Kesatuan Institute of Business and Informatics",
+      "akronim": "IBIK",
+      "tahun_berdiri": 1953,
+      "lokasi": "Bogor",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Institut Pendidikan Indonesia Garut",
+      "nama_inggris": "Indonesia Institute of Education Garut",
+      "akronim": "IPI Garut",
+      "tahun_berdiri": 1984,
+      "lokasi": "Garut",
+      "provinsi": "Jawa Barat"
+    },
+    {
+      "nama": "Universitas Jenderal Achmad Yani Yogyakarta",
+      "nama_inggris": "General Achmad Yani University, Yogyakarta",
+      "akronim": "UNJAYA",
+      "tahun_berdiri": 2018,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Atma Jaya Yogyakarta",
+      "nama_inggris": "Atma Jaya University, Yogyakarta",
+      "akronim": "UAJY",
+      "tahun_berdiri": 1965,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Sanata Dharma Yogyakarta",
+      "nama_inggris": "Sanata Dharma University, Yogyakarta",
+      "akronim": "Sadhar",
+      "tahun_berdiri": 1955,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Ahmad Dahlan",
+      "nama_inggris": "Ahmad Dahlan University",
+      "akronim": "UAD",
+      "tahun_berdiri": 1960,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Institut Sains dan Teknologi AKPRIND",
+      "nama_inggris": "AKPRIND Institute of Science and Technology",
+      "akronim": "IST AKPRIND",
+      "tahun_berdiri": 1970,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Kristen Duta Wacana",
+      "nama_inggris": "Duta Wacana Christian University",
+      "akronim": "UKDW",
+      "tahun_berdiri": 1962,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Islam Indonesia",
+      "nama_inggris": "Islamic University of Indonesia",
+      "akronim": "UII",
+      "tahun_berdiri": 1945,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Mercu Buana Yogyakarta",
+      "nama_inggris": "University of Mercu Buana Yogyakarta",
+      "akronim": "UMBY",
+      "tahun_berdiri": 1985,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Yogyakarta",
+      "nama_inggris": "Muhammadiyah University of Yogyakarta",
+      "akronim": "UMY",
+      "tahun_berdiri": 1980,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Sarjanawiyata Tamansiswa",
+      "nama_inggris": "University of Sarjanawiyata Tamansiswa",
+      "akronim": "UST",
+      "tahun_berdiri": 1955,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Teknologi Yogyakarta",
+      "nama_inggris": "Technology University of Yogyakarta",
+      "akronim": "UTY",
+      "tahun_berdiri": 1982,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas AMIKOM Yogyakarta",
+      "nama_inggris": "",
+      "akronim": "AMIKOM",
+      "tahun_berdiri": 1994,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Sekolah Tinggi Teknologi Adisutjipto",
+      "nama_inggris": "",
+      "akronim": "STT Adisutjipto",
+      "tahun_berdiri": 2002,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Akademi Komunikasi Radya Binatama",
+      "nama_inggris": "AKRB YOGYAKARTA",
+      "akronim": "AKRB",
+      "tahun_berdiri": 1999,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Islam Mulia Yogyakarta",
+      "nama_inggris": "",
+      "akronim": "UIM YOGYAKARTA",
+      "tahun_berdiri": 2024,
+      "lokasi": "",
+      "provinsi": "Yogyakarta"
+    },
+    {
+      "nama": "Universitas Islam Sultan Agung",
+      "nama_inggris": "Sultan Agung Islamic University",
+      "akronim": "UNISSULA",
+      "tahun_berdiri": 1962,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Amikom Purwokerto",
+      "nama_inggris": "Amikom University of Purwokerto",
+      "akronim": "AMPU",
+      "tahun_berdiri": 2005,
+      "lokasi": "Purwokerto",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Islam Nahdlatul Ulama",
+      "nama_inggris": "Nahdlatul Ulama Islamic University",
+      "akronim": "UNISNU",
+      "tahun_berdiri": 2013,
+      "lokasi": "Jepara",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Sains Al Qur'an",
+      "nama_inggris": "Qur'anic University of Science",
+      "akronim": "UNSIQ",
+      "tahun_berdiri": 2001,
+      "lokasi": "Wonosobo",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Magelang",
+      "nama_inggris": "Muhammadiyah University of Magelang",
+      "akronim": "UMMGL",
+      "tahun_berdiri": 1964,
+      "lokasi": "Magelang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Purwokerto",
+      "nama_inggris": "Muhammadiyah University of Purwokerto",
+      "akronim": "UMP",
+      "tahun_berdiri": 1964,
+      "lokasi": "Purwokerto",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Purworejo",
+      "nama_inggris": "Muhammadiyah University of Purworejo",
+      "akronim": "UMP",
+      "tahun_berdiri": 1964,
+      "lokasi": "Purworejo",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Semarang",
+      "nama_inggris": "Muhammadiyah University of Semarang",
+      "akronim": "UNIMUS",
+      "tahun_berdiri": 1997,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Surakarta",
+      "nama_inggris": "Muhammadiyah University of Surakarta",
+      "akronim": "UMS",
+      "tahun_berdiri": 1960,
+      "lokasi": "Surakarta",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muhammaddiyah Kudus",
+      "nama_inggris": "Muhammadiyah University of Kudus",
+      "akronim": "UMKU",
+      "tahun_berdiri": 2018,
+      "lokasi": "Kudus",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Katolik Soegijapranata",
+      "nama_inggris": "Soegijapranata Catholic University",
+      "akronim": "",
+      "tahun_berdiri": 1964,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Peradaban Bumiayu",
+      "nama_inggris": "Civilization University of Bumiayu",
+      "akronim": "UPERBU",
+      "tahun_berdiri": 2013,
+      "lokasi": "Bumiayu",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Widya Dharma",
+      "nama_inggris": "Widya Dharma University",
+      "akronim": "UNWIDHA",
+      "tahun_berdiri": 1994,
+      "lokasi": "Klaten",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Muria Kudus",
+      "nama_inggris": "Muria Kudus University",
+      "akronim": "UMK",
+      "tahun_berdiri": 1982,
+      "lokasi": "Kudus",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Kristen Satya Wacana",
+      "nama_inggris": "Satya Wacana Christian University",
+      "akronim": "UKSW",
+      "tahun_berdiri": 1956,
+      "lokasi": "Salatiga",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Surakarta",
+      "nama_inggris": "University of Surakarta",
+      "akronim": "UNSA",
+      "tahun_berdiri": 1960,
+      "lokasi": "Surakarta",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Islam Batik Surakarta",
+      "nama_inggris": "Islamic University of Batik Surakarta",
+      "akronim": "UNIBA",
+      "tahun_berdiri": 1983,
+      "lokasi": "Surakarta",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Akademi Manajemen Informatika BSI Purwokerto",
+      "nama_inggris": "Computer Informatics Management Academy of BSI Purwokerto",
+      "akronim": "AMIK BSI Purwokerto",
+      "tahun_berdiri": 2006,
+      "lokasi": "Purwokerto",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Dian Nuswantoro",
+      "nama_inggris": "Dian Nuswantoro University",
+      "akronim": "UDINUS",
+      "tahun_berdiri": 1990,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Stikubank",
+      "nama_inggris": "Stikubank University",
+      "akronim": "UNISBANK",
+      "tahun_berdiri": 1968,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Veteran Bangun Nusantara",
+      "nama_inggris": "Veteran Bangun Nusantara University",
+      "akronim": "UNIVET BANTARA",
+      "tahun_berdiri": 1993,
+      "lokasi": "Sukoharjo",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Wahid Hasyim",
+      "nama_inggris": "Wahid Hasyim University",
+      "akronim": "UNWAHAS",
+      "tahun_berdiri": 2000,
+      "lokasi": "Semarang",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Nahdlatul Ulama Surakarta",
+      "nama_inggris": "Nahdlatul Ulama Surakarta University",
+      "akronim": "UNUSKA",
+      "tahun_berdiri": 2000,
+      "lokasi": "Surakarta",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Nasional Surakarta",
+      "nama_inggris": "Surakarta National University",
+      "akronim": "UNASURAKARTA",
+      "tahun_berdiri": 2024,
+      "lokasi": "Surakarta",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Sugeng Hartono",
+      "nama_inggris": "Sugeng Hartono University",
+      "akronim": "USH",
+      "tahun_berdiri": 2024,
+      "lokasi": "Sukoharjo",
+      "provinsi": "Jawa Tengah"
+    },
+    {
+      "nama": "Universitas Gajayana",
+      "nama_inggris": "Gajayana University",
+      "akronim": "UNIGA",
+      "tahun_berdiri": 1980,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Institut Sains Terapan dan Teknologi Surabaya",
+      "nama_inggris": "Surabaya Institute of Applied Science and Technology",
+      "akronim": "ISTTS",
+      "tahun_berdiri": 1979,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Institut Informatika Indonesia Surabaya",
+      "nama_inggris": "Informatics Institute of Indonesia Surabaya",
+      "akronim": "IKADO",
+      "tahun_berdiri": 2003,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Institut Ilmu Kesehatan Bhakti Wiyata",
+      "nama_inggris": "Institute of Health Sciences Bhakti Wiyata",
+      "akronim": "IIK",
+      "tahun_berdiri": 2006,
+      "lokasi": "Kediri",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Ekonomi Kertanegara Malang",
+      "nama_inggris": "Kertanegara University",
+      "akronim": "STIEKMA",
+      "tahun_berdiri": 1982,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "STIKES Katolik St. Vincentius a Paulo Surabaya",
+      "nama_inggris": "St. Vincentius a Paulo Campus Ministry",
+      "akronim": "STIKVINC",
+      "tahun_berdiri": 1954,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Dinamika",
+      "nama_inggris": "Dinamika University",
+      "akronim": "Universitas Dinamika",
+      "tahun_berdiri": 1983,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Islam Malang",
+      "nama_inggris": "Islamic University of Malang",
+      "akronim": "UNISMA",
+      "tahun_berdiri": 1981,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Malang",
+      "nama_inggris": "University of Muhammadiyah Malang",
+      "akronim": "UMM",
+      "tahun_berdiri": 1964,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Ma Chung",
+      "nama_inggris": "Ma Chung University",
+      "akronim": "MA CHUNG",
+      "tahun_berdiri": 2007,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Merdeka Malang",
+      "nama_inggris": "Merdeka Malang University",
+      "akronim": "UNMER",
+      "tahun_berdiri": 1964,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Surabaya",
+      "nama_inggris": "Muhammadiyah University of Surabaya",
+      "akronim": "Unmuh Surabaya",
+      "tahun_berdiri": 1964,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Sidoarjo",
+      "nama_inggris": "Muhammadiyah University of Sidoarjo",
+      "akronim": "UMSIDA",
+      "tahun_berdiri": 1987,
+      "lokasi": "Sidoarjo",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Gresik",
+      "nama_inggris": "Muhammadiyah University of Gresik",
+      "akronim": "UMG",
+      "tahun_berdiri": 1987,
+      "lokasi": "Gresik",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Islam Darul Ulum Lamongan",
+      "nama_inggris": "Darul Ulum Islamic University",
+      "akronim": "UNISDA",
+      "tahun_berdiri": 1987,
+      "lokasi": "Lamongan",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Mayjen Sungkono",
+      "nama_inggris": "Mayjen Sungkono University",
+      "akronim": "UNIMAS",
+      "tahun_berdiri": 1981,
+      "lokasi": "Mojokerto",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Jember",
+      "nama_inggris": "Muhammadiyah University of Jember",
+      "akronim": "Unmuh Jember",
+      "tahun_berdiri": 1987,
+      "lokasi": "Jember",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Widyagama",
+      "nama_inggris": "Widyagama University of Malang",
+      "akronim": "UWG",
+      "tahun_berdiri": 1971,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Islam Majapahit",
+      "nama_inggris": "Islamic University of Majapahit",
+      "akronim": "UNIM",
+      "tahun_berdiri": 1999,
+      "lokasi": "Mojokerto",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas PGRI Banyuwangi",
+      "nama_inggris": "PGRI University of Banyuwangi",
+      "akronim": "Uniba",
+      "tahun_berdiri": "-",
+      "lokasi": "Banyuwangi",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Kristen Petra",
+      "nama_inggris": "Petra Christian University",
+      "akronim": "UKP",
+      "tahun_berdiri": 1961,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Surabaya",
+      "nama_inggris": "University of Surabaya",
+      "akronim": "UBAYA",
+      "tahun_berdiri": 1966,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Ciputra",
+      "nama_inggris": "Ciputra University",
+      "akronim": "UC",
+      "tahun_berdiri": 2006,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Bojonegoro",
+      "nama_inggris": "Bojonegoro University",
+      "akronim": "UNIGORO",
+      "tahun_berdiri": "",
+      "lokasi": "Bojonegoro",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Angkling Darmo",
+      "nama_inggris": "Angkling Darmo University",
+      "akronim": "UNADA",
+      "tahun_berdiri": 2013,
+      "lokasi": "Bojonegoro",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "STIE I.E.U. (Indonesian European University)",
+      "nama_inggris": "Indonesian European University",
+      "akronim": "IEU",
+      "tahun_berdiri": 1990,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Sekolah Tinggi Filsafat Widya Sasana",
+      "nama_inggris": "",
+      "akronim": "STFWS",
+      "tahun_berdiri": 1971,
+      "lokasi": "Malang",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Katolik Darma Cendika",
+      "nama_inggris": "Darma Cendika Catholic University",
+      "akronim": "UKDC",
+      "tahun_berdiri": 1986,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Katolik Widya Mandala Madiun",
+      "nama_inggris": "",
+      "akronim": "WIMA",
+      "tahun_berdiri": 1985,
+      "lokasi": "Madiun",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Nahdlatul Ulama Sidoarjo",
+      "nama_inggris": "Nahdlatul Ulama University of Sidoarjo",
+      "akronim": "UNUSIDA",
+      "tahun_berdiri": 2014,
+      "lokasi": "Sidoarjo",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Katolik Widya Mandala Surabaya",
+      "nama_inggris": "Widya Mandala Catholic University Surabaya",
+      "akronim": "UKWMS",
+      "tahun_berdiri": 1960,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Wijaya Kusuma Surabaya",
+      "nama_inggris": "Wijaya Kusuma University Surabaya",
+      "akronim": "UWKS",
+      "tahun_berdiri": 1981,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas KH. Bahaudin Mudhary Madura",
+      "nama_inggris": "University of KH. Bahaudin Mudhary Madura",
+      "akronim": "UNIBA Madura",
+      "tahun_berdiri": 2019,
+      "lokasi": "Sumenep",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas \"W.R. Supratman\"",
+      "nama_inggris": "WR Supratman University",
+      "akronim": "UNIPRA",
+      "tahun_berdiri": 1985,
+      "lokasi": "Surabaya",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Islam Lamongan",
+      "nama_inggris": "Islamic University of Lamongan",
+      "akronim": "UNISLA",
+      "tahun_berdiri": 1999,
+      "lokasi": "Lamongan",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Universitas Islam Balitar",
+      "nama_inggris": "Balitar Islamic University",
+      "akronim": "Unisba Blitar",
+      "tahun_berdiri": 2003,
+      "lokasi": "Blitar",
+      "provinsi": "Jawa Timur"
+    },
+    {
+      "nama": "Sekolah Tinggi Manajemen Informatika dan Komputer Widya Dharma",
+      "nama_inggris": "Widya Dharma School of Information Management and Computer",
+      "akronim": "STMIK Widya Dharma",
+      "tahun_berdiri": 2007,
+      "lokasi": "Pontianak",
+      "provinsi": "Kalimantan Barat"
+    },
+    {
+      "nama": "Universitas Katolik De La Salle Manado",
+      "nama_inggris": "De La Salle Catholic University of Manado",
+      "akronim": "UKDLS",
+      "tahun_berdiri": 2000,
+      "lokasi": "Manado",
+      "provinsi": "Sulawesi Utara"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Manado",
+      "nama_inggris": "Muhammadiyah University of Manado",
+      "akronim": "UMM",
+      "tahun_berdiri": 2022,
+      "lokasi": "Manado",
+      "provinsi": "Sulawesi Utara"
+    },
+    {
+      "nama": "Universitas Klabat",
+      "nama_inggris": "Klabat University",
+      "akronim": "Unklab",
+      "tahun_berdiri": 1965,
+      "lokasi": "Minahasa Utara",
+      "provinsi": "Sulawesi Utara"
+    },
+    {
+      "nama": "Universitas Kristen Indonesia Tomohon",
+      "nama_inggris": "Indonesia Christian University of Tomohon",
+      "akronim": "UKIT",
+      "tahun_berdiri": 1966,
+      "lokasi": "Tomohon",
+      "provinsi": "Sulawesi Utara"
+    },
+    {
+      "nama": "Universitas Sariputra Indonesia Tomohon",
+      "nama_inggris": "Indonesia Sariputra University of Tomohon",
+      "akronim": "Unsrit",
+      "tahun_berdiri": 1999,
+      "lokasi": "Tomohon",
+      "provinsi": "Sulawesi Utara"
+    },
+    {
+      "nama": "STMIK Adhi Guna",
+      "nama_inggris": "STMIK Adhi Guna University",
+      "akronim": "",
+      "tahun_berdiri": 2001,
+      "lokasi": "Palu",
+      "provinsi": "Sulawesi Tengah"
+    },
+    {
+      "nama": "STMIK Bina Mulia Palu",
+      "nama_inggris": "STMIK Bina Mulia Palu University",
+      "akronim": "",
+      "tahun_berdiri": 2000,
+      "lokasi": "Palu",
+      "provinsi": "Sulawesi Tengah"
+    },
+    {
+      "nama": "Universitas Alkhairaat",
+      "nama_inggris": "Alkhairaat University",
+      "akronim": "",
+      "tahun_berdiri": 1964,
+      "lokasi": "Palu",
+      "provinsi": "Sulawesi Tengah"
+    },
+    {
+      "nama": "Universitas Fajar",
+      "nama_inggris": "Universitas of Fajar",
+      "akronim": "UNIFA",
+      "tahun_berdiri": 2008,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Islam Makassar",
+      "nama_inggris": "Islamic University of Makassar",
+      "akronim": "UIM",
+      "tahun_berdiri": 1966,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Makassar",
+      "nama_inggris": "Muhammadiyah University of Makassar",
+      "akronim": "Unismuh",
+      "tahun_berdiri": 1963,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Pepabri Makassar",
+      "nama_inggris": "Pepabri University of Makassar",
+      "akronim": "",
+      "tahun_berdiri": 1978,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Muslim Indonesia",
+      "nama_inggris": "Muslim University of Indonesia",
+      "akronim": "UMI",
+      "tahun_berdiri": 1954,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Bosowa",
+      "nama_inggris": "Bosowa University",
+      "akronim": "Unibos",
+      "tahun_berdiri": 1985,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Pejuang Republik Indonesia",
+      "nama_inggris": "Pejuang University of Republic Indonesia",
+      "akronim": "UPRI",
+      "tahun_berdiri": 1959,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Handayani Makassar",
+      "nama_inggris": "Handayani University of Makassar",
+      "akronim": "UHM",
+      "tahun_berdiri": 1996,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Sekolah Tinggi Manajemen Informatika dan Komputer (STMIK) Kharisma",
+      "nama_inggris": "Kharisma Management Information and Computer High School",
+      "akronim": "STMIK Kharisma",
+      "tahun_berdiri": 2000,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "STIA Abdul Haris Makassar",
+      "nama_inggris": "Abdul Haris Makassar School of Administrative Hight School",
+      "akronim": "STIA AHM",
+      "tahun_berdiri": 2004,
+      "lokasi": "Makassar",
+      "provinsi": "Sulawesi Selatan"
+    },
+    {
+      "nama": "Universitas Markandeya",
+      "nama_inggris": "Markandeya University",
+      "akronim": "UNDEYA",
+      "tahun_berdiri": 2009,
+      "lokasi": "Bangli",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Universitas Dwijendra",
+      "nama_inggris": "",
+      "akronim": "DWIJENDRA",
+      "tahun_berdiri": "",
+      "lokasi": "Denpasar",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Universitas Panji Sakti",
+      "nama_inggris": "Panji Sakti University",
+      "akronim": "UNIPAS",
+      "tahun_berdiri": 1985,
+      "lokasi": "Singaraja",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Universitas Pendidikan Nasional",
+      "nama_inggris": "undiknas university",
+      "akronim": "UNDIKNAS",
+      "tahun_berdiri": "",
+      "lokasi": "Denpasar",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Universitas Primakara",
+      "nama_inggris": "Primakara University",
+      "akronim": "PRIME-U",
+      "tahun_berdiri": 2013,
+      "lokasi": "Denpasar",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Universitas Warmadewa",
+      "nama_inggris": "Warmadewa University",
+      "akronim": "UNWAR",
+      "tahun_berdiri": 1984,
+      "lokasi": "Denpasar",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "STMIK Bandung Bali",
+      "nama_inggris": "",
+      "akronim": "",
+      "tahun_berdiri": "",
+      "lokasi": "Badung",
+      "provinsi": "Bali"
+    },
+    {
+      "nama": "Sekolah Tinggi Pariwisata Mataram",
+      "nama_inggris": "Mataram Tourism Insitute",
+      "akronim": "STPM",
+      "tahun_berdiri": 1997,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas 45 Mataram",
+      "nama_inggris": "45 University Mataram",
+      "akronim": "",
+      "tahun_berdiri": 1983,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Islam Al-Azhar Mataram",
+      "nama_inggris": "Al-Azhar Islam University",
+      "akronim": "UNIZAR",
+      "tahun_berdiri": "",
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Mahasaraswati Mataram",
+      "nama_inggris": "Mahasaraswati University",
+      "akronim": "UNMAN",
+      "tahun_berdiri": "",
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Gunung Rinjani",
+      "nama_inggris": "Gunung Rinjani University",
+      "akronim": "UGR",
+      "tahun_berdiri": 1996,
+      "lokasi": "Selong",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Nahdlatun Wathan",
+      "nama_inggris": "Nahdlatun Wathan University",
+      "akronim": "UNW",
+      "tahun_berdiri": 1987,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Samawa",
+      "nama_inggris": "Samawa University",
+      "akronim": "UNSA",
+      "tahun_berdiri": 1997,
+      "lokasi": "Sumbawa Besar",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Cordova Indonesia",
+      "nama_inggris": "Cordova Indonesian University",
+      "akronim": "UNDOVA",
+      "tahun_berdiri": "",
+      "lokasi": "Taliwang, Sumbawa Barat",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Mataram",
+      "nama_inggris": "Muhammadiyah University",
+      "akronim": "Muhammadiyah",
+      "tahun_berdiri": 1981,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Sekolah Tinggi Manajemen Informatika Bumi Gora",
+      "nama_inggris": "",
+      "akronim": "STMIK",
+      "tahun_berdiri": 1987,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "IKIP Mataram",
+      "nama_inggris": "",
+      "akronim": "",
+      "tahun_berdiri": "",
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Sekolah Tinggi Ilmu Akuntansi Mataram",
+      "nama_inggris": "",
+      "akronim": "STIA",
+      "tahun_berdiri": 1986,
+      "lokasi": "Mataram",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Institut Teknologi Robotik",
+      "nama_inggris": "",
+      "akronim": "",
+      "tahun_berdiri": "Jonggat, Lombok Tengah",
+      "lokasi": "",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "IKIP Bima",
+      "nama_inggris": "",
+      "akronim": "",
+      "tahun_berdiri": "",
+      "lokasi": "Bima",
+      "provinsi": "Nusa Tenggara Barat"
+    },
+    {
+      "nama": "Universitas Kristen Artha Wacana",
+      "nama_inggris": "Artha Wacana Christian University",
+      "akronim": "UKAW",
+      "tahun_berdiri": 1985,
+      "lokasi": "Kupang",
+      "provinsi": "Nusa Tenggara Timur"
+    },
+    {
+      "nama": "Sekolah Tinggi Keguruan dan Ilmu Pendidikan Simbosis",
+      "nama_inggris": "",
+      "akronim": "",
+      "tahun_berdiri": 2014,
+      "lokasi": "Ende",
+      "provinsi": "Nusa Tenggara Timur"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Perguruan Tinggi Swasta di Indonesia - Free Download",
+    "description": "Daftar perguruan tinggi swasta (universitas, institut, sekolah tinggi) di Indonesia per provinsi dengan nama dalam bahasa Inggris, akronim, tahun berdiri, dan lokasi. Contains 243 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Perguruan Tinggi Swasta di Indonesia | ListBase",
+    "seo_description": "Download Daftar Perguruan Tinggi Swasta di Indonesia — 243 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 243 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_perguruan_tinggi_swasta_di_Indonesia"
+    ]
+  }
+}
