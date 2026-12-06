@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-06T02:21:54.990Z",
-  "total_datasets": 694,
-  "total_records": 664083,
+  "generated": "2026-12-06T02:22:03.193Z",
+  "total_datasets": 695,
+  "total_records": 664117,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2309,6 +2309,31 @@
         "xlsx": {
           "name": "id-penyelenggara-kupva_ID.xlsx",
           "size": 320653
+        }
+      }
+    },
+    {
+      "id": "id-simpanan-bank-per-provinsi",
+      "name": "Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026)",
+      "category": "finance",
+      "record_count": 34,
+      "columns": [
+        "provinsi",
+        "peringkat_2026",
+        "simpanan_2026_triliun_rp",
+        "simpanan_2022_triliun_rp"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_provinsi_Indonesia_menurut_simpanan_perbankan",
+      "updated": "2026-12",
+      "size": 7159,
+      "files": {
+        "csv": {
+          "name": "id-simpanan-bank-per-provinsi_ID.csv",
+          "size": 1128
+        },
+        "xlsx": {
+          "name": "id-simpanan-bank-per-provinsi_ID.xlsx",
+          "size": 7696
         }
       }
     },

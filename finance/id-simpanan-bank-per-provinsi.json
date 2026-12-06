@@ -1,0 +1,250 @@
+{
+  "id": "id-simpanan-bank-per-provinsi",
+  "name": "Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026)",
+  "title": "Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026)",
+  "description": "Jumlah simpanan (dana pihak ketiga) di bank per provinsi di Indonesia dalam triliun rupiah untuk tahun 2026 dan 2022, beserta peringkat 2026. Pembagian wilayah mengikuti 34 provinsi (Papua belum dipecah).",
+  "category": "finance",
+  "source": "https://id.wikipedia.org/wiki/Daftar_provinsi_Indonesia_menurut_simpanan_perbankan",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_provinsi_Indonesia_menurut_simpanan_perbankan",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    },
+    {
+      "key": "peringkat_2026",
+      "label": "Peringkat 2026",
+      "type": "number"
+    },
+    {
+      "key": "simpanan_2026_triliun_rp",
+      "label": "Simpanan 2026 Triliun Rp",
+      "type": "number"
+    },
+    {
+      "key": "simpanan_2022_triliun_rp",
+      "label": "Simpanan 2022 Triliun Rp",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provinsi": "DKI Jakarta",
+      "peringkat_2026": 1,
+      "simpanan_2026_triliun_rp": 5134,
+      "simpanan_2022_triliun_rp": 5100
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "peringkat_2026": 2,
+      "simpanan_2026_triliun_rp": 855,
+      "simpanan_2022_triliun_rp": 703
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "peringkat_2026": 3,
+      "simpanan_2026_triliun_rp": 772,
+      "simpanan_2022_triliun_rp": 639
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "peringkat_2026": 4,
+      "simpanan_2026_triliun_rp": 494,
+      "simpanan_2022_triliun_rp": 377
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "peringkat_2026": 5,
+      "simpanan_2026_triliun_rp": 354,
+      "simpanan_2022_triliun_rp": 297
+    },
+    {
+      "provinsi": "Banten",
+      "peringkat_2026": 6,
+      "simpanan_2026_triliun_rp": 354,
+      "simpanan_2022_triliun_rp": 271
+    },
+    {
+      "provinsi": "Bali",
+      "peringkat_2026": 7,
+      "simpanan_2026_triliun_rp": 206,
+      "simpanan_2022_triliun_rp": 118
+    },
+    {
+      "provinsi": "Kalimantan Timur",
+      "peringkat_2026": 8,
+      "simpanan_2026_triliun_rp": 153,
+      "simpanan_2022_triliun_rp": 129
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "peringkat_2026": 9,
+      "simpanan_2026_triliun_rp": 155,
+      "simpanan_2022_triliun_rp": 112
+    },
+    {
+      "provinsi": "Riau",
+      "peringkat_2026": 10,
+      "simpanan_2026_triliun_rp": 140,
+      "simpanan_2022_triliun_rp": 116
+    },
+    {
+      "provinsi": "Kepulauan Riau",
+      "peringkat_2026": 11,
+      "simpanan_2026_triliun_rp": 123,
+      "simpanan_2022_triliun_rp": 70
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "peringkat_2026": 12,
+      "simpanan_2026_triliun_rp": 122,
+      "simpanan_2022_triliun_rp": 102
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "peringkat_2026": 13,
+      "simpanan_2026_triliun_rp": 102,
+      "simpanan_2022_triliun_rp": 69
+    },
+    {
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "peringkat_2026": 14,
+      "simpanan_2026_triliun_rp": 96,
+      "simpanan_2022_triliun_rp": 77
+    },
+    {
+      "provinsi": "Kalimantan Barat",
+      "peringkat_2026": 15,
+      "simpanan_2026_triliun_rp": 98,
+      "simpanan_2022_triliun_rp": 73
+    },
+    {
+      "provinsi": "Lampung",
+      "peringkat_2026": 16,
+      "simpanan_2026_triliun_rp": 78,
+      "simpanan_2022_triliun_rp": 54
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "peringkat_2026": 17,
+      "simpanan_2026_triliun_rp": 67,
+      "simpanan_2022_triliun_rp": 53
+    },
+    {
+      "provinsi": "Kalimantan Tengah",
+      "peringkat_2026": 18,
+      "simpanan_2026_triliun_rp": 58,
+      "simpanan_2022_triliun_rp": 35
+    },
+    {
+      "provinsi": "Jambi",
+      "peringkat_2026": 19,
+      "simpanan_2026_triliun_rp": 55,
+      "simpanan_2022_triliun_rp": 40
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "peringkat_2026": 20,
+      "simpanan_2026_triliun_rp": 52,
+      "simpanan_2022_triliun_rp": 41
+    },
+    {
+      "provinsi": "Papua",
+      "peringkat_2026": 21,
+      "simpanan_2026_triliun_rp": 52,
+      "simpanan_2022_triliun_rp": 47
+    },
+    {
+      "provinsi": "Aceh",
+      "peringkat_2026": 22,
+      "simpanan_2026_triliun_rp": 52,
+      "simpanan_2022_triliun_rp": 40
+    },
+    {
+      "provinsi": "Sulawesi Tengah",
+      "peringkat_2026": 23,
+      "simpanan_2026_triliun_rp": 47,
+      "simpanan_2022_triliun_rp": 30
+    },
+    {
+      "provinsi": "Nusa Tenggara Timur",
+      "peringkat_2026": 24,
+      "simpanan_2026_triliun_rp": 40,
+      "simpanan_2022_triliun_rp": 34
+    },
+    {
+      "provinsi": "Sulawesi Tenggara",
+      "peringkat_2026": 25,
+      "simpanan_2026_triliun_rp": 38,
+      "simpanan_2022_triliun_rp": 30
+    },
+    {
+      "provinsi": "Sulawesi Utara",
+      "peringkat_2026": 26,
+      "simpanan_2026_triliun_rp": 36,
+      "simpanan_2022_triliun_rp": 27
+    },
+    {
+      "provinsi": "Bangka Belitung",
+      "peringkat_2026": 27,
+      "simpanan_2026_triliun_rp": 34,
+      "simpanan_2022_triliun_rp": 28
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "peringkat_2026": 28,
+      "simpanan_2026_triliun_rp": 25,
+      "simpanan_2022_triliun_rp": 10
+    },
+    {
+      "provinsi": "Bengkulu",
+      "peringkat_2026": 29,
+      "simpanan_2026_triliun_rp": 22,
+      "simpanan_2022_triliun_rp": 18
+    },
+    {
+      "provinsi": "Papua Barat",
+      "peringkat_2026": 30,
+      "simpanan_2026_triliun_rp": 18,
+      "simpanan_2022_triliun_rp": 17
+    },
+    {
+      "provinsi": "Kalimantan Utara",
+      "peringkat_2026": 31,
+      "simpanan_2026_triliun_rp": 18,
+      "simpanan_2022_triliun_rp": 15
+    },
+    {
+      "provinsi": "Maluku",
+      "peringkat_2026": 32,
+      "simpanan_2026_triliun_rp": 17,
+      "simpanan_2022_triliun_rp": 15
+    },
+    {
+      "provinsi": "Sulawesi Barat",
+      "peringkat_2026": 33,
+      "simpanan_2026_triliun_rp": 9,
+      "simpanan_2022_triliun_rp": 8
+    },
+    {
+      "provinsi": "Gorontalo",
+      "peringkat_2026": 34,
+      "simpanan_2026_triliun_rp": 8,
+      "simpanan_2022_triliun_rp": 8
+    }
+  ],
+  "meta": {
+    "title": "Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026) - Free Download",
+    "description": "Jumlah simpanan (dana pihak ketiga) di bank per provinsi di Indonesia dalam triliun rupiah untuk tahun 2026 dan 2022, beserta peringkat 2026. Pembagian wilayah mengikuti 34 provinsi (Papua belum dipecah). Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026) | ListBase",
+    "seo_description": "Download Simpanan Perbankan per Provinsi di Indonesia (2022 dan 2026) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_provinsi_Indonesia_menurut_simpanan_perbankan"
+    ]
+  }
+}
