@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-06T02:22:03.193Z",
-  "total_datasets": 695,
-  "total_records": 664117,
+  "generated": "2026-12-07T02:19:15.078Z",
+  "total_datasets": 696,
+  "total_records": 664154,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2498,6 +2498,30 @@
         "xlsx": {
           "name": "id-hidangan-minahasa_ID.xlsx",
           "size": 7890
+        }
+      }
+    },
+    {
+      "id": "id-hidangan-nasi-indonesia",
+      "name": "Hidangan Nasi Khas Indonesia",
+      "category": "food",
+      "record_count": 37,
+      "columns": [
+        "nama",
+        "asal",
+        "deskripsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_hidangan_nasi",
+      "updated": "2026-12",
+      "size": 10668,
+      "files": {
+        "csv": {
+          "name": "id-hidangan-nasi-indonesia_ID.csv",
+          "size": 6931
+        },
+        "xlsx": {
+          "name": "id-hidangan-nasi-indonesia_ID.xlsx",
+          "size": 10037
         }
       }
     },
