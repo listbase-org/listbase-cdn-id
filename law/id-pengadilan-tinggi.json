@@ -1,0 +1,328 @@
+{
+  "id": "id-pengadilan-tinggi",
+  "name": "Daftar Pengadilan Tinggi di Indonesia",
+  "title": "Daftar Pengadilan Tinggi di Indonesia",
+  "description": "Daftar pengadilan tinggi (pengadilan tingkat banding di lingkungan peradilan umum) di Indonesia beserta tempat kedudukan, dasar hukum pembentukan, wilayah yurisdiksi dan situs web resmi.",
+  "category": "law",
+  "source": "https://id.wikipedia.org/wiki/Pengadilan_tinggi",
+  "source_url": "https://id.wikipedia.org/wiki/Pengadilan_tinggi",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "pengadilan_tinggi",
+      "label": "Pengadilan Tinggi",
+      "type": "string"
+    },
+    {
+      "key": "tempat_kedudukan",
+      "label": "Tempat Kedudukan",
+      "type": "string"
+    },
+    {
+      "key": "dasar_hukum",
+      "label": "Dasar Hukum",
+      "type": "string"
+    },
+    {
+      "key": "yurisdiksi",
+      "label": "Yurisdiksi",
+      "type": "string"
+    },
+    {
+      "key": "situs_web",
+      "label": "Situs Web",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "pengadilan_tinggi": "Pengadilan Tinggi Aceh",
+      "tempat_kedudukan": "Kota Banda Aceh",
+      "dasar_hukum": "UU 16/1968",
+      "yurisdiksi": "Provinsi Aceh",
+      "situs_web": "https://www.pt-nad.go.id/"
+    },
+    {
+      "no": 2,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sumatera Utara",
+      "tempat_kedudukan": "Kota Medan",
+      "dasar_hukum": "UU Drt 1/1951",
+      "yurisdiksi": "Provinsi Sumatera Utara",
+      "situs_web": "https://pt-medan.go.id/"
+    },
+    {
+      "no": 3,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sumatera Barat",
+      "tempat_kedudukan": "Kota Padang",
+      "dasar_hukum": "UU 21/1965",
+      "yurisdiksi": "Provinsi Sumatera Barat",
+      "situs_web": "https://pt-padang.go.id/"
+    },
+    {
+      "no": 4,
+      "pengadilan_tinggi": "Pengadilan Tinggi Riau",
+      "tempat_kedudukan": "Kota Pekanbaru",
+      "dasar_hukum": "UU 13/1982",
+      "yurisdiksi": "Provinsi Riau",
+      "situs_web": "https://pt-riau.go.id/"
+    },
+    {
+      "no": 5,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kepulauan Riau",
+      "tempat_kedudukan": "Kota Tanjungpinang",
+      "dasar_hukum": "UU 9/2021",
+      "yurisdiksi": "Provinsi Kepulauan Riau",
+      "situs_web": "https://pt-kepri.go.id/"
+    },
+    {
+      "no": 6,
+      "pengadilan_tinggi": "Pengadilan Tinggi Jambi",
+      "tempat_kedudukan": "Kota Jambi",
+      "dasar_hukum": "UU 14/1982",
+      "yurisdiksi": "Provinsi Jambi",
+      "situs_web": "https://www.pt-jambi.go.id/main/"
+    },
+    {
+      "no": 7,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sumatera Selatan",
+      "tempat_kedudukan": "Kota Palembang",
+      "dasar_hukum": "UU 11/1964",
+      "yurisdiksi": "Provinsi Sumatera Selatan",
+      "situs_web": "https://pt-palembang.go.id/"
+    },
+    {
+      "no": 8,
+      "pengadilan_tinggi": "Pengadilan Tinggi Bangka Belitung",
+      "tempat_kedudukan": "Kota Pangkalpinang",
+      "dasar_hukum": "UU 13/2004",
+      "yurisdiksi": "Provinsi Bangka Belitung",
+      "situs_web": "https://pt-babel.go.id/"
+    },
+    {
+      "no": 9,
+      "pengadilan_tinggi": "Pengadilan Tinggi Bengkulu",
+      "tempat_kedudukan": "Kota Bengkulu",
+      "dasar_hukum": "UU 15/1982",
+      "yurisdiksi": "Provinsi Bengkulu",
+      "situs_web": "https://www.pt-bengkulu.go.id/"
+    },
+    {
+      "no": 10,
+      "pengadilan_tinggi": "Pengadilan Tinggi Lampung",
+      "tempat_kedudukan": "Kota Bandar Lampung",
+      "dasar_hukum": "UU 9/1980",
+      "yurisdiksi": "Provinsi Lampung",
+      "situs_web": "http://pt-tanjungkarang.go.id/index.php"
+    },
+    {
+      "no": 11,
+      "pengadilan_tinggi": "Pengadilan Tinggi Banten",
+      "tempat_kedudukan": "Kota Serang",
+      "dasar_hukum": "UU 12/2004",
+      "yurisdiksi": "Provinsi Banten",
+      "situs_web": "https://pt-banten.go.id/"
+    },
+    {
+      "no": 12,
+      "pengadilan_tinggi": "Pengadilan Tinggi DKI Jakarta",
+      "tempat_kedudukan": "Kota Jakarta Pusat",
+      "dasar_hukum": "UU Drt 18/1950 UU Drt 1/1951",
+      "yurisdiksi": "Provinsi DKI Jakarta",
+      "situs_web": "https://www.pt-jakarta.go.id/"
+    },
+    {
+      "no": 13,
+      "pengadilan_tinggi": "Pengadilan Tinggi Jawa Barat",
+      "tempat_kedudukan": "Kota Bandung",
+      "dasar_hukum": "UU 1/1969",
+      "yurisdiksi": "Provinsi Jawa Barat",
+      "situs_web": "https://pt-bandung.go.id/"
+    },
+    {
+      "no": 14,
+      "pengadilan_tinggi": "Pengadilan Tinggi Jawa Tengah",
+      "tempat_kedudukan": "Kota Semarang",
+      "dasar_hukum": "UU Drt 7/1959",
+      "yurisdiksi": "Provinsi Jawa Tengah",
+      "situs_web": "https://pt-semarang.go.id"
+    },
+    {
+      "no": 15,
+      "pengadilan_tinggi": "Pengadilan Tinggi DI Yogyakarta",
+      "tempat_kedudukan": "Kota Yogyakarta",
+      "dasar_hukum": "UU 7/1980",
+      "yurisdiksi": "Provinsi Daerah Istimewa Yogyakarta",
+      "situs_web": "https://www.pt-yogyakarta.go.id/"
+    },
+    {
+      "no": 16,
+      "pengadilan_tinggi": "Pengadilan Tinggi Jawa Timur",
+      "tempat_kedudukan": "Kota Surabaya",
+      "dasar_hukum": "UU Drt 1/1951",
+      "yurisdiksi": "Provinsi Jawa Timur",
+      "situs_web": "http://www.pt-surabaya.go.id/"
+    },
+    {
+      "no": 17,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kalimantan Selatan",
+      "tempat_kedudukan": "Kota Banjarmasin",
+      "dasar_hukum": "UU 20/1965",
+      "yurisdiksi": "Provinsi Kalimantan Selatan",
+      "situs_web": "https://pt-banjarmasin.go.id/web/"
+    },
+    {
+      "no": 18,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kalimantan Tengah",
+      "tempat_kedudukan": "Kota Palangka Raya",
+      "dasar_hukum": "UU 8/1980",
+      "yurisdiksi": "Provinsi Kalimantan Tengah",
+      "situs_web": "https://www.pt-palangkaraya.go.id/"
+    },
+    {
+      "no": 19,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kalimantan Barat",
+      "tempat_kedudukan": "Kota Pontianak",
+      "dasar_hukum": "UU 5/1978",
+      "yurisdiksi": "Provinsi Kalimantan Barat",
+      "situs_web": "https://www.pt-pontianak.go.id/main/"
+    },
+    {
+      "no": 20,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kalimantan Timur",
+      "tempat_kedudukan": "Kota Samarinda",
+      "dasar_hukum": "UU 17/1982",
+      "yurisdiksi": "Provinsi Kalimantan Timur",
+      "situs_web": "https://pt-samarinda.go.id/"
+    },
+    {
+      "no": 21,
+      "pengadilan_tinggi": "Pengadilan Tinggi Kalimantan Utara",
+      "tempat_kedudukan": "Tanjung Selor, Kabupaten Bulungan",
+      "dasar_hukum": "UU 9/2021",
+      "yurisdiksi": "Provinsi Kalimantan Utara",
+      "situs_web": "https://pt-kaltara.go.id/id/"
+    },
+    {
+      "no": 22,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sulawesi Selatan",
+      "tempat_kedudukan": "Kota Makassar",
+      "dasar_hukum": "UU Drt 1/1951",
+      "yurisdiksi": "Provinsi Sulawesi Selatan",
+      "situs_web": "https://www.pt-makassar.go.id/"
+    },
+    {
+      "no": 23,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sulawesi Barat",
+      "tempat_kedudukan": "Kabupaten Mamuju",
+      "dasar_hukum": "UU 9/2021",
+      "yurisdiksi": "Provinsi Sulawesi Barat",
+      "situs_web": "https://pt-sulbar.go.id/"
+    },
+    {
+      "no": 24,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sulawesi Tengah",
+      "tempat_kedudukan": "Kota Palu",
+      "dasar_hukum": "UU 18/1982",
+      "yurisdiksi": "Provinsi Sulawesi Tengah",
+      "situs_web": "https://pt-palu.go.id/"
+    },
+    {
+      "no": 25,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sulawesi Tenggara",
+      "tempat_kedudukan": "Kota Kendari",
+      "dasar_hukum": "UU 19/1982",
+      "yurisdiksi": "Provinsi Sulawesi Tenggara",
+      "situs_web": "https://www.pt-sultra.go.id/main/"
+    },
+    {
+      "no": 26,
+      "pengadilan_tinggi": "Pengadilan Tinggi Sulawesi Utara",
+      "tempat_kedudukan": "Kota Manado",
+      "dasar_hukum": "UU 12/1968",
+      "yurisdiksi": "Provinsi Sulawesi Utara",
+      "situs_web": "https://pt-manado.go.id/"
+    },
+    {
+      "no": 27,
+      "pengadilan_tinggi": "Pengadilan Tinggi Gorontalo",
+      "tempat_kedudukan": "Kota Gorontalo",
+      "dasar_hukum": "UU 14/2004",
+      "yurisdiksi": "Provinsi Gorontalo",
+      "situs_web": "https://pt-gorontalo.go.id/"
+    },
+    {
+      "no": 28,
+      "pengadilan_tinggi": "Pengadilan Tinggi Bali",
+      "tempat_kedudukan": "Kota Denpasar",
+      "dasar_hukum": "UU 1/1965",
+      "yurisdiksi": "Provinsi Bali",
+      "situs_web": "https://pt-denpasar.go.id/new/"
+    },
+    {
+      "no": 29,
+      "pengadilan_tinggi": "Pengadilan Tinggi Nusa Tenggara Barat",
+      "tempat_kedudukan": "Kota Mataram",
+      "dasar_hukum": "UU 16/1982",
+      "yurisdiksi": "Provinsi Nusa Tenggara Barat",
+      "situs_web": "https://pt-mataram.go.id/"
+    },
+    {
+      "no": 30,
+      "pengadilan_tinggi": "Pengadilan Tinggi Nusa Tenggara Timur",
+      "tempat_kedudukan": "Kota Kupang",
+      "dasar_hukum": "UU 6/1978",
+      "yurisdiksi": "Provinsi Nusa Tenggara Timur",
+      "situs_web": "https://pt-kupang.go.id/"
+    },
+    {
+      "no": 31,
+      "pengadilan_tinggi": "Pengadilan Tinggi Maluku",
+      "tempat_kedudukan": "Kota Ambon",
+      "dasar_hukum": "UU 4/1966",
+      "yurisdiksi": "Provinsi Maluku",
+      "situs_web": "https://pt-ambon.go.id/"
+    },
+    {
+      "no": 32,
+      "pengadilan_tinggi": "Pengadilan Tinggi Maluku Utara",
+      "tempat_kedudukan": "Sofifi, Kota Tidore Kepulauan",
+      "dasar_hukum": "UU 11/2004",
+      "yurisdiksi": "Provinsi Maluku Utara",
+      "situs_web": "https://pt-malukuutara.go.id/"
+    },
+    {
+      "no": 33,
+      "pengadilan_tinggi": "Pengadilan Tinggi Papua",
+      "tempat_kedudukan": "Kota Jayapura",
+      "dasar_hukum": "Perpres 12/1963",
+      "yurisdiksi": "Provinsi Papua, Provinsi Papua Tengah, Provinsi Papua Pegunungan",
+      "situs_web": "https://www.pt-jayapura.go.id/"
+    },
+    {
+      "no": 34,
+      "pengadilan_tinggi": "Pengadilan Tinggi Papua Barat",
+      "tempat_kedudukan": "Kabupaten Manokwari",
+      "dasar_hukum": "UU 9/2021",
+      "yurisdiksi": "Provinsi Papua Barat, Provinsi Papua Barat Daya",
+      "situs_web": "https://pt-papuabarat.go.id/"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Pengadilan Tinggi di Indonesia - Free Download",
+    "description": "Daftar pengadilan tinggi (pengadilan tingkat banding di lingkungan peradilan umum) di Indonesia beserta tempat kedudukan, dasar hukum pembentukan, wilayah yurisdiksi dan situs web resmi. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Pengadilan Tinggi di Indonesia | ListBase",
+    "seo_description": "Download Daftar Pengadilan Tinggi di Indonesia — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Pengadilan_tinggi"
+    ]
+  }
+}

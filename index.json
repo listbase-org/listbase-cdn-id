@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-07T02:19:24.329Z",
-  "total_datasets": 697,
-  "total_records": 664208,
+  "generated": "2026-12-07T02:19:56.114Z",
+  "total_datasets": 698,
+  "total_records": 664242,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -8177,6 +8177,33 @@
         "xlsx": {
           "name": "id-menteri-hukum_ID.xlsx",
           "size": 9905
+        }
+      }
+    },
+    {
+      "id": "id-pengadilan-tinggi",
+      "name": "Daftar Pengadilan Tinggi di Indonesia",
+      "category": "law",
+      "record_count": 34,
+      "columns": [
+        "no",
+        "pengadilan_tinggi",
+        "tempat_kedudukan",
+        "dasar_hukum",
+        "yurisdiksi",
+        "situs_web"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Pengadilan_tinggi",
+      "updated": "2026-12",
+      "size": 10988,
+      "files": {
+        "csv": {
+          "name": "id-pengadilan-tinggi_ID.csv",
+          "size": 4379
+        },
+        "xlsx": {
+          "name": "id-pengadilan-tinggi_ID.xlsx",
+          "size": 8788
         }
       }
     },
