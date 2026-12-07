@@ -1,0 +1,370 @@
+{
+  "id": "id-tanaman-obat-keluarga",
+  "name": "Tanaman Obat Keluarga (TOGA)",
+  "title": "Tanaman Obat Keluarga (TOGA)",
+  "description": "Daftar tanaman obat keluarga (TOGA) yang umum di Indonesia beserta nama ilmiah, bagian tanaman yang digunakan, serta khasiat dan manfaat tradisionalnya.",
+  "category": "health",
+  "source": "https://id.wikipedia.org/wiki/Tanaman_obat_keluarga",
+  "source_url": "https://id.wikipedia.org/wiki/Tanaman_obat_keluarga",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "nama_tanaman",
+      "label": "Nama Tanaman",
+      "type": "string"
+    },
+    {
+      "key": "nama_ilmiah",
+      "label": "Nama Ilmiah",
+      "type": "string"
+    },
+    {
+      "key": "bagian_yang_digunakan",
+      "label": "Bagian Yang Digunakan",
+      "type": "string"
+    },
+    {
+      "key": "khasiat_dan_manfaat",
+      "label": "Khasiat Dan Manfaat",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama_tanaman": "Daun dewa",
+      "nama_ilmiah": "Gynura Segetum",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati muntah darah dan payudara bengkak"
+    },
+    {
+      "nama_tanaman": "Seledri",
+      "nama_ilmiah": "Apium graveolens L.",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati tekanan darah tinggi"
+    },
+    {
+      "nama_tanaman": "Belimbing",
+      "nama_ilmiah": "",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati tekanan darah tinggi"
+    },
+    {
+      "nama_tanaman": "Kelor",
+      "nama_ilmiah": "",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati panas dalam dan demam"
+    },
+    {
+      "nama_tanaman": "Daun bayam duri",
+      "nama_ilmiah": "",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati kurang darah"
+    },
+    {
+      "nama_tanaman": "Kangkung",
+      "nama_ilmiah": "Ipomoea aquatica",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati insomnia"
+    },
+    {
+      "nama_tanaman": "Saga",
+      "nama_ilmiah": "Abrus precatorius",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati batuk dan seriawan"
+    },
+    {
+      "nama_tanaman": "Pacar cina",
+      "nama_ilmiah": "Aglaiae ordorota Lour",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati penyakit gonorrhoe (penyakit kelamin)"
+    },
+    {
+      "nama_tanaman": "Landep",
+      "nama_ilmiah": "Barleriae prionitis L.",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati reumatik"
+    },
+    {
+      "nama_tanaman": "Miana",
+      "nama_ilmiah": "Coleus atropurpureus Bentham",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati wasir"
+    },
+    {
+      "nama_tanaman": "Pepaya",
+      "nama_ilmiah": "Carica papaya L.",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati demam dan disentri"
+    },
+    {
+      "nama_tanaman": "Jintan",
+      "nama_ilmiah": "Trachyspermum roxburghianum syn. Carum roxburghianum",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati batuk, mules, dan seriawan"
+    },
+    {
+      "nama_tanaman": "Pegagan",
+      "nama_ilmiah": "Cantella asiatica Urban",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati seriawan dan bersifat astringensia (mampu membasmi bakteri)"
+    },
+    {
+      "nama_tanaman": "Blustru",
+      "nama_ilmiah": "Luffa cylindrice Roem",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Bersifat diuretik (peluruh air seni)"
+    },
+    {
+      "nama_tanaman": "Kemuning",
+      "nama_ilmiah": "Murrayae paniculata Jack",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati penyakit gonorrhoe"
+    },
+    {
+      "nama_tanaman": "Murbei",
+      "nama_ilmiah": "Morus indica Rumph",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Bersifat diuretik"
+    },
+    {
+      "nama_tanaman": "Kumis kucing",
+      "nama_ilmiah": "Orthosiphon stamineus Benth",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Bersifat diuretik"
+    },
+    {
+      "nama_tanaman": "Sirih",
+      "nama_ilmiah": "Chavica betle L.",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati batuk, antiseptika (membunuh mikroorganisme berbahaya), dan obat kumur"
+    },
+    {
+      "nama_tanaman": "Randu",
+      "nama_ilmiah": "Ceiba pentandra Gaerth",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Sebagai obat mencret dan kumur"
+    },
+    {
+      "nama_tanaman": "Salam",
+      "nama_ilmiah": "Eugenia polyantha Wight",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Bersifat astringensia"
+    },
+    {
+      "nama_tanaman": "Jambu biji",
+      "nama_ilmiah": "Psidium guajava L.",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati mencret"
+    },
+    {
+      "nama_tanaman": "Sukun",
+      "nama_ilmiah": "Arthocarpus communis",
+      "bagian_yang_digunakan": "Daun",
+      "khasiat_dan_manfaat": "Mengobati ginjal, jantung, liver, sakit gigi,pencernaan, menurunkan kolesterol, asam urat [ butuh rujukan ]"
+    },
+    {
+      "nama_tanaman": "Kayu manis",
+      "nama_ilmiah": "Cinnamomum burmanii",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Mengobati penyakit batuk dan sesak napas, nyeri lambung, perut kembung, diare, reumatik, dan menghangatkan lambung"
+    },
+    {
+      "nama_tanaman": "Dadap ayam",
+      "nama_ilmiah": "Erythrina varigata Linn.Var.orientalis",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Mengobati asma"
+    },
+    {
+      "nama_tanaman": "Pulasari",
+      "nama_ilmiah": "Alyxia stellata Roem",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Obat perut kembung"
+    },
+    {
+      "nama_tanaman": "Bratawali",
+      "nama_ilmiah": "Tonospora rumphii Boerl",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Mengobati demam, sakit kuning, obat cacingan, kudis, dan diabetes"
+    },
+    {
+      "nama_tanaman": "Kemukus",
+      "nama_ilmiah": "Piper cubeba L.",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Obat radang selaput lendir saluran kemih"
+    },
+    {
+      "nama_tanaman": "Jeruk nipis",
+      "nama_ilmiah": "Citrus aurantifolia",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Sebagai antiseptik, sehingga dapat dipakai sebagai obat kumur"
+    },
+    {
+      "nama_tanaman": "Delima",
+      "nama_ilmiah": "Punice granatum L.",
+      "bagian_yang_digunakan": "Batang",
+      "khasiat_dan_manfaat": "Sebagai anti cacing pita (obat antelmentika)"
+    },
+    {
+      "nama_tanaman": "Jeruk nipis",
+      "nama_ilmiah": "Citrus aurantifolia",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Mengobati penyakit demam, batuk kronis, kurang darah, menghentikan kebiasaan merokok, menghilangkan bau badan, menyegarkan tubuh, dan memperlancar buang air kecil"
+    },
+    {
+      "nama_tanaman": "Cabai merah",
+      "nama_ilmiah": "Capsicum annuum L.",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Obat gosok untuk penyakit reumatik dan masuk angin"
+    },
+    {
+      "nama_tanaman": "Belimbing wuluh",
+      "nama_ilmiah": "Averrhoa bilimbi",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Mengobati penyakit batuk, melegakan napas, dan mencairkan dahak"
+    },
+    {
+      "nama_tanaman": "Mengkudu",
+      "nama_ilmiah": "Morinda citrifolia",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Mengobati penyakit radang usus, susah buang air kecil, batuk, amandel, difetri, lever, sariawan, tekanan darah tinggi, dan sembelit"
+    },
+    {
+      "nama_tanaman": "Kemukus",
+      "nama_ilmiah": "Piper cubeba L.",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Obat radang selaput lendir saluran kemih"
+    },
+    {
+      "nama_tanaman": "Kapulaga",
+      "nama_ilmiah": "Elettaria cardamomum Maton) dan ketumbar (Coriandrum sativum L.",
+      "bagian_yang_digunakan": "Buah",
+      "khasiat_dan_manfaat": "Obat antikembung"
+    },
+    {
+      "nama_tanaman": "Kecubung",
+      "nama_ilmiah": "Datura metel",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Mengobati penyakit asma, bisul, dan anus turun"
+    },
+    {
+      "nama_tanaman": "Kapur barus",
+      "nama_ilmiah": "Dryobalanops aromatica Gaertn.",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Mengobati gangguan pencernaan"
+    },
+    {
+      "nama_tanaman": "Pinang",
+      "nama_ilmiah": "Areca catecha L.",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Tepung biji pinang berkhasiat sebagai obat antelmentika, terutama terhadap cacing pita"
+    },
+    {
+      "nama_tanaman": "Kedawung",
+      "nama_ilmiah": "Parkia biglobosa Bentham",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Sebagai bahan obat sakit perut, mulas, diare, dan bersifat astringensia"
+    },
+    {
+      "nama_tanaman": "Pala",
+      "nama_ilmiah": "Myristica",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Mengatasi perut kembung, sebagai stimulansia setempat terhadap saluran pencernaan, bahan obat pembius, menyebabkan rasa kantuk, dan memperlambat pernapasan"
+    },
+    {
+      "nama_tanaman": "Jamblang (Eugenia cumini Merr).",
+      "nama_ilmiah": "",
+      "bagian_yang_digunakan": "Biji",
+      "khasiat_dan_manfaat": "Sebagai bahan obat untuk menyembuhkan penyakit kencing manis (diabetes)"
+    },
+    {
+      "nama_tanaman": "Pepaya",
+      "nama_ilmiah": "Carica papaya L.",
+      "bagian_yang_digunakan": "Akar",
+      "khasiat_dan_manfaat": "Obat cacing"
+    },
+    {
+      "nama_tanaman": "Aren",
+      "nama_ilmiah": "Arenga pinnata Merril",
+      "bagian_yang_digunakan": "Akar",
+      "khasiat_dan_manfaat": "Obat diuretik"
+    },
+    {
+      "nama_tanaman": "Pule pandak",
+      "nama_ilmiah": "Rauwolfia serpentina Benth",
+      "bagian_yang_digunakan": "Akar",
+      "khasiat_dan_manfaat": "Obat antihipertensi dan gangguan neuropsikhiatrik, seperti tekanan darah tinggi"
+    },
+    {
+      "nama_tanaman": "Bangle",
+      "nama_ilmiah": "Zingiber cassumunar Roxb.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Mengobati sakit kepala, susah buang air besar, nyeri pada perut, sakit kuning, perut kembung, dan melangsingkan tubuh"
+    },
+    {
+      "nama_tanaman": "Jahe",
+      "nama_ilmiah": "Zingiber officinale Rosc.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Menghangatkan badan, mengobati sakit pinggang, asma, muntah, dan nyeri otot"
+    },
+    {
+      "nama_tanaman": "Kencur",
+      "nama_ilmiah": "Kaempferia galanga L.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Mengobati sakit kepala, obat batuk, melancarkan keringat, dan mengeluarkan dahak"
+    },
+    {
+      "nama_tanaman": "Kunyit",
+      "nama_ilmiah": "Curcuma domestica Val.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Mengobati diare, masuk angin, hepatitis, dan kejang-kejang"
+    },
+    {
+      "nama_tanaman": "Lempuyang",
+      "nama_ilmiah": "Zingiber zerumbet",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Obat pelangsing, penambah nafsu makan, disentri, dan diare"
+    },
+    {
+      "nama_tanaman": "Lengkuas",
+      "nama_ilmiah": "Languas galanga L.Stunzt",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Mengobati panu, serta bersifat antifungi dan anti bakteri"
+    },
+    {
+      "nama_tanaman": "Temu giring",
+      "nama_ilmiah": "Curcuma heynaena Val.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Obat anti cacing, sakit perut, dan melangsingkan tubuh"
+    },
+    {
+      "nama_tanaman": "Temulawak",
+      "nama_ilmiah": "Curcuma xanthorrhiza Roxb.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Mengatasi sembelit, memperbanyak ASI, dan memperkuat sekresi empedu, asam urat, kolesterol, kadar gula darah, maag, mencret"
+    },
+    {
+      "nama_tanaman": "Temu hitam",
+      "nama_ilmiah": "Curcuma aeroginosa Roxb.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "obat anti cacing, mencegah kelesuan, dan memperlancar peredaran darah"
+    },
+    {
+      "nama_tanaman": "Alang-alang",
+      "nama_ilmiah": "Imperata cylindrica Beav.",
+      "bagian_yang_digunakan": "Umbi atau rimpang",
+      "khasiat_dan_manfaat": "Obat untuk memperlancar air seni (diuretik"
+    }
+  ],
+  "meta": {
+    "title": "Tanaman Obat Keluarga (TOGA) - Free Download",
+    "description": "Daftar tanaman obat keluarga (TOGA) yang umum di Indonesia beserta nama ilmiah, bagian tanaman yang digunakan, serta khasiat dan manfaat tradisionalnya. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tanaman Obat Keluarga (TOGA) | ListBase",
+    "seo_description": "Download Tanaman Obat Keluarga (TOGA) — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Tanaman_obat_keluarga"
+    ]
+  }
+}

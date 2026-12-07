@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-07T02:19:15.078Z",
-  "total_datasets": 696,
-  "total_records": 664154,
+  "generated": "2026-12-07T02:19:24.329Z",
+  "total_datasets": 697,
+  "total_records": 664208,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -7200,6 +7200,31 @@
         "xlsx": {
           "name": "id-rumah-sakit-muhammadiyah_ID.xlsx",
           "size": 10290
+        }
+      }
+    },
+    {
+      "id": "id-tanaman-obat-keluarga",
+      "name": "Tanaman Obat Keluarga (TOGA)",
+      "category": "health",
+      "record_count": 54,
+      "columns": [
+        "nama_tanaman",
+        "nama_ilmiah",
+        "bagian_yang_digunakan",
+        "khasiat_dan_manfaat"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Tanaman_obat_keluarga",
+      "updated": "2026-12",
+      "size": 13524,
+      "files": {
+        "csv": {
+          "name": "id-tanaman-obat-keluarga_ID.csv",
+          "size": 5517
+        },
+        "xlsx": {
+          "name": "id-tanaman-obat-keluarga_ID.xlsx",
+          "size": 9989
         }
       }
     },
