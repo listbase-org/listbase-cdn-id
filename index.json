@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-08T02:14:02.105Z",
-  "total_datasets": 699,
-  "total_records": 664262,
+  "generated": "2026-12-08T02:14:11.031Z",
+  "total_datasets": 700,
+  "total_records": 664776,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -890,6 +890,31 @@
         "xlsx": {
           "name": "id-orang-terkaya-indonesia-forbes-2025_ID.xlsx",
           "size": 8175
+        }
+      }
+    },
+    {
+      "id": "id-pdrb-kabupaten-kota-2016",
+      "name": "PDRB Kabupaten dan Kota di Indonesia Tahun 2016",
+      "category": "economy",
+      "record_count": 514,
+      "columns": [
+        "peringkat",
+        "kabupaten_kota",
+        "provinsi",
+        "pdrb_miliar_rupiah"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kabupaten_dan_kota_di_Indonesia_menurut_PDRB",
+      "updated": "2026-12",
+      "size": 79873,
+      "files": {
+        "csv": {
+          "name": "id-pdrb-kabupaten-kota-2016_ID.csv",
+          "size": 26049
+        },
+        "xlsx": {
+          "name": "id-pdrb-kabupaten-kota-2016_ID.xlsx",
+          "size": 22575
         }
       }
     },
