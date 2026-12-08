@@ -1,0 +1,850 @@
+{
+  "id": "id-penyakit-hewan-menular",
+  "name": "Daftar Penyakit Hewan Menular",
+  "title": "Daftar Penyakit Hewan Menular",
+  "description": "Daftar penyakit hewan menular dengan golongan penyebab (prion, virus, bakteri, parasit, dsb.), agen penyebab, dan kelompok hewan peka seperti sapi, kambing/domba, babi, unggas, ikan, dan lebah.",
+  "category": "agriculture",
+  "source": "https://id.wikipedia.org/wiki/Daftar_penyakit_hewan",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_penyakit_hewan",
+  "updated": "2026-12",
+  "record_count": 134,
+  "columns": [
+    {
+      "key": "nama_penyakit",
+      "label": "Nama Penyakit",
+      "type": "string"
+    },
+    {
+      "key": "golongan_penyebab",
+      "label": "Golongan Penyebab",
+      "type": "string"
+    },
+    {
+      "key": "agen_penyebab",
+      "label": "Agen Penyebab",
+      "type": "string"
+    },
+    {
+      "key": "hewan_peka",
+      "label": "Hewan Peka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama_penyakit": "Sapi gila",
+      "golongan_penyebab": "prion",
+      "agen_penyebab": "Prion",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Scrapie",
+      "golongan_penyebab": "prion",
+      "agen_penyebab": "Prion",
+      "hewan_peka": "Caprinae"
+    },
+    {
+      "nama_penyakit": "Anemia ayam infeksius",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Chicken anaemia virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Artritis viral",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian orthoreovirus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Bronkitis infeksius burung",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian infectious bronchitis virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Cacar monyet",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Monkeypox virus",
+      "hewan_peka": "Primata"
+    },
+    {
+      "nama_penyakit": "Cacar sapi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Cowpox virus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Cacar unggas",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Fowlpox virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Cacar unta",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Camelpox virus",
+      "hewan_peka": "Camelidae"
+    },
+    {
+      "nama_penyakit": "Distemper anjing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Canine distemper virus",
+      "hewan_peka": "Canidae"
+    },
+    {
+      "nama_penyakit": "Demam babi Afrika",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "African swine fever virus",
+      "hewan_peka": "Suidae"
+    },
+    {
+      "nama_penyakit": "Demam babi klasik",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Classical swine fever virus",
+      "hewan_peka": "Suidae"
+    },
+    {
+      "nama_penyakit": "Demam hemoragik Krimea-Kongo",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "CCHF orthonairovirus",
+      "hewan_peka": "Bovinae, Caprinae, Camelidae, Primata"
+    },
+    {
+      "nama_penyakit": "Demam kataral malignan",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Macavirus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Demam Nil barat",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "West Nile virus",
+      "hewan_peka": "Equidae, Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Demam Rift Valley",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Rift valley fever phlebovirus",
+      "hewan_peka": "Bovinae, Caprinae, Camelidae, Primata"
+    },
+    {
+      "nama_penyakit": "Diare ganas sapi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Bovine viral diarrhea virus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Ensefalitis Jepang",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Japanese encephalitis virus",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Equidae"
+    },
+    {
+      "nama_penyakit": "Ensefalitis virus Nipah",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Nipah henipavirus",
+      "hewan_peka": "Caprinae, Suidae, Equidae, Canidae, Felidae, Primata"
+    },
+    {
+      "nama_penyakit": "Ensefalomielitis burung",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Tremovirus A",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Enteritis hemoragik",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Siadenovirus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Enteritis viral bebek",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Anatid alphaherpesvirus 1",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Flu burung",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Influenzavirus A",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Flu babi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Influenzavirus A",
+      "hewan_peka": "Suidae"
+    },
+    {
+      "nama_penyakit": "Herpes koi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Cyprinid herpesvirus 3",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Hepatitis badan inklusi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Aviadenovirus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Hepatitis viral bebek",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avihepatovirus A",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Imunodefisiensi kucing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Feline immunodeficiency virus",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Infeksi kalisivirus kucing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Feline calicivirus",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Infeksi parvovirus anjing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Canine parvovirus",
+      "hewan_peka": "Canidae"
+    },
+    {
+      "nama_penyakit": "Laringotrakeitis infeksius",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Gallid alphaherpesvirus 1",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Leukemia kucing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Feline leukemia virus",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Leukosis limfoid",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian leukosis virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Leukosis mieloid",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian leukosis virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Leukosis sapi enzootik",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Bovine leukemia virus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Miksomatosis",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Myxoma virus",
+      "hewan_peka": "Lagomorpha"
+    },
+    {
+      "nama_penyakit": "Nekrosis hematopoietik infeksius",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Infectious hematopoietic necrosis virus",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Nekrosis pankreatik infeksius",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Infectious pancreatic necrosis virus",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Orf",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Orf virus",
+      "hewan_peka": "Caprinae"
+    },
+    {
+      "nama_penyakit": "Panleukopenia kucing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Feline panleukopenia virus",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Penyakit Gumboro",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Infectious bursal disease virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Penyakit Jembrana",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Jembrana disease virus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Penyakit lidah biru",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Bluetongue virus",
+      "hewan_peka": "Bovinae, Caprinae, Camelidae"
+    },
+    {
+      "nama_penyakit": "Penyakit Marek",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Gallid alphaherpesvirus 2",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Penyakit mulut dan kuku",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Foot-and-mouth disease virus",
+      "hewan_peka": "Bovinae, Caprinae, Suidae"
+    },
+    {
+      "nama_penyakit": "Penyakit Newcastle",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Newcastle disease virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Penyakit virus Ebola",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Ebola virus",
+      "hewan_peka": "Primata"
+    },
+    {
+      "nama_penyakit": "Peritonitis infeksius kucing",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Feline coronavirus",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Rabies",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Rabies lyssavirus",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Chiroptera, Primata"
+    },
+    {
+      "nama_penyakit": "Retikuloendoteliosis",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Reticuloendotheliosis virus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Rhinotrakeitis kalkun",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian metapneumovirus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Rhinotrakeitis sapi infeksius",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Bovine alphaherpesvirus 1",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Septisemia hemoragik viral",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Piscine novirhabdovirus",
+      "hewan_peka": ""
+    },
+    {
+      "nama_penyakit": "Sindrom kepala bengkak",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Avian metapneumovirus",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Sindrom penurunan telur",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Duck atadenovirus A",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Sindrom reproduksi dan respirasi babi",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Suid betaarterivirus 1",
+      "hewan_peka": "Suidae"
+    },
+    {
+      "nama_penyakit": "Sindrom Taura",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Taura syndrome virus",
+      "hewan_peka": "Krustasea"
+    },
+    {
+      "nama_penyakit": "Sindrom titik putih",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "White spot syndrome virus",
+      "hewan_peka": "Krustasea"
+    },
+    {
+      "nama_penyakit": "Viremia musim semi ikan karper",
+      "golongan_penyebab": "virus",
+      "agen_penyebab": "Carp sprivivirus",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Agalaksia menular",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycoplasma agalactiae",
+      "hewan_peka": "Caprinae"
+    },
+    {
+      "nama_penyakit": "Aktinomikosis sapi",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Actinomyces bovis",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "American foulbrood",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Paenibacillus larvae",
+      "hewan_peka": "Apis"
+    },
+    {
+      "nama_penyakit": "Antraks",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Bacillus anthracis",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Botulisme",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Clostridium botulinum",
+      "hewan_peka": "Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Bruselosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Brucella spp.",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Primata"
+    },
+    {
+      "nama_penyakit": "Demam Q",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Coxiella burnetii",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Primata, Burung, Reptil"
+    },
+    {
+      "nama_penyakit": "Enteritis nekrotik",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Clostridium perfringens",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Enteritis ulseratif",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Clostridium colinum",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Erisipelas",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Erysipelothrix rhusiopathiae",
+      "hewan_peka": "Suidae, Burung"
+    },
+    {
+      "nama_penyakit": "European foulbrood",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Melissococcus plutonius",
+      "hewan_peka": "Apis"
+    },
+    {
+      "nama_penyakit": "Furunkulosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Aeromonas salmonicida",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Heartwater",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Ehrlichia ruminantium",
+      "hewan_peka": "Bovinae, Caprinae"
+    },
+    {
+      "nama_penyakit": "Ingus jahat",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Burkholderia mallei",
+      "hewan_peka": "Equidae"
+    },
+    {
+      "nama_penyakit": "Ingus tenang",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Streptococcus equi",
+      "hewan_peka": "Equidae"
+    },
+    {
+      "nama_penyakit": "Infeksi Riemerella anatipestifer",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Riemerella anatipestifer",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Kampilobakteriosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Campylobacter spp.",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Kolera unggas",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Pasteurella multocida",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Kolibasilosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Escherichia coli",
+      "hewan_peka": "Bovinae, Caprinae, Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Leptospirosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Leptospira spp.",
+      "hewan_peka": "Bovinae, Caprinae, Canidae, Primata"
+    },
+    {
+      "nama_penyakit": "Listeriosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Listeria spp.",
+      "hewan_peka": ""
+    },
+    {
+      "nama_penyakit": "Metritis kuda menular",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Taylorrella equigenitalis",
+      "hewan_peka": ""
+    },
+    {
+      "nama_penyakit": "Paratuberkulosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycobacterium paratuberculosis",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Penyakit Lyme",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Borrelia burgdoferi",
+      "hewan_peka": "Canidae, Primata"
+    },
+    {
+      "nama_penyakit": "Penyakit pullorum",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Salmonella pullorum",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Penyakit respirasi kronik",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycoplasma gallisepticum",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Pleuropneumonia sapi menular",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycoplasma mycoides",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Pleuropneumonia kambing menular",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycoplasma capricolum",
+      "hewan_peka": "Caprinae"
+    },
+    {
+      "nama_penyakit": "Psitakosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Chlamydia psitacci",
+      "hewan_peka": "Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Radang paha",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Clostridium chauvoei",
+      "hewan_peka": "Bovinae, Caprinae"
+    },
+    {
+      "nama_penyakit": "Rhinitis atropik babi",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Bordetella bronchiseptica, Pasteurella multocida",
+      "hewan_peka": "Suidae"
+    },
+    {
+      "nama_penyakit": "Salmonelosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Salmonella spp.",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Chiroptera, Primata, Burung, Reptil, Amfibi"
+    },
+    {
+      "nama_penyakit": "Septisemia epizootik",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Pasteurella multocida",
+      "hewan_peka": "Bovinae, Equidae"
+    },
+    {
+      "nama_penyakit": "Sinovitis infeksius",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycoplasma synoviae",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Snot",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Avibacterium paragallinarum",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Stafilokokosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Staphylococcus spp.",
+      "hewan_peka": "Bovinae, Caprinae, Primata"
+    },
+    {
+      "nama_penyakit": "Streptokokosis",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Streptococcus spp.",
+      "hewan_peka": "Bovinae, Caprinae, Primata"
+    },
+    {
+      "nama_penyakit": "Tifoid unggas",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Salmonella gallinarum",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Tuberkulosis ayam",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycobacterium avium",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Tuberkulosis sapi",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Mycobacterium bovis",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Tularemia",
+      "golongan_penyebab": "bakteri",
+      "agen_penyebab": "Francisella tularensis",
+      "hewan_peka": "Lagomorpha, Primata"
+    },
+    {
+      "nama_penyakit": "Aspergilosis",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Aspergillus spp.",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Daktilariosis",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Dactylaria gallopava",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Dermatofitosis",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Microsporum, Trichophyton, Epidermophyton",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Primata, Burung"
+    },
+    {
+      "nama_penyakit": "Kandidiasis",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Candida spp.",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Selakarang",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Histoplasma farciminosum",
+      "hewan_peka": "Equidae"
+    },
+    {
+      "nama_penyakit": "Sitridiomikosis",
+      "golongan_penyebab": "fungi",
+      "agen_penyebab": "Batrachochytrium dendrobatidis",
+      "hewan_peka": "Amfibi"
+    },
+    {
+      "nama_penyakit": "Anisakiasis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Anisakis spp.",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Dirofilariasis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Dirofilaria immitis",
+      "hewan_peka": "Canidae"
+    },
+    {
+      "nama_penyakit": "Ekinokokosis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Ecchinococcus spp.",
+      "hewan_peka": ""
+    },
+    {
+      "nama_penyakit": "Girodaktilosis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Gyrodactylus spp.",
+      "hewan_peka": "Ikan"
+    },
+    {
+      "nama_penyakit": "Kaskado",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Stephanofilaria spp.",
+      "hewan_peka": "Bovinae, Caprinae"
+    },
+    {
+      "nama_penyakit": "Kecacingan",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Cacing parasit",
+      "hewan_peka": "Bovinae, Caprinae, Suidae, Camelidae, Equidae, Canidae, Felidae, Lagomorpha, Chiroptera, Primata, Burung, Reptil, Amfibi, Ikan"
+    },
+    {
+      "nama_penyakit": "Sistiserkosis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Cysticercus bovis dan C. cellulosae",
+      "hewan_peka": "Bovinae, Suidae"
+    },
+    {
+      "nama_penyakit": "Toksokariasis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Toxocara spp.",
+      "hewan_peka": "Canidae, Felidae"
+    },
+    {
+      "nama_penyakit": "Trikinosis",
+      "golongan_penyebab": "cacing",
+      "agen_penyebab": "Trichinella spp.",
+      "hewan_peka": "Bovinae, Canidae, Primata"
+    },
+    {
+      "nama_penyakit": "Anaplasmosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Anaplasma spp.",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Babesiosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Babesia spp.",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Koksidiosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Coccidia",
+      "hewan_peka": "Burung"
+    },
+    {
+      "nama_penyakit": "Kriptosporidiosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Cryptosporidium spp.",
+      "hewan_peka": "Primata"
+    },
+    {
+      "nama_penyakit": "Leismaniasis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Leishmania spp.",
+      "hewan_peka": "Canidae, Primata"
+    },
+    {
+      "nama_penyakit": "Penyakit surra",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Trypanosoma evansi",
+      "hewan_peka": "Bovinae, Camelidae, Equidae, Canidae"
+    },
+    {
+      "nama_penyakit": "Theileriosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Theileria spp.",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Toksoplasmosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Toxoplasma gondii",
+      "hewan_peka": "Bovinae, Felidae, Primata"
+    },
+    {
+      "nama_penyakit": "Trikomoniasis sapi",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Tritrichomonas foetus",
+      "hewan_peka": "Bovinae"
+    },
+    {
+      "nama_penyakit": "Trypanosomosis",
+      "golongan_penyebab": "protozoa",
+      "agen_penyebab": "Trypanosoma spp.",
+      "hewan_peka": "Bovinae, Camelidae, Equidae, Canidae"
+    },
+    {
+      "nama_penyakit": "Akarapisosis lebah madu",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Acarapis woodi",
+      "hewan_peka": "Apis"
+    },
+    {
+      "nama_penyakit": "Demodikosis",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Demodex spp.",
+      "hewan_peka": "Canidae"
+    },
+    {
+      "nama_penyakit": "Infestasi kumbang sarang lebah kecil",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Aethina tumida",
+      "hewan_peka": "Apis"
+    },
+    {
+      "nama_penyakit": "Infestasi pinjal anjing",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Ctenocephalides canis",
+      "hewan_peka": "Canidae"
+    },
+    {
+      "nama_penyakit": "Infestasi pinjal kucing",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Ctenocephalides felis",
+      "hewan_peka": "Felidae"
+    },
+    {
+      "nama_penyakit": "Infestasi Tropilaelaps lebah madu",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Tropilaelaps spp.",
+      "hewan_peka": "Apis"
+    },
+    {
+      "nama_penyakit": "Miasis",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Larva lalat",
+      "hewan_peka": "Bovinae, Canidae"
+    },
+    {
+      "nama_penyakit": "Skabies",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Sarcoptes scabiei",
+      "hewan_peka": "Bovinae, Caprinae, Canidae, Lagomorpha"
+    },
+    {
+      "nama_penyakit": "Varroosis lebah madu",
+      "golongan_penyebab": "artropoda",
+      "agen_penyebab": "Varroa destructor",
+      "hewan_peka": "Apis"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Penyakit Hewan Menular - Free Download",
+    "description": "Daftar penyakit hewan menular dengan golongan penyebab (prion, virus, bakteri, parasit, dsb.), agen penyebab, dan kelompok hewan peka seperti sapi, kambing/domba, babi, unggas, ikan, dan lebah. Contains 134 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Penyakit Hewan Menular | ListBase",
+    "seo_description": "Download Daftar Penyakit Hewan Menular — 134 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 134 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_penyakit_hewan"
+    ]
+  }
+}

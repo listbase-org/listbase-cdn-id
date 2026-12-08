@@ -1,12 +1,12 @@
 {
   "lang": "id",
-  "generated": "2026-12-08T02:14:11.031Z",
-  "total_datasets": 700,
-  "total_records": 664776,
+  "generated": "2026-12-08T02:14:19.621Z",
+  "total_datasets": 701,
+  "total_records": 664910,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -287,6 +287,31 @@
         "xlsx": {
           "name": "id-pabrik-gula_ID.xlsx",
           "size": 13447
+        }
+      }
+    },
+    {
+      "id": "id-penyakit-hewan-menular",
+      "name": "Daftar Penyakit Hewan Menular",
+      "category": "agriculture",
+      "record_count": 134,
+      "columns": [
+        "nama_penyakit",
+        "golongan_penyebab",
+        "agen_penyebab",
+        "hewan_peka"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_penyakit_hewan",
+      "updated": "2026-12",
+      "size": 25748,
+      "files": {
+        "csv": {
+          "name": "id-penyakit-hewan-menular_ID.csv",
+          "size": 9474
+        },
+        "xlsx": {
+          "name": "id-penyakit-hewan-menular_ID.xlsx",
+          "size": 11986
         }
       }
     },
