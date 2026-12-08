@@ -1,0 +1,216 @@
+{
+  "id": "id-lagu-terpopuler-spotify",
+  "name": "Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify",
+  "title": "Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify",
+  "description": "Sepuluh lagu berbahasa Indonesia dan sepuluh lagu berbahasa asing oleh artis Indonesia dengan jumlah pemutaran terbanyak di Spotify, beserta artis dan tahun rilisnya.",
+  "category": "music",
+  "source": "https://id.wikipedia.org/wiki/Daftar_lagu_Indonesia_terpopuler_di_Spotify",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_lagu_Indonesia_terpopuler_di_Spotify",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "kategori",
+      "label": "Kategori",
+      "type": "string"
+    },
+    {
+      "key": "peringkat",
+      "label": "Peringkat",
+      "type": "number"
+    },
+    {
+      "key": "lagu",
+      "label": "Lagu",
+      "type": "string"
+    },
+    {
+      "key": "artis",
+      "label": "Artis",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_pemutaran",
+      "label": "Jumlah Pemutaran",
+      "type": "number"
+    },
+    {
+      "key": "tahun_rilis",
+      "label": "Tahun Rilis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 1,
+      "lagu": "Serana",
+      "artis": "For Revenge",
+      "jumlah_pemutaran": 872000000,
+      "tahun_rilis": 2020
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 2,
+      "lagu": "Runtuh",
+      "artis": "Feby Putri, Fiersa Besari",
+      "jumlah_pemutaran": 831000000,
+      "tahun_rilis": 2021
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 3,
+      "lagu": "Rumah ke Rumah",
+      "artis": "Hindia",
+      "jumlah_pemutaran": 803000000,
+      "tahun_rilis": 2019
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 4,
+      "lagu": "Bertaut",
+      "artis": "Nadin Amizah",
+      "jumlah_pemutaran": 790000000,
+      "tahun_rilis": 2020
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 5,
+      "lagu": "Monolog",
+      "artis": "Pamungkas",
+      "jumlah_pemutaran": 788000000,
+      "tahun_rilis": 2018
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 6,
+      "lagu": "Tak Segampang Itu",
+      "artis": "Anggi Marito",
+      "jumlah_pemutaran": 786000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 7,
+      "lagu": "Komang",
+      "artis": "Raim Laode",
+      "jumlah_pemutaran": 767000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 8,
+      "lagu": "Monokrom",
+      "artis": "Tulus",
+      "jumlah_pemutaran": 761000000,
+      "tahun_rilis": 2016
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 9,
+      "lagu": "Selamat (Selamat Tinggal)",
+      "artis": "Virgoun",
+      "jumlah_pemutaran": 732000000,
+      "tahun_rilis": 2019
+    },
+    {
+      "kategori": "Lagu berbahasa Indonesia",
+      "peringkat": 10,
+      "lagu": "Duka",
+      "artis": "Last Child",
+      "jumlah_pemutaran": 729000000,
+      "tahun_rilis": 2016
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 1,
+      "lagu": "Lowkey",
+      "artis": "Niki",
+      "jumlah_pemutaran": 751000000,
+      "tahun_rilis": 2019
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 2,
+      "lagu": "To the Bone",
+      "artis": "Pamungkas",
+      "jumlah_pemutaran": 737000000,
+      "tahun_rilis": 2019
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 3,
+      "lagu": "Edamame",
+      "artis": "bbno$ dan Rich Brian",
+      "jumlah_pemutaran": 710000000,
+      "tahun_rilis": 2021
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 4,
+      "lagu": "Every Summertime",
+      "artis": "Niki",
+      "jumlah_pemutaran": 600000000,
+      "tahun_rilis": 2021
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 5,
+      "lagu": "You'll Be in My Heart",
+      "artis": "Niki",
+      "jumlah_pemutaran": 543000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 6,
+      "lagu": "Backburner",
+      "artis": "Niki",
+      "jumlah_pemutaran": 508000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 7,
+      "lagu": "Take a Chance with Me",
+      "artis": "Niki",
+      "jumlah_pemutaran": 494000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 8,
+      "lagu": "Somebody's Pleasure",
+      "artis": "Aziz Hedra",
+      "jumlah_pemutaran": 454000000,
+      "tahun_rilis": 2022
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 9,
+      "lagu": "La La Lost You\" (versi akustik)",
+      "artis": "Niki",
+      "jumlah_pemutaran": 404000000,
+      "tahun_rilis": 2021
+    },
+    {
+      "kategori": "Lagu berbahasa asing oleh artis Indonesia",
+      "peringkat": 10,
+      "lagu": "Oceans & Engines",
+      "artis": "Niki",
+      "jumlah_pemutaran": 393000000,
+      "tahun_rilis": 2022
+    }
+  ],
+  "meta": {
+    "title": "Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify - Free Download",
+    "description": "Sepuluh lagu berbahasa Indonesia dan sepuluh lagu berbahasa asing oleh artis Indonesia dengan jumlah pemutaran terbanyak di Spotify, beserta artis dan tahun rilisnya. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify | ListBase",
+    "seo_description": "Download Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_lagu_Indonesia_terpopuler_di_Spotify"
+    ]
+  }
+}

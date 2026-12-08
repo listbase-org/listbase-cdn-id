@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-07T02:19:56.114Z",
-  "total_datasets": 698,
-  "total_records": 664242,
+  "generated": "2026-12-08T02:14:02.105Z",
+  "total_datasets": 699,
+  "total_records": 664262,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -8537,6 +8537,33 @@
         "xlsx": {
           "name": "id-lagu-patriotik_ID.xlsx",
           "size": 8765
+        }
+      }
+    },
+    {
+      "id": "id-lagu-terpopuler-spotify",
+      "name": "Lagu Artis Indonesia Terpopuler Sepanjang Masa di Spotify",
+      "category": "music",
+      "record_count": 20,
+      "columns": [
+        "kategori",
+        "peringkat",
+        "lagu",
+        "artis",
+        "jumlah_pemutaran",
+        "tahun_rilis"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_lagu_Indonesia_terpopuler_di_Spotify",
+      "updated": "2026-12",
+      "size": 6247,
+      "files": {
+        "csv": {
+          "name": "id-lagu-terpopuler-spotify_ID.csv",
+          "size": 1798
+        },
+        "xlsx": {
+          "name": "id-lagu-terpopuler-spotify_ID.xlsx",
+          "size": 7700
         }
       }
     },
