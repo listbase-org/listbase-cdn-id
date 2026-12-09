@@ -1,0 +1,190 @@
+{
+  "id": "id-taman-bumi-geopark",
+  "name": "Daftar Taman Bumi (Geopark) di Indonesia",
+  "title": "Daftar Taman Bumi (Geopark) di Indonesia",
+  "description": "Taman bumi (geopark) di Indonesia yang berstatus Taman Bumi Global UNESCO dan Taman Bumi Nasional, beserta provinsi dan wilayah cakupan (bila tercantum).",
+  "category": "tourism",
+  "source": "https://id.wikipedia.org/wiki/Taman_bumi",
+  "source_url": "https://id.wikipedia.org/wiki/Taman_bumi",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "nama",
+      "label": "Nama",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    },
+    {
+      "key": "wilayah",
+      "label": "Wilayah",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama": "Taman Bumi Batur",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Bali",
+      "wilayah": "Kaldera Gunung Batur"
+    },
+    {
+      "nama": "Taman Bumi Belitong",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Bangka Belitung",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Ciletuh-Pelabuhanratu",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Jawa Barat",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Gunung Sewu",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Yogyakarta",
+      "wilayah": "Pacitan, Wonogiri, Gunung Kidul"
+    },
+    {
+      "nama": "Taman Bumi Rinjani Lombok",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Nusa Tenggara Barat",
+      "wilayah": "Rinjani"
+    },
+    {
+      "nama": "Taman Bumi Kaldera Toba",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Sumatera Utara",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Raja Ampat",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Papua Barat Daya",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Maros Pangkep",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Sulawesi Selatan",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Merangin",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Jambi",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Ijen",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Jawa Timur",
+      "wilayah": "Banyuwangi-Bondowoso"
+    },
+    {
+      "nama": "Taman Bumi Kebumen",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Jawa Tengah",
+      "wilayah": "Karangsambung-Karangbolong"
+    },
+    {
+      "nama": "Taman Bumi Meratus",
+      "status": "Taman Bumi Global UNESCO",
+      "provinsi": "Kalimantan Selatan",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Silokek",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Sumatera Barat",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Ngarai Sianok-Maninjau",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Sumatera Barat",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Sawahlunto",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Sumatera Barat",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Natuna",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Riau",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Bogor Halimun Salak",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Jawa Barat",
+      "wilayah": "Pongkor"
+    },
+    {
+      "nama": "Taman Bumi Gunung Bojonegoro",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Jawa Timur",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Gunung Tambora",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Nusa Tenggara Barat",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Ujung Kulon",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Banten",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Bayah Dome",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Banten",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Jogja",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Yogyakarta",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Dieng",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Jawa Tengah",
+      "wilayah": ""
+    },
+    {
+      "nama": "Taman Bumi Tulungagung",
+      "status": "Taman Bumi Nasional",
+      "provinsi": "Jawa Timur",
+      "wilayah": ""
+    }
+  ],
+  "meta": {
+    "title": "Daftar Taman Bumi (Geopark) di Indonesia - Free Download",
+    "description": "Taman bumi (geopark) di Indonesia yang berstatus Taman Bumi Global UNESCO dan Taman Bumi Nasional, beserta provinsi dan wilayah cakupan (bila tercantum). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Taman Bumi (Geopark) di Indonesia | ListBase",
+    "seo_description": "Download Daftar Taman Bumi (Geopark) di Indonesia — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Taman_bumi"
+    ]
+  }
+}

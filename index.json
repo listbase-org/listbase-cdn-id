@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-09T02:21:17.088Z",
-  "total_datasets": 703,
-  "total_records": 664965,
+  "generated": "2026-12-09T02:21:25.244Z",
+  "total_datasets": 704,
+  "total_records": 664989,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -18150,6 +18150,31 @@
         "xlsx": {
           "name": "id-pantai-di-jawa_ID.xlsx",
           "size": 7912
+        }
+      }
+    },
+    {
+      "id": "id-taman-bumi-geopark",
+      "name": "Daftar Taman Bumi (Geopark) di Indonesia",
+      "category": "tourism",
+      "record_count": 24,
+      "columns": [
+        "nama",
+        "status",
+        "provinsi",
+        "wilayah"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Taman_bumi",
+      "updated": "2026-12",
+      "size": 5265,
+      "files": {
+        "csv": {
+          "name": "id-taman-bumi-geopark_ID.csv",
+          "size": 1751
+        },
+        "xlsx": {
+          "name": "id-taman-bumi-geopark_ID.xlsx",
+          "size": 7593
         }
       }
     },
