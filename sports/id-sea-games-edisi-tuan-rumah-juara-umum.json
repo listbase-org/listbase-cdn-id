@@ -1,0 +1,472 @@
+{
+  "id": "id-sea-games-edisi-tuan-rumah-juara-umum",
+  "name": "Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum",
+  "title": "Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum",
+  "description": "Seluruh edisi Pesta Olahraga Asia Tenggara (SEA Games) sejak 1959 hingga 2025 beserta tuan rumah, pembuka resmi, tanggal, jumlah cabang olahraga, nomor, negara dan atlet peserta, serta juara umum.",
+  "category": "sports",
+  "source": "https://id.wikipedia.org/wiki/Pesta_Olahraga_Asia_Tenggara",
+  "source_url": "https://id.wikipedia.org/wiki/Pesta_Olahraga_Asia_Tenggara",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "edisi",
+      "label": "Edisi",
+      "type": "number"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "tuan_rumah",
+      "label": "Tuan Rumah",
+      "type": "string"
+    },
+    {
+      "key": "dibuka_oleh",
+      "label": "Dibuka Oleh",
+      "type": "string"
+    },
+    {
+      "key": "tanggal",
+      "label": "Tanggal",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_cabang_olahraga",
+      "label": "Jumlah Cabang Olahraga",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_nomor",
+      "label": "Jumlah Nomor",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_negara",
+      "label": "Jumlah Negara",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_atlet",
+      "label": "Jumlah Atlet",
+      "type": "number"
+    },
+    {
+      "key": "juara_umum",
+      "label": "Juara Umum",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edisi": 1,
+      "tahun": 1959,
+      "tuan_rumah": "Bangkok, Thailand",
+      "dibuka_oleh": "Raja Bhumibol Adulyadej",
+      "tanggal": "12–17 Desember",
+      "jumlah_cabang_olahraga": 12,
+      "jumlah_nomor": "",
+      "jumlah_negara": 6,
+      "jumlah_atlet": 518,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 2,
+      "tahun": 1961,
+      "tuan_rumah": "Yangon, Burma",
+      "dibuka_oleh": "Presiden Win Maung",
+      "tanggal": "11–16 Desember",
+      "jumlah_cabang_olahraga": 13,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": 623,
+      "juara_umum": "Burma (BIR)"
+    },
+    {
+      "edisi": 3,
+      "tahun": 1965,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Ismail Nasiruddin",
+      "tanggal": "14–21 Desember",
+      "jumlah_cabang_olahraga": 14,
+      "jumlah_nomor": "",
+      "jumlah_negara": 6,
+      "jumlah_atlet": 963,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 4,
+      "tahun": 1967,
+      "tuan_rumah": "Bangkok, Thailand",
+      "dibuka_oleh": "Raja Bhumibol Adulyadej",
+      "tanggal": "9–16 Desember",
+      "jumlah_cabang_olahraga": 16,
+      "jumlah_nomor": "",
+      "jumlah_negara": 6,
+      "jumlah_atlet": 984,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 5,
+      "tahun": 1969,
+      "tuan_rumah": "Yangon, Burma",
+      "dibuka_oleh": "Perdana Menteri Ne Win",
+      "tanggal": "6–13 Desember",
+      "jumlah_cabang_olahraga": 15,
+      "jumlah_nomor": "",
+      "jumlah_negara": 6,
+      "jumlah_atlet": 920,
+      "juara_umum": "Burma (BIR)"
+    },
+    {
+      "edisi": 6,
+      "tahun": 1971,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Abdul Halim",
+      "tanggal": "6–13 Desember",
+      "jumlah_cabang_olahraga": 15,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": 957,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 7,
+      "tahun": 1973,
+      "tuan_rumah": "Singapura",
+      "dibuka_oleh": "Presiden Benjamin Sheares",
+      "tanggal": "1–8 September",
+      "jumlah_cabang_olahraga": 16,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": 1632,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 8,
+      "tahun": 1975,
+      "tuan_rumah": "Bangkok, Thailand",
+      "dibuka_oleh": "Raja Bhumibol Adulyadej",
+      "tanggal": "9–16 Desember",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 4,
+      "jumlah_atlet": 1142,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 9,
+      "tahun": 1977,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Yahya Petra",
+      "tanggal": "19–26 November",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": "",
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 10,
+      "tahun": 1979,
+      "tuan_rumah": "Jakarta, Indonesia",
+      "dibuka_oleh": "Presiden Suharto",
+      "tanggal": "21–30 September",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": "",
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 11,
+      "tahun": 1981,
+      "tuan_rumah": "Manila, Filipina",
+      "dibuka_oleh": "Presiden Ferdinand Marcos",
+      "tanggal": "6–15 Desember",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 7,
+      "jumlah_atlet": 1800,
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 12,
+      "tahun": 1983,
+      "tuan_rumah": "Singapura",
+      "dibuka_oleh": "Presiden Devan Nair",
+      "tanggal": "28 Mei – 6 Juni",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 8,
+      "jumlah_atlet": "",
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 13,
+      "tahun": 1985,
+      "tuan_rumah": "Bangkok, Thailand",
+      "dibuka_oleh": "Raja Bhumibol Adulyadej",
+      "tanggal": "8–17 Desember",
+      "jumlah_cabang_olahraga": 18,
+      "jumlah_nomor": "",
+      "jumlah_negara": 8,
+      "jumlah_atlet": "",
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 14,
+      "tahun": 1987,
+      "tuan_rumah": "Jakarta, Indonesia",
+      "dibuka_oleh": "Presiden Suharto",
+      "tanggal": "9–20 September",
+      "jumlah_cabang_olahraga": 26,
+      "jumlah_nomor": "",
+      "jumlah_negara": 8,
+      "jumlah_atlet": "",
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 15,
+      "tahun": 1989,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Azlan Shah",
+      "tanggal": "20–31 Agustus",
+      "jumlah_cabang_olahraga": 24,
+      "jumlah_nomor": "",
+      "jumlah_negara": 9,
+      "jumlah_atlet": 2800,
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 16,
+      "tahun": 1991,
+      "tuan_rumah": "Manila, Filipina",
+      "dibuka_oleh": "Presiden Corazon Aquino",
+      "tanggal": "24 November – 3 Desember",
+      "jumlah_cabang_olahraga": 28,
+      "jumlah_nomor": "",
+      "jumlah_negara": 9,
+      "jumlah_atlet": "",
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 17,
+      "tahun": 1993,
+      "tuan_rumah": "Singapura",
+      "dibuka_oleh": "Presiden Wee Kim Wee",
+      "tanggal": "12–20 Juni",
+      "jumlah_cabang_olahraga": 29,
+      "jumlah_nomor": "",
+      "jumlah_negara": 9,
+      "jumlah_atlet": 3000,
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 18,
+      "tahun": 1995,
+      "tuan_rumah": "Chiang Mai, Thailand",
+      "dibuka_oleh": "Putra Mahkota Vajiralongkorn",
+      "tanggal": "9–17 Desember",
+      "jumlah_cabang_olahraga": 28,
+      "jumlah_nomor": "",
+      "jumlah_negara": 10,
+      "jumlah_atlet": 3262,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 19,
+      "tahun": 1997,
+      "tuan_rumah": "Jakarta, Indonesia",
+      "dibuka_oleh": "Presiden Suharto",
+      "tanggal": "11–19 Oktober",
+      "jumlah_cabang_olahraga": 36,
+      "jumlah_nomor": 490,
+      "jumlah_negara": 10,
+      "jumlah_atlet": 5179,
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 20,
+      "tahun": 1999,
+      "tuan_rumah": "Bandar Seri Begawan, Brunei",
+      "dibuka_oleh": "Sultan Hassanal Bolkiah",
+      "tanggal": "7–15 Agustus",
+      "jumlah_cabang_olahraga": 21,
+      "jumlah_nomor": 233,
+      "jumlah_negara": 10,
+      "jumlah_atlet": 2365,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 21,
+      "tahun": 2001,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Salahuddin",
+      "tanggal": "8–17 September",
+      "jumlah_cabang_olahraga": 32,
+      "jumlah_nomor": 391,
+      "jumlah_negara": 10,
+      "jumlah_atlet": 4165,
+      "juara_umum": "Malaysia (MAS)"
+    },
+    {
+      "edisi": 22,
+      "tahun": 2003,
+      "tuan_rumah": "Hanoi dan Ho Chi Minh, Vietnam",
+      "dibuka_oleh": "Perdana Menteri Phan Văn Khải",
+      "tanggal": "5–13 Desember",
+      "jumlah_cabang_olahraga": 32,
+      "jumlah_nomor": 442,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5000,
+      "juara_umum": "Vietnam (VIE)"
+    },
+    {
+      "edisi": 23,
+      "tahun": 2005,
+      "tuan_rumah": "Manila, Filipina",
+      "dibuka_oleh": "Presiden Gloria Macapagal-Arroyo",
+      "tanggal": "27 November – 5 Desember",
+      "jumlah_cabang_olahraga": 40,
+      "jumlah_nomor": 443,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5336,
+      "juara_umum": "Filipina (PHI)"
+    },
+    {
+      "edisi": 24,
+      "tahun": 2007,
+      "tuan_rumah": "Nakhon Ratchasima, Thailand",
+      "dibuka_oleh": "Putra Mahkota Vajiralongkorn",
+      "tanggal": "6–15 Desember",
+      "jumlah_cabang_olahraga": 43,
+      "jumlah_nomor": 475,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5282,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 25,
+      "tahun": 2009,
+      "tuan_rumah": "Vientiane, Laos",
+      "dibuka_oleh": "Presiden Choummaly Sayasone",
+      "tanggal": "9–18 Desember",
+      "jumlah_cabang_olahraga": 29,
+      "jumlah_nomor": 372,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 3100,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 26,
+      "tahun": 2011,
+      "tuan_rumah": "Jakarta dan Palembang, Indonesia",
+      "dibuka_oleh": "Presiden Susilo Bambang Yudhoyono",
+      "tanggal": "11–22 November",
+      "jumlah_cabang_olahraga": 44,
+      "jumlah_nomor": 545,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5965,
+      "juara_umum": "Indonesia (INA)"
+    },
+    {
+      "edisi": 27,
+      "tahun": 2013,
+      "tuan_rumah": "Naypyidaw, Myanmar",
+      "dibuka_oleh": "Wakil Presiden Nyan Tun",
+      "tanggal": "11–22 Desember",
+      "jumlah_cabang_olahraga": 37,
+      "jumlah_nomor": 460,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 4730,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 28,
+      "tahun": 2015,
+      "tuan_rumah": "Singapura",
+      "dibuka_oleh": "Presiden Tony Tan",
+      "tanggal": "5–16 Juni",
+      "jumlah_cabang_olahraga": 36,
+      "jumlah_nomor": 402,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 4370,
+      "juara_umum": "Thailand (THA)"
+    },
+    {
+      "edisi": 29,
+      "tahun": 2017,
+      "tuan_rumah": "Kuala Lumpur, Malaysia",
+      "dibuka_oleh": "Yang di-Pertuan Agong Muhammad V",
+      "tanggal": "19–30 Agustus",
+      "jumlah_cabang_olahraga": 38,
+      "jumlah_nomor": 404,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 4709,
+      "juara_umum": "Malaysia (MAS)"
+    },
+    {
+      "edisi": 30,
+      "tahun": 2019,
+      "tuan_rumah": "Filipina",
+      "dibuka_oleh": "Presiden Rodrigo Duterte",
+      "tanggal": "30 November – 11 Desember",
+      "jumlah_cabang_olahraga": 56,
+      "jumlah_nomor": 530,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5630,
+      "juara_umum": "Filipina (PHI)"
+    },
+    {
+      "edisi": 31,
+      "tahun": 2021,
+      "tuan_rumah": "Hanoi, Vietnam",
+      "dibuka_oleh": "Presiden Nguyễn Xuân Phúc",
+      "tanggal": "12–23 Mei 2022",
+      "jumlah_cabang_olahraga": 40,
+      "jumlah_nomor": 526,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 5467,
+      "juara_umum": "Vietnam (VIE)"
+    },
+    {
+      "edisi": 32,
+      "tahun": 2023,
+      "tuan_rumah": "Phnom Penh, Kamboja",
+      "dibuka_oleh": "Perdana Menteri Hun Sen",
+      "tanggal": "5–17 Mei",
+      "jumlah_cabang_olahraga": 37,
+      "jumlah_nomor": 608,
+      "jumlah_negara": 11,
+      "jumlah_atlet": 6210,
+      "juara_umum": "Vietnam (VIE)"
+    },
+    {
+      "edisi": 33,
+      "tahun": 2025,
+      "tuan_rumah": "Bangkok, Chonburi, dan Songkhla, Thailand",
+      "dibuka_oleh": "Raja Vajiralongkorn",
+      "tanggal": "9–20 Desember",
+      "jumlah_cabang_olahraga": 50,
+      "jumlah_nomor": 574,
+      "jumlah_negara": 10,
+      "jumlah_atlet": 9366,
+      "juara_umum": "Thailand (THA)"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum - Free Download",
+    "description": "Seluruh edisi Pesta Olahraga Asia Tenggara (SEA Games) sejak 1959 hingga 2025 beserta tuan rumah, pembuka resmi, tanggal, jumlah cabang olahraga, nomor, negara dan atlet peserta, serta juara umum. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum | ListBase",
+    "seo_description": "Download Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Pesta_Olahraga_Asia_Tenggara"
+    ]
+  }
+}

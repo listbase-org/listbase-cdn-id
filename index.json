@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-09T02:21:08.061Z",
-  "total_datasets": 702,
-  "total_records": 664932,
+  "generated": "2026-12-09T02:21:17.088Z",
+  "total_datasets": 703,
+  "total_records": 664965,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -16889,6 +16889,37 @@
         "xlsx": {
           "name": "id-petinju-legendaris-indonesia_ID.xlsx",
           "size": 8651
+        }
+      }
+    },
+    {
+      "id": "id-sea-games-edisi-tuan-rumah-juara-umum",
+      "name": "Daftar Edisi SEA Games (1959–2025): Tuan Rumah dan Juara Umum",
+      "category": "sports",
+      "record_count": 33,
+      "columns": [
+        "edisi",
+        "tahun",
+        "tuan_rumah",
+        "dibuka_oleh",
+        "tanggal",
+        "jumlah_cabang_olahraga",
+        "jumlah_nomor",
+        "jumlah_negara",
+        "jumlah_atlet",
+        "juara_umum"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Pesta_Olahraga_Asia_Tenggara",
+      "updated": "2026-12",
+      "size": 13567,
+      "files": {
+        "csv": {
+          "name": "id-sea-games-edisi-tuan-rumah-juara-umum_ID.csv",
+          "size": 4018
+        },
+        "xlsx": {
+          "name": "id-sea-games-edisi-tuan-rumah-juara-umum_ID.xlsx",
+          "size": 9307
         }
       }
     },
