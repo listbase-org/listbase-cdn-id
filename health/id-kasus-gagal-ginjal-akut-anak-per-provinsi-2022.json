@@ -1,0 +1,205 @@
+{
+  "id": "id-kasus-gagal-ginjal-akut-anak-per-provinsi-2022",
+  "name": "Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022)",
+  "title": "Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022)",
+  "description": "Jumlah kasus gangguan ginjal akut progresif atipikal (GGAPA) pada anak akibat obat sirop tercemar etilen glikol/dietilen glikol di Indonesia tahun 2022 per provinsi: kasus, meninggal, dalam pengobatan dan sembuh (data Kemenkes Oktober 2022).",
+  "category": "health",
+  "source": "https://id.wikipedia.org/wiki/Obat_sirop_terkontaminasi",
+  "source_url": "https://id.wikipedia.org/wiki/Obat_sirop_terkontaminasi",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    },
+    {
+      "key": "kasus",
+      "label": "Kasus",
+      "type": "number"
+    },
+    {
+      "key": "meninggal",
+      "label": "Meninggal",
+      "type": "number"
+    },
+    {
+      "key": "dalam_pengobatan",
+      "label": "Dalam Pengobatan",
+      "type": "number"
+    },
+    {
+      "key": "sembuh",
+      "label": "Sembuh",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provinsi": "DKI Jakarta",
+      "kasus": 86,
+      "meninggal": 47,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "kasus": 33,
+      "meninggal": 15,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Aceh",
+      "kasus": 31,
+      "meninggal": 21,
+      "dalam_pengobatan": 6,
+      "sembuh": 4
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "kasus": 30,
+      "meninggal": 14,
+      "dalam_pengobatan": 7,
+      "sembuh": 9
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "kasus": 22,
+      "meninggal": 13,
+      "dalam_pengobatan": 5,
+      "sembuh": 4
+    },
+    {
+      "provinsi": "Bali",
+      "kasus": 16,
+      "meninggal": 10,
+      "dalam_pengobatan": 2,
+      "sembuh": 4
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "kasus": 12,
+      "meninggal": 7,
+      "dalam_pengobatan": 2,
+      "sembuh": 3
+    },
+    {
+      "provinsi": "Banten",
+      "kasus": 10,
+      "meninggal": 5,
+      "dalam_pengobatan": 2,
+      "sembuh": 3
+    },
+    {
+      "provinsi": "DI Yogyakarta",
+      "kasus": 6,
+      "meninggal": 2,
+      "dalam_pengobatan": 3,
+      "sembuh": 1
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "kasus": 5,
+      "meninggal": 3,
+      "dalam_pengobatan": 2,
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Jambi",
+      "kasus": 3,
+      "meninggal": 1,
+      "dalam_pengobatan": 1,
+      "sembuh": 1
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "kasus": 3,
+      "meninggal": 3,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "NTB",
+      "kasus": 2,
+      "meninggal": 2,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "NTT",
+      "kasus": 2,
+      "meninggal": 2,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Sulawesi Tenggara",
+      "kasus": 2,
+      "meninggal": 1,
+      "dalam_pengobatan": 1,
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Bengkulu",
+      "kasus": 1,
+      "meninggal": 1,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Kalimantan Utara",
+      "kasus": 1,
+      "meninggal": "",
+      "dalam_pengobatan": 1,
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Kep. Bangka Belitung",
+      "kasus": 1,
+      "meninggal": "",
+      "dalam_pengobatan": 1,
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Kepulauan Riau",
+      "kasus": 1,
+      "meninggal": 1,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Lampung",
+      "kasus": 1,
+      "meninggal": "",
+      "dalam_pengobatan": 1,
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Papua",
+      "kasus": 1,
+      "meninggal": 1,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "kasus": 1,
+      "meninggal": 1,
+      "dalam_pengobatan": "",
+      "sembuh": ""
+    }
+  ],
+  "meta": {
+    "title": "Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022) - Free Download",
+    "description": "Jumlah kasus gangguan ginjal akut progresif atipikal (GGAPA) pada anak akibat obat sirop tercemar etilen glikol/dietilen glikol di Indonesia tahun 2022 per provinsi: kasus, meninggal, dalam pengobatan dan sembuh (data Kemenkes Oktober 2022). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022) | ListBase",
+    "seo_description": "Download Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Obat_sirop_terkontaminasi"
+    ]
+  }
+}

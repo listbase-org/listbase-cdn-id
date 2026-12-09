@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-08T02:14:19.621Z",
-  "total_datasets": 701,
-  "total_records": 664910,
+  "generated": "2026-12-09T02:21:08.061Z",
+  "total_datasets": 702,
+  "total_records": 664932,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -7123,6 +7123,32 @@
         "xlsx": {
           "name": "id-jumlah-rumah-sakit-per-provinsi_ID.xlsx",
           "size": 9174
+        }
+      }
+    },
+    {
+      "id": "id-kasus-gagal-ginjal-akut-anak-per-provinsi-2022",
+      "name": "Kasus Gagal Ginjal Akut pada Anak per Provinsi (Wabah Obat Sirop Tercemar 2022)",
+      "category": "health",
+      "record_count": 22,
+      "columns": [
+        "provinsi",
+        "kasus",
+        "meninggal",
+        "dalam_pengobatan",
+        "sembuh"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Obat_sirop_terkontaminasi",
+      "updated": "2026-12",
+      "size": 5115,
+      "files": {
+        "csv": {
+          "name": "id-kasus-gagal-ginjal-akut-anak-per-provinsi-2022_ID.csv",
+          "size": 696
+        },
+        "xlsx": {
+          "name": "id-kasus-gagal-ginjal-akut-anak-per-provinsi-2022_ID.xlsx",
+          "size": 7418
         }
       }
     },
