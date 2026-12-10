@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-10T02:14:42.405Z",
-  "total_datasets": 705,
-  "total_records": 664999,
+  "generated": "2026-12-10T02:14:51.484Z",
+  "total_datasets": 706,
+  "total_records": 665099,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1081,6 +1081,29 @@
         "xlsx": {
           "name": "id-jumlah-sekolah-provinsi_ID.xlsx",
           "size": 10491
+        }
+      }
+    },
+    {
+      "id": "id-lokasi-sekolah-rakyat",
+      "name": "Daftar Lokasi Sekolah Rakyat",
+      "category": "education",
+      "record_count": 100,
+      "columns": [
+        "provinsi",
+        "nama_sekolah"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_lokasi_Sekolah_Rakyat",
+      "updated": "2026-12",
+      "size": 12602,
+      "files": {
+        "csv": {
+          "name": "id-lokasi-sekolah-rakyat_ID.csv",
+          "size": 5696
+        },
+        "xlsx": {
+          "name": "id-lokasi-sekolah-rakyat_ID.xlsx",
+          "size": 9702
         }
       }
     },

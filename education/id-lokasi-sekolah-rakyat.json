@@ -1,0 +1,436 @@
+{
+  "id": "id-lokasi-sekolah-rakyat",
+  "name": "Daftar Lokasi Sekolah Rakyat",
+  "title": "Daftar Lokasi Sekolah Rakyat",
+  "description": "Daftar lokasi Sekolah Rakyat, program sekolah berasrama gratis bagi anak dari keluarga miskin yang dimulai tahun 2025, menurut provinsi, kabupaten/kota, dan nama sekolah/sentra penyelenggara.",
+  "category": "education",
+  "source": "https://id.wikipedia.org/wiki/Daftar_lokasi_Sekolah_Rakyat",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_lokasi_Sekolah_Rakyat",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    },
+    {
+      "key": "nama_sekolah",
+      "label": "Nama Sekolah",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "provinsi": "Nanggroe Aceh Darussalam",
+      "nama_sekolah": "Sentra Darussa'adah Aceh"
+    },
+    {
+      "provinsi": "Nanggroe Aceh Darussalam",
+      "nama_sekolah": "SMA Negeri 2 Unggul Ali Hasjmy"
+    },
+    {
+      "provinsi": "Nanggroe Aceh Darussalam",
+      "nama_sekolah": "SKB Labuhan Haji Aceh Selatan"
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "nama_sekolah": "Sentra Insyaf Medan"
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "nama_sekolah": "Sentra Bahagia Medan"
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "nama_sekolah": "Kampus Universitas Islam Negeri Sumatera Utara"
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "nama_sekolah": "SMKN Pertanian"
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "nama_sekolah": "Balai Besar Pendidikan dan Pelatihan Kesejahteraan Sosial Padang"
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "nama_sekolah": "Universitas Negeri Padang"
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "nama_sekolah": "Gedung Unit Pelaksana Teknis Daerah Balai Latihan Kerja"
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "nama_sekolah": "Sentra Budi Perkasa Palembang"
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "nama_sekolah": "Institusi Penerima Wajib Lapor Sriwijaya"
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "nama_sekolah": "Gedung P4T Kabupaten Empat Lawang"
+    },
+    {
+      "provinsi": "Riau",
+      "nama_sekolah": "Sentra Abiseka Pekanbaru"
+    },
+    {
+      "provinsi": "Riau",
+      "nama_sekolah": "Rusunawa/Asrama Haji Provinsi Riau"
+    },
+    {
+      "provinsi": "Riau",
+      "nama_sekolah": "Kampus IPDN Kab. Rokan Hilir"
+    },
+    {
+      "provinsi": "Kepulauan Riau",
+      "nama_sekolah": "Kantor Camat Palmatak Dan Badan Usaha Milik Desa Bersama Kecamatan Palmatak"
+    },
+    {
+      "provinsi": "Bengkulu",
+      "nama_sekolah": "Sentra Dharma Guna Bengkulu"
+    },
+    {
+      "provinsi": "Bengkulu",
+      "nama_sekolah": "SMA N 11 Kaur"
+    },
+    {
+      "provinsi": "Jambi",
+      "nama_sekolah": "Sentra Alyatama Jambi"
+    },
+    {
+      "provinsi": "Jambi",
+      "nama_sekolah": "Gedung Diklat BKPSDMD Komplek Perkantoran Bukit Menderang"
+    },
+    {
+      "provinsi": "Lampung",
+      "nama_sekolah": "Gedung Badan Pengembangan Sumber Daya Manusia Daerah, Provinsi Lampung"
+    },
+    {
+      "provinsi": "Kalimantan Tengah",
+      "nama_sekolah": "Hotel Katingan"
+    },
+    {
+      "provinsi": "Kalimantan Timur",
+      "nama_sekolah": "BPMP KEMENDIKDASMEN Provinsi Kalimantan Timur, Kota Samarinda"
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "nama_sekolah": "Sentra Budi Luhur Banjarbaru"
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "nama_sekolah": "Balai Besar Pendidikan dan Pelatihan Kesejahteraan Banjarmasin Banjarbaru"
+    },
+    {
+      "provinsi": "Banten",
+      "nama_sekolah": "Gedung Balai Latihan Kerja Industri (BLKI) Tangerang Selatan"
+    },
+    {
+      "provinsi": "Banten",
+      "nama_sekolah": "Gedung BPMP Rangkasbitung"
+    },
+    {
+      "provinsi": "DKI Jakarta",
+      "nama_sekolah": "Sentra Mulyajaya Jakarta"
+    },
+    {
+      "provinsi": "DKI Jakarta",
+      "nama_sekolah": "Sentra Handayani Jakarta"
+    },
+    {
+      "provinsi": "DKI Jakarta",
+      "nama_sekolah": "Pusat Pendidikan dan Pelatihan Margaguna"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Phalamarta Sukabumi"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Abiyoso Cimahi"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "PSBR UPT Dinas Sosial Cibabat"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Wyataguna Bandung 1 (Padjajaran Bandung)"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Politeknik Kesejahteraan Sosial Bandung"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Galih Pakuan Bogor"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Terpadu Inten Soeweno Cibinong"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Terpadu Pangudi Luhur Bekasi"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "SMP Negeri 18 Kota Cirebon"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Balai Besar Pendidikan Dan Pelatihan Kesejahteraan Sosial Bandung Lembang"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Sentra Wyataguna Bandung 2 (Cisarua Lembang)"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "UPTD Balai Latihan Kerja Jl. Rancamulya Desa Ranca Mulya, Sumedang"
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "nama_sekolah": "Gedung KONI Dan Wisma Atlet Komplek Stadion Si Jalak Harupat/Kompleks SOR Jalak Harupat"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Sentra Antasena Magelang"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Pusat Pendidikan dan Pelatihan Pamong Praja Magelang Tegalrejo"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Sentra Margo Laras Pati"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Sentra Satria Baturraden"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Sentra Terpadu Kartini Temanggung"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Sentra Terpadu Prof. Dr. Soeharso Solo (Jebres)"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "SD Negeri 4 Balung Blora"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "Balai Latihan Kerja, Kab. Wonosobo"
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "nama_sekolah": "SKB Banjarnegara"
+    },
+    {
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "nama_sekolah": "Sentra Terpadu Prof. Dr. Soeharso Solo (Sonosewu Yogyakarta)"
+    },
+    {
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "nama_sekolah": "Balai Besar Pendidikan Dan Pelatihan Kesejahteraan Sosial Yogyakarta"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Kampus Universitas Negeri Surabaya 4"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung UPT Perlindungan dan Pelayanan Sosial Petirahan Anak Kota Batu"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung Balai Diklat BKPSDM Kabupaten Mojokerto"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung Politeknik Kota Malang"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Badan Penyelenggara Sumber Daya Manusia Provinsi Jawa Timur, Kota Malang"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung Balai Diklat PNS Licin Kab. Banyuwangi"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung ex Kantor Bupati, Kab. Pasuruan"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Rumah Susun Sederhana Sewa Kota Probolinggo"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung Diklat Badan Kepegawaian dan Pengembangan SDM Pacitan"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Balai Pengembangan Kompetensi Aparatur Sipil Negara Kab. Kediri"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Unit Pelaksana Teknis Daerah Sanggar Kegiatan Belajar Mojoagung Jombang"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "SMK Negeri Maritim Lamongan"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "UPT SDN Kandangsapi, Kota Pasuruan"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung BLKI, Kabupaten Tuban"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Gedung Pusdiklat BKPP Kabupaten Bojonegoro"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "UPT SMP Negeri 30 Gresik"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "UPT Sentra Industri, Kab. Ponorogo"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Akademi Keperawatan Pamekasan"
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "nama_sekolah": "Balai Pengembangan Pendidikan Kabupaten Jember"
+    },
+    {
+      "provinsi": "Bali",
+      "nama_sekolah": "Sentra Mahatmiya Bali"
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "nama_sekolah": "Sentra Paramitha Mataram"
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "nama_sekolah": "Eks. Gedung AKPER, Lombok Timur"
+    },
+    {
+      "provinsi": "Nusa Tenggara Timur",
+      "nama_sekolah": "Sentra Efata Kupang"
+    },
+    {
+      "provinsi": "Sulawesi Utara",
+      "nama_sekolah": "Sentra Tumou Tou Manado"
+    },
+    {
+      "provinsi": "Sulawesi Utara",
+      "nama_sekolah": "Institusi Penerima Wajib Lapor Manado Kab. Minahasa"
+    },
+    {
+      "provinsi": "Sulawesi Barat",
+      "nama_sekolah": "UPTD SMK REA TIMUR/SPPN POLMAN, Polewali Mandar"
+    },
+    {
+      "provinsi": "Sulawesi Barat",
+      "nama_sekolah": "SMK Negeri Sulawesi Barat, Mamuju"
+    },
+    {
+      "provinsi": "Sulawesi Tengah",
+      "nama_sekolah": "Sentra Nipotowe Palu"
+    },
+    {
+      "provinsi": "Sulawesi Tengah",
+      "nama_sekolah": "BPSDM Kota Palu"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "Sentra Gau Mabaji Gowa Selatan"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "Sentra Wirajaya Makassar"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "Balai Besar Pendidikan dan Pelatihan Kesejahteraan Sosial Makassar"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "BPSDM Sulawesi Selatan"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "Sentra Pangurangi Takalar"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "Unit Pelaksana Teknis Sanggar Kegiatan Belajar Kabupaten Takalar"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "SMP N 6 Pangkajene, Sidrap"
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "nama_sekolah": "SPNF SKB Sengkang Wajo"
+    },
+    {
+      "provinsi": "Sulawesi Tenggara",
+      "nama_sekolah": "Sentra Meohai Kendari"
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "nama_sekolah": "Sentra Wasana Bahagia Ternate"
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "nama_sekolah": "Institusi Penerima Wajib Lapor Sofifi"
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "nama_sekolah": "Bangunan Panti Asuhan, Pemerintahan Desa Gamsungi, Tobelo Kab. Halmahera Utara"
+    },
+    {
+      "provinsi": "Maluku",
+      "nama_sekolah": "UPTD Panti Sosial Bina Remaja dan Anak Berhadapan dengan Hukum Hiti, Kota Ambon"
+    },
+    {
+      "provinsi": "Papua",
+      "nama_sekolah": "Balai Besar Pendidikan dan Pelatihan Kesejahteraan Sosial Jayapura"
+    },
+    {
+      "provinsi": "Papua",
+      "nama_sekolah": "Gedung BPKSDM Kab.Biak Numfor"
+    },
+    {
+      "provinsi": "Papua",
+      "nama_sekolah": "Gedung BPKSDM Kab.Sarmi"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Lokasi Sekolah Rakyat - Free Download",
+    "description": "Daftar lokasi Sekolah Rakyat, program sekolah berasrama gratis bagi anak dari keluarga miskin yang dimulai tahun 2025, menurut provinsi, kabupaten/kota, dan nama sekolah/sentra penyelenggara. Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Lokasi Sekolah Rakyat | ListBase",
+    "seo_description": "Download Daftar Lokasi Sekolah Rakyat — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_lokasi_Sekolah_Rakyat"
+    ]
+  }
+}
