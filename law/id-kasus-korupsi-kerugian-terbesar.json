@@ -1,0 +1,166 @@
+{
+  "id": "id-kasus-korupsi-kerugian-terbesar",
+  "name": "Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian",
+  "title": "Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian",
+  "description": "Daftar kasus korupsi di Indonesia dengan nilai kerugian negara terbesar – perusahaan/instansi terkait, kasus, pelaku utama, total kerugian, hukuman, dan pelaku lain.",
+  "category": "law",
+  "source": "https://id.wikipedia.org/wiki/Daftar_kasus_korupsi_di_Indonesia_menurut_nilai_kerugian",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_kasus_korupsi_di_Indonesia_menurut_nilai_kerugian",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "peringkat",
+      "label": "Peringkat",
+      "type": "number"
+    },
+    {
+      "key": "perusahaan",
+      "label": "Perusahaan",
+      "type": "string"
+    },
+    {
+      "key": "kasus",
+      "label": "Kasus",
+      "type": "string"
+    },
+    {
+      "key": "pelaku_utama",
+      "label": "Pelaku Utama",
+      "type": "string"
+    },
+    {
+      "key": "total_kerugian",
+      "label": "Total Kerugian",
+      "type": "string"
+    },
+    {
+      "key": "kerugian_triliun_rp",
+      "label": "Kerugian Triliun Rp",
+      "type": "number"
+    },
+    {
+      "key": "hukuman_pelaku_utama",
+      "label": "Hukuman Pelaku Utama",
+      "type": "string"
+    },
+    {
+      "key": "pelaku_lain",
+      "label": "Pelaku Lain",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "peringkat": 1,
+      "perusahaan": "Pertamina",
+      "kasus": "Korupsi tata kelola minyak mentah",
+      "pelaku_utama": "Riva Siahaan (Dirut Pertamina Parta Niaga)",
+      "total_kerugian": "Rp 968,5 triliun",
+      "kerugian_triliun_rp": 968.5,
+      "hukuman_pelaku_utama": "",
+      "pelaku_lain": "Sani Dinar Saifuddin (Direktur Feedstock and Product Optimalization PT Kilang Pertamina Internasional) Yoki Firandi (Direktur Utama PT Pertamina Internasitonal Shipping) Agus Purwono (VP Feedstock Management PT Kilang Pertamina Internasional) Muhammad Kerry Indrianto Riza (Beneficial Owner PT Navigator Khatulistiwa) Dimas Werhaspati (Komisaris PT Navigator Khatulistiwa) Gading Ramadhan Joedo (Komisaris PT. Jenggala Maritim dan Direktur Utama PT Orbit Terminal Merak)"
+    },
+    {
+      "peringkat": 2,
+      "perusahaan": "Timah",
+      "kasus": "Korupsi tata kelola timah",
+      "pelaku_utama": "Harvey Moeis",
+      "total_kerugian": "Rp 300 triliun",
+      "kerugian_triliun_rp": 300,
+      "hukuman_pelaku_utama": "20 tahun",
+      "pelaku_lain": "Helena Lim, Mochtar Riza Pahlevi Tabrani, Suparta, Reza Andriansyah, Awi, Rosalina, Hendry Lie."
+    },
+    {
+      "peringkat": 3,
+      "perusahaan": "Bank Indonesia",
+      "kasus": "Dana Bantuan Likuiditas Bank Indonesia",
+      "pelaku_utama": "Sjamsul Nursalim",
+      "total_kerugian": "Rp 138 triliun",
+      "kerugian_triliun_rp": 138,
+      "hukuman_pelaku_utama": "15 tahun",
+      "pelaku_lain": "Sutrisno, Itjih"
+    },
+    {
+      "peringkat": 4,
+      "perusahaan": "PT Duta Palma",
+      "kasus": "Penyerobotan lahan",
+      "pelaku_utama": "Surya Darmadi",
+      "total_kerugian": "Rp 104,1 triliun",
+      "kerugian_triliun_rp": 104.1,
+      "hukuman_pelaku_utama": "16 tahun",
+      "pelaku_lain": ""
+    },
+    {
+      "peringkat": 5,
+      "perusahaan": "PT Trans Pacific Petrochemical Indotama",
+      "kasus": "Jual kondensat",
+      "pelaku_utama": "Honggo Wendratno",
+      "total_kerugian": "Rp 37,8 triliun",
+      "kerugian_triliun_rp": 37.8,
+      "hukuman_pelaku_utama": "16 tahun",
+      "pelaku_lain": ""
+    },
+    {
+      "peringkat": 6,
+      "perusahaan": "Asabri",
+      "kasus": "Pengelolaan keuangan dan dana investasi",
+      "pelaku_utama": "Benny Tjokrosaputro",
+      "total_kerugian": "Rp 22,7 triliun",
+      "kerugian_triliun_rp": 22.7,
+      "hukuman_pelaku_utama": "Seumur hidup",
+      "pelaku_lain": ""
+    },
+    {
+      "peringkat": 7,
+      "perusahaan": "Jiwasraya",
+      "kasus": "Manipulasi perdagangan saham",
+      "pelaku_utama": "Isa Rachmatarwata",
+      "total_kerugian": "Rp 16,8 triliun",
+      "kerugian_triliun_rp": 16.8,
+      "hukuman_pelaku_utama": "",
+      "pelaku_lain": ""
+    },
+    {
+      "peringkat": 8,
+      "perusahaan": "PT Musim Mas",
+      "kasus": "Izin ekspor sawit mentah",
+      "pelaku_utama": "Pierre Togar Sitanggang",
+      "total_kerugian": "Rp 12 triliun",
+      "kerugian_triliun_rp": 12,
+      "hukuman_pelaku_utama": "6 tahun",
+      "pelaku_lain": "Indra Sari Wisnu Wardhana, Master Parulian Tumanggor, Lin Che Wei, Stanley MA"
+    },
+    {
+      "peringkat": 9,
+      "perusahaan": "Garuda Indonesia",
+      "kasus": "Pengadaan pesawat CRJ1000 dan ATR 72-600",
+      "pelaku_utama": "Emirsyah Satar",
+      "total_kerugian": "Rp 9,37 triliun",
+      "kerugian_triliun_rp": 9.37,
+      "hukuman_pelaku_utama": "10 tahun",
+      "pelaku_lain": ""
+    },
+    {
+      "peringkat": 10,
+      "perusahaan": "Kementerian Komunikasi dan Informatika",
+      "kasus": "Proyek BTS 4G",
+      "pelaku_utama": "Johnny G. Plate",
+      "total_kerugian": "Rp 8 triliun",
+      "kerugian_triliun_rp": 8,
+      "hukuman_pelaku_utama": "15 tahun",
+      "pelaku_lain": ""
+    }
+  ],
+  "meta": {
+    "title": "Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian - Free Download",
+    "description": "Daftar kasus korupsi di Indonesia dengan nilai kerugian negara terbesar – perusahaan/instansi terkait, kasus, pelaku utama, total kerugian, hukuman, dan pelaku lain. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian | ListBase",
+    "seo_description": "Download Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_kasus_korupsi_di_Indonesia_menurut_nilai_kerugian"
+    ]
+  }
+}

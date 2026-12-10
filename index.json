@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-09T02:21:25.244Z",
-  "total_datasets": 704,
-  "total_records": 664989,
+  "generated": "2026-12-10T02:14:42.405Z",
+  "total_datasets": 705,
+  "total_records": 664999,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -8120,6 +8120,35 @@
         "xlsx": {
           "name": "id-kapolri_ID.xlsx",
           "size": 8953
+        }
+      }
+    },
+    {
+      "id": "id-kasus-korupsi-kerugian-terbesar",
+      "name": "Kasus Korupsi Terbesar di Indonesia menurut Nilai Kerugian",
+      "category": "law",
+      "record_count": 10,
+      "columns": [
+        "peringkat",
+        "perusahaan",
+        "kasus",
+        "pelaku_utama",
+        "total_kerugian",
+        "kerugian_triliun_rp",
+        "hukuman_pelaku_utama",
+        "pelaku_lain"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kasus_korupsi_di_Indonesia_menurut_nilai_kerugian",
+      "updated": "2026-12",
+      "size": 6047,
+      "files": {
+        "csv": {
+          "name": "id-kasus-korupsi-kerugian-terbesar_ID.csv",
+          "size": 1901
+        },
+        "xlsx": {
+          "name": "id-kasus-korupsi-kerugian-terbesar_ID.xlsx",
+          "size": 8093
         }
       }
     },
