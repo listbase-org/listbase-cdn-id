@@ -1,0 +1,236 @@
+{
+  "id": "id-tingkat-pengangguran-terbuka-provinsi-2024",
+  "name": "Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024",
+  "title": "Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024",
+  "description": "Tingkat Pengangguran Terbuka (persen) di 38 provinsi Indonesia dan nasional pada Februari dan Agustus 2024 (data BPS).",
+  "category": "society",
+  "source": "https://id.wikipedia.org/wiki/Pengangguran_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Pengangguran_di_Indonesia",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "provinsi",
+      "label": "Provinsi",
+      "type": "string"
+    },
+    {
+      "key": "tpt_februari_2024",
+      "label": "Tpt Februari 2024",
+      "type": "number"
+    },
+    {
+      "key": "tpt_agustus_2024",
+      "label": "Tpt Agustus 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provinsi": "ACEH",
+      "tpt_februari_2024": 5.56,
+      "tpt_agustus_2024": 5.75
+    },
+    {
+      "provinsi": "SUMATERA UTARA",
+      "tpt_februari_2024": 5.1,
+      "tpt_agustus_2024": 5.6
+    },
+    {
+      "provinsi": "SUMATERA BARAT",
+      "tpt_februari_2024": 5.79,
+      "tpt_agustus_2024": 5.75
+    },
+    {
+      "provinsi": "RIAU",
+      "tpt_februari_2024": 3.85,
+      "tpt_agustus_2024": 3.7
+    },
+    {
+      "provinsi": "JAMBI",
+      "tpt_februari_2024": 4.45,
+      "tpt_agustus_2024": 4.48
+    },
+    {
+      "provinsi": "SUMATERA SELATAN",
+      "tpt_februari_2024": 3.97,
+      "tpt_agustus_2024": 3.86
+    },
+    {
+      "provinsi": "BENGKULU",
+      "tpt_februari_2024": 3.17,
+      "tpt_agustus_2024": 3.11
+    },
+    {
+      "provinsi": "LAMPUNG",
+      "tpt_februari_2024": 4.12,
+      "tpt_agustus_2024": 4.19
+    },
+    {
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tpt_februari_2024": 3.85,
+      "tpt_agustus_2024": 4.63
+    },
+    {
+      "provinsi": "KEP. RIAU",
+      "tpt_februari_2024": 6.94,
+      "tpt_agustus_2024": 6.39
+    },
+    {
+      "provinsi": "DKI JAKARTA",
+      "tpt_februari_2024": 6.03,
+      "tpt_agustus_2024": 6.21
+    },
+    {
+      "provinsi": "JAWA BARAT",
+      "tpt_februari_2024": 6.91,
+      "tpt_agustus_2024": 6.75
+    },
+    {
+      "provinsi": "JAWA TENGAH",
+      "tpt_februari_2024": 4.39,
+      "tpt_agustus_2024": 4.78
+    },
+    {
+      "provinsi": "DI YOGYAKARTA",
+      "tpt_februari_2024": 3.24,
+      "tpt_agustus_2024": 3.48
+    },
+    {
+      "provinsi": "JAWA TIMUR",
+      "tpt_februari_2024": 3.74,
+      "tpt_agustus_2024": 4.19
+    },
+    {
+      "provinsi": "BANTEN",
+      "tpt_februari_2024": 7.02,
+      "tpt_agustus_2024": 6.68
+    },
+    {
+      "provinsi": "BALI",
+      "tpt_februari_2024": 1.87,
+      "tpt_agustus_2024": 1.79
+    },
+    {
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tpt_februari_2024": 3.3,
+      "tpt_agustus_2024": 2.73
+    },
+    {
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tpt_februari_2024": 3.17,
+      "tpt_agustus_2024": 3.02
+    },
+    {
+      "provinsi": "KALIMANTAN BARAT",
+      "tpt_februari_2024": 4.2,
+      "tpt_agustus_2024": 4.86
+    },
+    {
+      "provinsi": "KALIMANTAN TENGAH",
+      "tpt_februari_2024": 3.67,
+      "tpt_agustus_2024": 4.01
+    },
+    {
+      "provinsi": "KALIMANTAN SELATAN",
+      "tpt_februari_2024": 3.89,
+      "tpt_agustus_2024": 4.2
+    },
+    {
+      "provinsi": "KALIMANTAN TIMUR",
+      "tpt_februari_2024": 5.75,
+      "tpt_agustus_2024": 5.14
+    },
+    {
+      "provinsi": "KALIMANTAN UTARA",
+      "tpt_februari_2024": 4.01,
+      "tpt_agustus_2024": 3.9
+    },
+    {
+      "provinsi": "SULAWESI UTARA",
+      "tpt_februari_2024": 5.98,
+      "tpt_agustus_2024": 5.85
+    },
+    {
+      "provinsi": "SULAWESI TENGAH",
+      "tpt_februari_2024": 3.15,
+      "tpt_agustus_2024": 2.94
+    },
+    {
+      "provinsi": "SULAWESI SELATAN",
+      "tpt_februari_2024": 4.9,
+      "tpt_agustus_2024": 4.19
+    },
+    {
+      "provinsi": "SULAWESI TENGGARA",
+      "tpt_februari_2024": 3.22,
+      "tpt_agustus_2024": 3.09
+    },
+    {
+      "provinsi": "GORONTALO",
+      "tpt_februari_2024": 3.05,
+      "tpt_agustus_2024": 3.13
+    },
+    {
+      "provinsi": "SULAWESI BARAT",
+      "tpt_februari_2024": 3.02,
+      "tpt_agustus_2024": 2.68
+    },
+    {
+      "provinsi": "MALUKU",
+      "tpt_februari_2024": 5.96,
+      "tpt_agustus_2024": 6.11
+    },
+    {
+      "provinsi": "MALUKU UTARA",
+      "tpt_februari_2024": 4.16,
+      "tpt_agustus_2024": 4.03
+    },
+    {
+      "provinsi": "PAPUA BARAT",
+      "tpt_februari_2024": 4.31,
+      "tpt_agustus_2024": 4.13
+    },
+    {
+      "provinsi": "PAPUA BARAT DAYA",
+      "tpt_februari_2024": 6.02,
+      "tpt_agustus_2024": 6.48
+    },
+    {
+      "provinsi": "PAPUA",
+      "tpt_februari_2024": 5.81,
+      "tpt_agustus_2024": 6.48
+    },
+    {
+      "provinsi": "PAPUA SELATAN",
+      "tpt_februari_2024": 4.75,
+      "tpt_agustus_2024": 4.05
+    },
+    {
+      "provinsi": "PAPUA TENGAH",
+      "tpt_februari_2024": 2.49,
+      "tpt_agustus_2024": 2.75
+    },
+    {
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tpt_februari_2024": 1.18,
+      "tpt_agustus_2024": 1.32
+    },
+    {
+      "provinsi": "INDONESIA",
+      "tpt_februari_2024": 4.82,
+      "tpt_agustus_2024": 4.91
+    }
+  ],
+  "meta": {
+    "title": "Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024 - Free Download",
+    "description": "Tingkat Pengangguran Terbuka (persen) di 38 provinsi Indonesia dan nasional pada Februari dan Agustus 2024 (data BPS). Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024 | ListBase",
+    "seo_description": "Download Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024 — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Pengangguran_di_Indonesia"
+    ]
+  }
+}

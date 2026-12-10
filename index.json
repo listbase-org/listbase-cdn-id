@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-10T02:14:51.484Z",
-  "total_datasets": 706,
-  "total_records": 665099,
+  "generated": "2026-12-10T02:15:00.336Z",
+  "total_datasets": 707,
+  "total_records": 665138,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -16675,6 +16675,30 @@
         "xlsx": {
           "name": "id-suku-bangsa-per-provinsi_ID.xlsx",
           "size": 14461
+        }
+      }
+    },
+    {
+      "id": "id-tingkat-pengangguran-terbuka-provinsi-2024",
+      "name": "Tingkat Pengangguran Terbuka (TPT) per Provinsi Tahun 2024",
+      "category": "society",
+      "record_count": 39,
+      "columns": [
+        "provinsi",
+        "tpt_februari_2024",
+        "tpt_agustus_2024"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Pengangguran_di_Indonesia",
+      "updated": "2026-12",
+      "size": 5983,
+      "files": {
+        "csv": {
+          "name": "id-tingkat-pengangguran-terbuka-provinsi-2024_ID.csv",
+          "size": 1179
+        },
+        "xlsx": {
+          "name": "id-tingkat-pengangguran-terbuka-provinsi-2024_ID.xlsx",
+          "size": 7715
         }
       }
     },
