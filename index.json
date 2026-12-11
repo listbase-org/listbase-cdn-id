@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-11T02:19:45.390Z",
-  "total_datasets": 708,
-  "total_records": 665249,
+  "generated": "2026-12-11T02:19:53.808Z",
+  "total_datasets": 709,
+  "total_records": 665294,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -2405,6 +2405,29 @@
         "xlsx": {
           "name": "id-penyelenggara-kupva_ID.xlsx",
           "size": 320653
+        }
+      }
+    },
+    {
+      "id": "id-saham-indeks-lq45",
+      "name": "Daftar Saham Konstituen Indeks LQ45",
+      "category": "finance",
+      "record_count": 45,
+      "columns": [
+        "kode",
+        "perusahaan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Indeks_LQ45",
+      "updated": "2026-12",
+      "size": 5125,
+      "files": {
+        "csv": {
+          "name": "id-saham-indeks-lq45_ID.csv",
+          "size": 1619
+        },
+        "xlsx": {
+          "name": "id-saham-indeks-lq45_ID.xlsx",
+          "size": 7976
         }
       }
     },
