@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-10T02:15:00.336Z",
-  "total_datasets": 707,
-  "total_records": 665138,
+  "generated": "2026-12-11T02:19:45.390Z",
+  "total_datasets": 708,
+  "total_records": 665249,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -2349,6 +2349,29 @@
         "xlsx": {
           "name": "id-fintech-p2p-lending_ID.xlsx",
           "size": 14766
+        }
+      }
+    },
+    {
+      "id": "id-kurs-rupiah-terhadap-dolar-as",
+      "name": "Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022)",
+      "category": "finance",
+      "record_count": 111,
+      "columns": [
+        "periode",
+        "rupiah_per_dolar_as"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Rupiah",
+      "updated": "2026-12",
+      "size": 10053,
+      "files": {
+        "csv": {
+          "name": "id-kurs-rupiah-terhadap-dolar-as_ID.csv",
+          "size": 2038
+        },
+        "xlsx": {
+          "name": "id-kurs-rupiah-terhadap-dolar-as_ID.xlsx",
+          "size": 8660
         }
       }
     },

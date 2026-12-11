@@ -1,0 +1,480 @@
+{
+  "id": "id-kurs-rupiah-terhadap-dolar-as",
+  "name": "Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022)",
+  "title": "Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022)",
+  "description": "Perkembangan nilai tukar rupiah terhadap dolar Amerika Serikat dari November 1949 hingga Agustus 2022 (rupiah per 1 USD) menurut periode, termasuk redenominasi 1965 dan krisis moneter 1997–1998.",
+  "category": "finance",
+  "source": "https://id.wikipedia.org/wiki/Rupiah",
+  "source_url": "https://id.wikipedia.org/wiki/Rupiah",
+  "updated": "2026-12",
+  "record_count": 111,
+  "columns": [
+    {
+      "key": "periode",
+      "label": "Periode",
+      "type": "string"
+    },
+    {
+      "key": "rupiah_per_dolar_as",
+      "label": "Rupiah Per Dolar As",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "periode": "Nov 1949",
+      "rupiah_per_dolar_as": 3.8
+    },
+    {
+      "periode": "Mar 1950",
+      "rupiah_per_dolar_as": 7.6
+    },
+    {
+      "periode": "Feb 1952",
+      "rupiah_per_dolar_as": 11.4
+    },
+    {
+      "periode": "Des 1956",
+      "rupiah_per_dolar_as": 31
+    },
+    {
+      "periode": "Des 1957",
+      "rupiah_per_dolar_as": 49
+    },
+    {
+      "periode": "Des 1958",
+      "rupiah_per_dolar_as": 90
+    },
+    {
+      "periode": "Jul 1962",
+      "rupiah_per_dolar_as": 1205
+    },
+    {
+      "periode": "Agt 1965",
+      "rupiah_per_dolar_as": 2295
+    },
+    {
+      "periode": "Nov 1965",
+      "rupiah_per_dolar_as": 4995
+    },
+    {
+      "periode": "Des 1965",
+      "rupiah_per_dolar_as": 0.25
+    },
+    {
+      "periode": "1966-1970",
+      "rupiah_per_dolar_as": 250
+    },
+    {
+      "periode": "Apr 1970",
+      "rupiah_per_dolar_as": 378
+    },
+    {
+      "periode": "Agt 1971",
+      "rupiah_per_dolar_as": 415
+    },
+    {
+      "periode": "Nov 1978",
+      "rupiah_per_dolar_as": 625
+    },
+    {
+      "periode": "Des 1980",
+      "rupiah_per_dolar_as": 626
+    },
+    {
+      "periode": "Des 1982",
+      "rupiah_per_dolar_as": 702.5
+    },
+    {
+      "periode": "Mar 1983",
+      "rupiah_per_dolar_as": 970
+    },
+    {
+      "periode": "Des 1985",
+      "rupiah_per_dolar_as": 1110
+    },
+    {
+      "periode": "Agt 1986",
+      "rupiah_per_dolar_as": 1334
+    },
+    {
+      "periode": "Sep 1986",
+      "rupiah_per_dolar_as": 1664
+    },
+    {
+      "periode": "Des 1990",
+      "rupiah_per_dolar_as": 1842
+    },
+    {
+      "periode": "Des 1995",
+      "rupiah_per_dolar_as": 2248
+    },
+    {
+      "periode": "Jun 1997",
+      "rupiah_per_dolar_as": 2350
+    },
+    {
+      "periode": "Agt 1997",
+      "rupiah_per_dolar_as": 2955
+    },
+    {
+      "periode": "Nov 1997",
+      "rupiah_per_dolar_as": 3700
+    },
+    {
+      "periode": "Des 1997",
+      "rupiah_per_dolar_as": 5915
+    },
+    {
+      "periode": "Jan 1998",
+      "rupiah_per_dolar_as": 14800
+    },
+    {
+      "periode": "Feb 1998",
+      "rupiah_per_dolar_as": 7400
+    },
+    {
+      "periode": "Apr 1998",
+      "rupiah_per_dolar_as": 8000
+    },
+    {
+      "periode": "Jun 1998",
+      "rupiah_per_dolar_as": 16800
+    },
+    {
+      "periode": "Jun 1999",
+      "rupiah_per_dolar_as": 6800
+    },
+    {
+      "periode": "Okt 1999",
+      "rupiah_per_dolar_as": 6500
+    },
+    {
+      "periode": "Des 1999",
+      "rupiah_per_dolar_as": 7900
+    },
+    {
+      "periode": "Des 2000",
+      "rupiah_per_dolar_as": 9725
+    },
+    {
+      "periode": "2001",
+      "rupiah_per_dolar_as": 10265
+    },
+    {
+      "periode": "2002",
+      "rupiah_per_dolar_as": 9260
+    },
+    {
+      "periode": "2003",
+      "rupiah_per_dolar_as": 8570
+    },
+    {
+      "periode": "2004",
+      "rupiah_per_dolar_as": 8985
+    },
+    {
+      "periode": "2005",
+      "rupiah_per_dolar_as": 9705
+    },
+    {
+      "periode": "2006",
+      "rupiah_per_dolar_as": 9200
+    },
+    {
+      "periode": "2007",
+      "rupiah_per_dolar_as": 9125
+    },
+    {
+      "periode": "2008",
+      "rupiah_per_dolar_as": 9666
+    },
+    {
+      "periode": "2009",
+      "rupiah_per_dolar_as": 9447
+    },
+    {
+      "periode": "2010",
+      "rupiah_per_dolar_as": 9036
+    },
+    {
+      "periode": "2011",
+      "rupiah_per_dolar_as": 9113
+    },
+    {
+      "periode": "2012",
+      "rupiah_per_dolar_as": 9718
+    },
+    {
+      "periode": "2013",
+      "rupiah_per_dolar_as": 12250
+    },
+    {
+      "periode": "2014",
+      "rupiah_per_dolar_as": 12550
+    },
+    {
+      "periode": "Agt 2015",
+      "rupiah_per_dolar_as": 14000
+    },
+    {
+      "periode": "Sep 2015",
+      "rupiah_per_dolar_as": 13500
+    },
+    {
+      "periode": "Jun 2016",
+      "rupiah_per_dolar_as": 13400
+    },
+    {
+      "periode": "Agt 2016",
+      "rupiah_per_dolar_as": 13000
+    },
+    {
+      "periode": "Sep 2016",
+      "rupiah_per_dolar_as": 13000
+    },
+    {
+      "periode": "Okt 2016",
+      "rupiah_per_dolar_as": 13100
+    },
+    {
+      "periode": "Nov 2016",
+      "rupiah_per_dolar_as": 13600
+    },
+    {
+      "periode": "Des 2016",
+      "rupiah_per_dolar_as": 13500
+    },
+    {
+      "periode": "Jan 2017",
+      "rupiah_per_dolar_as": 13300
+    },
+    {
+      "periode": "Agu 2017",
+      "rupiah_per_dolar_as": 13300
+    },
+    {
+      "periode": "Sep 2017",
+      "rupiah_per_dolar_as": 13500
+    },
+    {
+      "periode": "Okt 2017",
+      "rupiah_per_dolar_as": 13600
+    },
+    {
+      "periode": "Nov 2017",
+      "rupiah_per_dolar_as": 13500
+    },
+    {
+      "periode": "Des 2017",
+      "rupiah_per_dolar_as": 13550
+    },
+    {
+      "periode": "Jan 2018",
+      "rupiah_per_dolar_as": 13400
+    },
+    {
+      "periode": "Feb 2018",
+      "rupiah_per_dolar_as": 13700
+    },
+    {
+      "periode": "Mar 2018",
+      "rupiah_per_dolar_as": 13700
+    },
+    {
+      "periode": "Apr 2018",
+      "rupiah_per_dolar_as": 13900
+    },
+    {
+      "periode": "Mei 2018",
+      "rupiah_per_dolar_as": 13900
+    },
+    {
+      "periode": "Jun 2018",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Jul 2018",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Agu 2018",
+      "rupiah_per_dolar_as": 14700
+    },
+    {
+      "periode": "Sep 2018",
+      "rupiah_per_dolar_as": 14900
+    },
+    {
+      "periode": "Okt 2018",
+      "rupiah_per_dolar_as": 15200
+    },
+    {
+      "periode": "Nov 2018",
+      "rupiah_per_dolar_as": 14300
+    },
+    {
+      "periode": "Des 2018",
+      "rupiah_per_dolar_as": 14500
+    },
+    {
+      "periode": "Jan 2019",
+      "rupiah_per_dolar_as": 14050
+    },
+    {
+      "periode": "Feb 2019",
+      "rupiah_per_dolar_as": 14000
+    },
+    {
+      "periode": "Mar 2019",
+      "rupiah_per_dolar_as": 14200
+    },
+    {
+      "periode": "Mei 2019",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Jun 2019",
+      "rupiah_per_dolar_as": 14100
+    },
+    {
+      "periode": "Jul 2019",
+      "rupiah_per_dolar_as": 14000
+    },
+    {
+      "periode": "Agu 2019",
+      "rupiah_per_dolar_as": 14200
+    },
+    {
+      "periode": "Okt 2019",
+      "rupiah_per_dolar_as": 14000
+    },
+    {
+      "periode": "Nov 2019",
+      "rupiah_per_dolar_as": 14100
+    },
+    {
+      "periode": "Des 2019",
+      "rupiah_per_dolar_as": 13900
+    },
+    {
+      "periode": "Jan 2020",
+      "rupiah_per_dolar_as": 13600
+    },
+    {
+      "periode": "Feb 2020",
+      "rupiah_per_dolar_as": 14200
+    },
+    {
+      "periode": "Mar 2020",
+      "rupiah_per_dolar_as": 16300
+    },
+    {
+      "periode": "Apr 2020",
+      "rupiah_per_dolar_as": 15100
+    },
+    {
+      "periode": "Mei 2020",
+      "rupiah_per_dolar_as": 14700
+    },
+    {
+      "periode": "Jun 2020",
+      "rupiah_per_dolar_as": 14300
+    },
+    {
+      "periode": "Jul 2020",
+      "rupiah_per_dolar_as": 14600
+    },
+    {
+      "periode": "Agu 2020",
+      "rupiah_per_dolar_as": 14500
+    },
+    {
+      "periode": "Sep 2020",
+      "rupiah_per_dolar_as": 14900
+    },
+    {
+      "periode": "Okt 2020",
+      "rupiah_per_dolar_as": 14700
+    },
+    {
+      "periode": "Nov 2020",
+      "rupiah_per_dolar_as": 14100
+    },
+    {
+      "periode": "Feb 2021",
+      "rupiah_per_dolar_as": 14200
+    },
+    {
+      "periode": "Mar 2021",
+      "rupiah_per_dolar_as": 14600
+    },
+    {
+      "periode": "Apr 2021",
+      "rupiah_per_dolar_as": 14500
+    },
+    {
+      "periode": "Mei 2021",
+      "rupiah_per_dolar_as": 14300
+    },
+    {
+      "periode": "Jun 2021",
+      "rupiah_per_dolar_as": 14500
+    },
+    {
+      "periode": "Agu 2021",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Sep 2021",
+      "rupiah_per_dolar_as": 14300
+    },
+    {
+      "periode": "Okt 2021",
+      "rupiah_per_dolar_as": 14200
+    },
+    {
+      "periode": "Nov 2021",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Des 2021",
+      "rupiah_per_dolar_as": 14300
+    },
+    {
+      "periode": "Jan 2022",
+      "rupiah_per_dolar_as": 14400
+    },
+    {
+      "periode": "Apr 2022",
+      "rupiah_per_dolar_as": 14490
+    },
+    {
+      "periode": "Mei 2022",
+      "rupiah_per_dolar_as": 14500
+    },
+    {
+      "periode": "Juni 2022",
+      "rupiah_per_dolar_as": 14555
+    },
+    {
+      "periode": "Juli 2022",
+      "rupiah_per_dolar_as": 14975
+    },
+    {
+      "periode": "Agustus 2022",
+      "rupiah_per_dolar_as": 14845
+    }
+  ],
+  "meta": {
+    "title": "Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022) - Free Download",
+    "description": "Perkembangan nilai tukar rupiah terhadap dolar Amerika Serikat dari November 1949 hingga Agustus 2022 (rupiah per 1 USD) menurut periode, termasuk redenominasi 1965 dan krisis moneter 1997–1998. Contains 111 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022) | ListBase",
+    "seo_description": "Download Sejarah Kurs Rupiah terhadap Dolar AS (1949–2022) — 111 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 111 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Rupiah"
+    ]
+  }
+}
