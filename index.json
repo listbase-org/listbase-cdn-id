@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-11T02:19:53.808Z",
-  "total_datasets": 709,
-  "total_records": 665294,
+  "generated": "2026-12-14T02:23:57.622Z",
+  "total_datasets": 710,
+  "total_records": 665608,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -1399,6 +1399,32 @@
         "xlsx": {
           "name": "id-smk-jakarta_ID.xlsx",
           "size": 29164
+        }
+      }
+    },
+    {
+      "id": "id-acara-gelar-wicara-tv",
+      "name": "Daftar Acara Gelar Wicara (Talk Show) Televisi Indonesia",
+      "category": "entertainment",
+      "record_count": 314,
+      "columns": [
+        "judul",
+        "tahun",
+        "pembawa_acara",
+        "pendamping",
+        "saluran_tv"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_acara_gelar_wicara_Indonesia",
+      "updated": "2026-12",
+      "size": 66329,
+      "files": {
+        "csv": {
+          "name": "id-acara-gelar-wicara-tv_ID.csv",
+          "size": 30006
+        },
+        "xlsx": {
+          "name": "id-acara-gelar-wicara-tv_ID.xlsx",
+          "size": 24380
         }
       }
     },
