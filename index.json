@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-14T02:23:57.622Z",
-  "total_datasets": 710,
-  "total_records": 665608,
+  "generated": "2026-12-14T02:24:06.384Z",
+  "total_datasets": 711,
+  "total_records": 665635,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -2667,6 +2667,30 @@
         "xlsx": {
           "name": "id-hidangan-nasi-indonesia_ID.xlsx",
           "size": 10037
+        }
+      }
+    },
+    {
+      "id": "id-hidangan-palembang",
+      "name": "Daftar Hidangan Khas Palembang",
+      "category": "food",
+      "record_count": 27,
+      "columns": [
+        "nama",
+        "jenis",
+        "deskripsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Hidangan_Palembang",
+      "updated": "2026-12",
+      "size": 10346,
+      "files": {
+        "csv": {
+          "name": "id-hidangan-palembang_ID.csv",
+          "size": 7114
+        },
+        "xlsx": {
+          "name": "id-hidangan-palembang_ID.xlsx",
+          "size": 9803
         }
       }
     },
