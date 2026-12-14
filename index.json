@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-14T02:24:06.384Z",
-  "total_datasets": 711,
-  "total_records": 665635,
+  "generated": "2026-12-14T02:24:14.769Z",
+  "total_datasets": 712,
+  "total_records": 665819,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -620,6 +620,31 @@
         "xlsx": {
           "name": "id-permainan-tradisional_ID.xlsx",
           "size": 16620
+        }
+      }
+    },
+    {
+      "id": "id-puri-di-bali",
+      "name": "Daftar Puri (Istana Kerajaan) di Bali",
+      "category": "culture",
+      "record_count": 184,
+      "columns": [
+        "wilayah",
+        "nama_puri",
+        "penglingsir",
+        "keterangan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Puri_di_Bali",
+      "updated": "2026-12",
+      "size": 32241,
+      "files": {
+        "csv": {
+          "name": "id-puri-di-bali_ID.csv",
+          "size": 13436
+        },
+        "xlsx": {
+          "name": "id-puri-di-bali_ID.xlsx",
+          "size": 13405
         }
       }
     },
