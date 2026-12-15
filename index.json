@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-14T02:24:14.769Z",
-  "total_datasets": 712,
-  "total_records": 665819,
+  "generated": "2026-12-15T02:16:53.013Z",
+  "total_datasets": 713,
+  "total_records": 665913,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -7607,6 +7607,30 @@
         "xlsx": {
           "name": "id-gubernur-jenderal-hindia-belanda_ID.xlsx",
           "size": 15487
+        }
+      }
+    },
+    {
+      "id": "id-hari-jadi-kota-di-indonesia",
+      "name": "Daftar Hari Jadi Kota di Indonesia",
+      "category": "history",
+      "record_count": 94,
+      "columns": [
+        "kota",
+        "provinsi",
+        "hari_jadi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kota_di_Indonesia_menurut_hari_jadi",
+      "updated": "2026-12",
+      "size": 12195,
+      "files": {
+        "csv": {
+          "name": "id-hari-jadi-kota-di-indonesia_ID.csv",
+          "size": 4541
+        },
+        "xlsx": {
+          "name": "id-hari-jadi-kota-di-indonesia_ID.xlsx",
+          "size": 9573
         }
       }
     },
