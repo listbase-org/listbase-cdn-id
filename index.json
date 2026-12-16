@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-16T02:16:25.904Z",
-  "total_datasets": 714,
-  "total_records": 665925,
+  "generated": "2026-12-16T02:16:34.383Z",
+  "total_datasets": 715,
+  "total_records": 665955,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 36
+      "dataset_count": 37
     },
     {
       "id": "units",
@@ -19029,6 +19029,30 @@
         "xlsx": {
           "name": "id-maskapai-penerbangan-berjadwal_ID.xlsx",
           "size": 7375
+        }
+      }
+    },
+    {
+      "id": "id-maskapai-penerbangan-status-operasi",
+      "name": "Status Operasi Maskapai Penerbangan Indonesia",
+      "category": "transport",
+      "record_count": 30,
+      "columns": [
+        "maskapai",
+        "status",
+        "tahun_aktif"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+      "updated": "2026-12",
+      "size": 5124,
+      "files": {
+        "csv": {
+          "name": "id-maskapai-penerbangan-status-operasi_ID.csv",
+          "size": 1442
+        },
+        "xlsx": {
+          "name": "id-maskapai-penerbangan-status-operasi_ID.xlsx",
+          "size": 7603
         }
       }
     },

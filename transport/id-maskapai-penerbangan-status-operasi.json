@@ -1,0 +1,191 @@
+{
+  "id": "id-maskapai-penerbangan-status-operasi",
+  "name": "Status Operasi Maskapai Penerbangan Indonesia",
+  "title": "Status Operasi Maskapai Penerbangan Indonesia",
+  "description": "Daftar maskapai penerbangan Indonesia (termasuk yang sudah tidak beroperasi) beserta status operasi dan tahun aktif penerbangannya.",
+  "category": "transport",
+  "source": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "maskapai",
+      "label": "Maskapai",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "tahun_aktif",
+      "label": "Tahun Aktif",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "maskapai": "Adam Air",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2002–2008"
+    },
+    {
+      "maskapai": "Aviastar",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2003–2022"
+    },
+    {
+      "maskapai": "Batavia Air",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2002–2013"
+    },
+    {
+      "maskapai": "Batik Air",
+      "status": "Aktif",
+      "tahun_aktif": "2012–Sekarang"
+    },
+    {
+      "maskapai": "BBN Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2022-2024-2025"
+    },
+    {
+      "maskapai": "Bouraq Indonesia Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1970–2005"
+    },
+    {
+      "maskapai": "Citilink",
+      "status": "Aktif",
+      "tahun_aktif": "2001–Sekarang"
+    },
+    {
+      "maskapai": "Garuda Indonesia",
+      "status": "Aktif",
+      "tahun_aktif": "1949–Sekarang"
+    },
+    {
+      "maskapai": "Indonesia AirAsia",
+      "status": "Aktif",
+      "tahun_aktif": "2005–Sekarang"
+    },
+    {
+      "maskapai": "Indonesia AirAsia X",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2014–2019"
+    },
+    {
+      "maskapai": "Indonesia Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1999–2003"
+    },
+    {
+      "maskapai": "Indonesia Metro Aviation",
+      "status": "Aktif Tapi Tidak Ada Penerbangan",
+      "tahun_aktif": ""
+    },
+    {
+      "maskapai": "Jetayu Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2000–2008"
+    },
+    {
+      "maskapai": "Kalstar Aviation",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1999–2017"
+    },
+    {
+      "maskapai": "Kartika Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2001–2010"
+    },
+    {
+      "maskapai": "Lion Air",
+      "status": "Aktif",
+      "tahun_aktif": "1999–Sekarang"
+    },
+    {
+      "maskapai": "Mandala Tigerair",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1969–2014"
+    },
+    {
+      "maskapai": "Merpati Nusantara Airlines",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1962–2014"
+    },
+    {
+      "maskapai": "Nam Air",
+      "status": "Aktif",
+      "tahun_aktif": "2013–Sekarang"
+    },
+    {
+      "maskapai": "Pelita Air Service",
+      "status": "Aktif",
+      "tahun_aktif": "1963–Sekarang"
+    },
+    {
+      "maskapai": "Sky Aviation",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2010–2014"
+    },
+    {
+      "maskapai": "Sempati Air",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1968–1998"
+    },
+    {
+      "maskapai": "Sriwijaya Air",
+      "status": "Aktif",
+      "tahun_aktif": "2003–Sekarang"
+    },
+    {
+      "maskapai": "Star Air",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "1999–2005"
+    },
+    {
+      "maskapai": "Super Air Jet",
+      "status": "Aktif",
+      "tahun_aktif": "2021–Sekarang"
+    },
+    {
+      "maskapai": "Susi Air",
+      "status": "Aktif",
+      "tahun_aktif": "2004–Sekarang"
+    },
+    {
+      "maskapai": "TransNusa",
+      "status": "Aktif",
+      "tahun_aktif": "2005–Sekarang"
+    },
+    {
+      "maskapai": "Trigana Air Service",
+      "status": "Aktif",
+      "tahun_aktif": "1991–Sekarang"
+    },
+    {
+      "maskapai": "Wings Air",
+      "status": "Aktif",
+      "tahun_aktif": "2003–Sekarang"
+    },
+    {
+      "maskapai": "Xpress Air",
+      "status": "Tidak Beroperasi",
+      "tahun_aktif": "2003–2021"
+    }
+  ],
+  "meta": {
+    "title": "Status Operasi Maskapai Penerbangan Indonesia - Free Download",
+    "description": "Daftar maskapai penerbangan Indonesia (termasuk yang sudah tidak beroperasi) beserta status operasi dan tahun aktif penerbangannya. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Status Operasi Maskapai Penerbangan Indonesia | ListBase",
+    "seo_description": "Download Status Operasi Maskapai Penerbangan Indonesia — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia"
+    ]
+  }
+}
