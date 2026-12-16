@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-16T02:16:34.383Z",
-  "total_datasets": 715,
-  "total_records": 665955,
+  "generated": "2026-12-16T02:23:25.555Z",
+  "total_datasets": 716,
+  "total_records": 666105,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -7988,6 +7988,30 @@
         "xlsx": {
           "name": "id-kata-serapan-bahasa-belanda_ID.xlsx",
           "size": 37132
+        }
+      }
+    },
+    {
+      "id": "id-kata-serapan-bahasa-jepang",
+      "name": "Daftar Kata Serapan dari Bahasa Jepang dalam Bahasa Indonesia",
+      "category": "language",
+      "record_count": 150,
+      "columns": [
+        "kata_serapan",
+        "tulisan_jepang",
+        "arti"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kata_serapan_dari_bahasa_Jepang_dalam_bahasa_Indonesia",
+      "updated": "2026-12",
+      "size": 21868,
+      "files": {
+        "csv": {
+          "name": "id-kata-serapan-bahasa-jepang_ID.csv",
+          "size": 8739
+        },
+        "xlsx": {
+          "name": "id-kata-serapan-bahasa-jepang_ID.xlsx",
+          "size": 13482
         }
       }
     },
