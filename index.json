@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-15T02:16:53.013Z",
-  "total_datasets": 713,
-  "total_records": 665913,
+  "generated": "2026-12-16T02:16:25.904Z",
+  "total_datasets": 714,
+  "total_records": 665925,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 35
+      "dataset_count": 36
     },
     {
       "id": "units",
@@ -19003,6 +19003,32 @@
         "xlsx": {
           "name": "id-maluku-utara-pelabuhan_ID.xlsx",
           "size": 7674
+        }
+      }
+    },
+    {
+      "id": "id-maskapai-penerbangan-berjadwal",
+      "name": "Maskapai Penerbangan Berjadwal Indonesia dan Kodenya",
+      "category": "transport",
+      "record_count": 12,
+      "columns": [
+        "nama_maskapai",
+        "kode_panggil",
+        "iata",
+        "icao",
+        "mulai_beroperasi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+      "updated": "2026-12",
+      "size": 3827,
+      "files": {
+        "csv": {
+          "name": "id-maskapai-penerbangan-berjadwal_ID.csv",
+          "size": 677
+        },
+        "xlsx": {
+          "name": "id-maskapai-penerbangan-berjadwal_ID.xlsx",
+          "size": 7375
         }
       }
     },

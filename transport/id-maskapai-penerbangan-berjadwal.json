@@ -1,0 +1,135 @@
+{
+  "id": "id-maskapai-penerbangan-berjadwal",
+  "name": "Maskapai Penerbangan Berjadwal Indonesia dan Kodenya",
+  "title": "Maskapai Penerbangan Berjadwal Indonesia dan Kodenya",
+  "description": "Maskapai penerbangan berjadwal Indonesia dengan kode panggil (callsign), kode IATA, kode ICAO dan tanggal mulai beroperasi.",
+  "category": "transport",
+  "source": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "nama_maskapai",
+      "label": "Nama Maskapai",
+      "type": "string"
+    },
+    {
+      "key": "kode_panggil",
+      "label": "Kode Panggil",
+      "type": "string"
+    },
+    {
+      "key": "iata",
+      "label": "Iata",
+      "type": "string"
+    },
+    {
+      "key": "icao",
+      "label": "Icao",
+      "type": "string"
+    },
+    {
+      "key": "mulai_beroperasi",
+      "label": "Mulai Beroperasi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama_maskapai": "Batik Air",
+      "kode_panggil": "BATIK",
+      "iata": "ID",
+      "icao": "BTK",
+      "mulai_beroperasi": "10 Juni 2012"
+    },
+    {
+      "nama_maskapai": "Citilink",
+      "kode_panggil": "SUPERGREEN",
+      "iata": "QG",
+      "icao": "CTV",
+      "mulai_beroperasi": "6 Januari 2009"
+    },
+    {
+      "nama_maskapai": "Trigana Air",
+      "kode_panggil": "TRIGANA",
+      "iata": "IL",
+      "icao": "TGN",
+      "mulai_beroperasi": "1991"
+    },
+    {
+      "nama_maskapai": "Garuda Indonesia",
+      "kode_panggil": "INDONESIA",
+      "iata": "GA",
+      "icao": "GIA",
+      "mulai_beroperasi": "1 Agustus 1947"
+    },
+    {
+      "nama_maskapai": "Indonesia AirAsia",
+      "kode_panggil": "WAGON AIR",
+      "iata": "QZ",
+      "icao": "AWQ",
+      "mulai_beroperasi": "1 Desember 2005"
+    },
+    {
+      "nama_maskapai": "Lion Air",
+      "kode_panggil": "LION INTER",
+      "iata": "JT",
+      "icao": "LNI",
+      "mulai_beroperasi": "15 November 1999"
+    },
+    {
+      "nama_maskapai": "Nam Air",
+      "kode_panggil": "NAM AIR",
+      "iata": "IN",
+      "icao": "LKN",
+      "mulai_beroperasi": "11 Desember 2013"
+    },
+    {
+      "nama_maskapai": "Pelita Air",
+      "kode_panggil": "PELITA",
+      "iata": "IP",
+      "icao": "PAS",
+      "mulai_beroperasi": "24 Januari 1970"
+    },
+    {
+      "nama_maskapai": "Sriwijaya Air",
+      "kode_panggil": "SRIWIJAYA",
+      "iata": "SJ",
+      "icao": "SJY",
+      "mulai_beroperasi": "10 November 2003"
+    },
+    {
+      "nama_maskapai": "Super Air Jet",
+      "kode_panggil": "PROSPER",
+      "iata": "IU",
+      "icao": "SJV",
+      "mulai_beroperasi": "1 Maret 2021"
+    },
+    {
+      "nama_maskapai": "TransNusa",
+      "kode_panggil": "TRANSNUSA",
+      "iata": "8B",
+      "icao": "TNU",
+      "mulai_beroperasi": "2005"
+    },
+    {
+      "nama_maskapai": "Wings Air",
+      "kode_panggil": "WINGS ABADI",
+      "iata": "IW",
+      "icao": "WON",
+      "mulai_beroperasi": "2003"
+    }
+  ],
+  "meta": {
+    "title": "Maskapai Penerbangan Berjadwal Indonesia dan Kodenya - Free Download",
+    "description": "Maskapai penerbangan berjadwal Indonesia dengan kode panggil (callsign), kode IATA, kode ICAO dan tanggal mulai beroperasi. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Maskapai Penerbangan Berjadwal Indonesia dan Kodenya | ListBase",
+    "seo_description": "Download Maskapai Penerbangan Berjadwal Indonesia dan Kodenya — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_maskapai_penerbangan_Indonesia"
+    ]
+  }
+}
