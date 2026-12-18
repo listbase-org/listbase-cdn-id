@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-18T02:21:42.774Z",
-  "total_datasets": 719,
-  "total_records": 666185,
+  "generated": "2026-12-18T02:21:50.760Z",
+  "total_datasets": 720,
+  "total_records": 666226,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -9231,6 +9231,33 @@
         "xlsx": {
           "name": "id-menteri-luar-negeri_ID.xlsx",
           "size": 9268
+        }
+      }
+    },
+    {
+      "id": "id-menteri-pertahanan",
+      "name": "Daftar Menteri Pertahanan Indonesia",
+      "category": "politics",
+      "record_count": 41,
+      "columns": [
+        "number",
+        "name",
+        "party",
+        "cabinet",
+        "term_start",
+        "term_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9524,
+      "files": {
+        "csv": {
+          "name": "id-menteri-pertahanan_ID.csv",
+          "size": 3232
+        },
+        "xlsx": {
+          "name": "id-menteri-pertahanan_ID.xlsx",
+          "size": 8781
         }
       }
     },
