@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-17T02:15:45.995Z",
-  "total_datasets": 717,
-  "total_records": 666113,
+  "generated": "2026-12-18T02:21:33.774Z",
+  "total_datasets": 718,
+  "total_records": 666142,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -8677,6 +8677,31 @@
         "xlsx": {
           "name": "id-album-terlaris_ID.xlsx",
           "size": 8193
+        }
+      }
+    },
+    {
+      "id": "id-ami-album-terbaik",
+      "name": "Pemenang Anugerah Musik Indonesia (AMI) Album Terbaik-Terbaik",
+      "category": "music",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "winner",
+        "album",
+        "nominees"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8188,
+      "files": {
+        "csv": {
+          "name": "id-ami-album-terbaik_ID.csv",
+          "size": 4458
+        },
+        "xlsx": {
+          "name": "id-ami-album-terbaik_ID.xlsx",
+          "size": 9471
         }
       }
     },
