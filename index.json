@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-18T02:21:33.774Z",
-  "total_datasets": 718,
-  "total_records": 666142,
+  "generated": "2026-12-18T02:21:42.774Z",
+  "total_datasets": 719,
+  "total_records": 666185,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -9177,6 +9177,33 @@
         "xlsx": {
           "name": "id-lembaga-pemasyarakatan_ID.xlsx",
           "size": 16465
+        }
+      }
+    },
+    {
+      "id": "id-menteri-dalam-negeri",
+      "name": "Daftar Menteri Dalam Negeri Indonesia",
+      "category": "politics",
+      "record_count": 43,
+      "columns": [
+        "number",
+        "name",
+        "party",
+        "cabinet",
+        "term_start",
+        "term_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10022,
+      "files": {
+        "csv": {
+          "name": "id-menteri-dalam-negeri_ID.csv",
+          "size": 3482
+        },
+        "xlsx": {
+          "name": "id-menteri-dalam-negeri_ID.xlsx",
+          "size": 9009
         }
       }
     },
