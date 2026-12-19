@@ -1,0 +1,244 @@
+{
+  "id": "id-lembaga-pemerintah-nonkementerian",
+  "name": "Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia",
+  "title": "Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia",
+  "description": "Lembaga Pemerintah Nonkementerian (LPNK) Indonesia beserta singkatan, kepala lembaga, dan kementerian koordinatornya.",
+  "category": "society",
+  "source": "https://id.wikipedia.org/wiki/Lembaga_Pemerintah_Nonkementerian",
+  "source_url": "https://id.wikipedia.org/wiki/Lembaga_Pemerintah_Nonkementerian",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "agency",
+      "label": "Agency",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "head",
+      "label": "Head",
+      "type": "string"
+    },
+    {
+      "key": "coordinator",
+      "label": "Coordinator",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "agency": "Arsip Nasional Republik Indonesia",
+      "abbreviation": "ANRI",
+      "head": "Mego Pinandito",
+      "coordinator": "Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi"
+    },
+    {
+      "agency": "Badan Ekonomi Kreatif",
+      "abbreviation": "BEKRAF",
+      "head": "Teuku Riefky Harsya",
+      "coordinator": "Menteri Ekonomi Kreatif"
+    },
+    {
+      "agency": "Badan Gizi Nasional",
+      "abbreviation": "BGN",
+      "head": "Sudaryono",
+      "coordinator": "Kementerian Koordinator Bidang Pangan"
+    },
+    {
+      "agency": "Badan Informasi Geospasial",
+      "abbreviation": "BIG",
+      "head": "Mohamad Arief Syafi'i ( Plt. )",
+      "coordinator": "Menteri Perencanaan Pembangunan Nasional"
+    },
+    {
+      "agency": "Badan Intelijen Negara",
+      "abbreviation": "BIN",
+      "head": "Muhammad Herindra",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Karantina Indonesia",
+      "abbreviation": "Barantin",
+      "head": "Abdul Kadir Karding",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Keamanan Laut Republik Indonesia",
+      "abbreviation": "Bakamla",
+      "head": "Irvansyah",
+      "coordinator": "Menteri Koordinator Bidang Politik dan Keamanan"
+    },
+    {
+      "agency": "Badan Kepegawaian Negara",
+      "abbreviation": "BKN",
+      "head": "Zudan Arif Fakrulloh",
+      "coordinator": "Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi"
+    },
+    {
+      "agency": "Badan Kependudukan dan Keluarga Berencana Nasional",
+      "abbreviation": "BKKBN",
+      "head": "Wihaji",
+      "coordinator": "Menteri Kependudukan dan Pembangunan Keluarga"
+    },
+    {
+      "agency": "Badan Koordinasi Penanaman Modal",
+      "abbreviation": "BKPM",
+      "head": "Rosan Roeslani",
+      "coordinator": "Menteri Investasi dan Hilirisasi"
+    },
+    {
+      "agency": "Badan Pengendalian Lingkungan Hidup",
+      "abbreviation": "BPLH",
+      "head": "Jumhur Hidayat",
+      "coordinator": "Menteri Lingkungan Hidup"
+    },
+    {
+      "agency": "Badan Penyelenggara Jaminan Produk Halal",
+      "abbreviation": "BPJPH",
+      "head": "Haikal Hassan",
+      "coordinator": "Menteri Agama"
+    },
+    {
+      "agency": "Badan Meteorologi, Klimatologi, dan Geofisika",
+      "abbreviation": "BMKG",
+      "head": "Teuku Faisal Fathani",
+      "coordinator": "Menteri Perhubungan"
+    },
+    {
+      "agency": "Badan Narkotika Nasional",
+      "abbreviation": "BNN",
+      "head": "lowong",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Nasional Penanggulangan Bencana",
+      "abbreviation": "BNPB",
+      "head": "Kristomei Sianturi",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Nasional Penanggulangan Terorisme",
+      "abbreviation": "BNPT",
+      "head": "Eddy Hartono",
+      "coordinator": "Menteri Koordinator Bidang Politik dan Keamanan"
+    },
+    {
+      "agency": "Badan Pangan Nasional",
+      "abbreviation": "Bapanas",
+      "head": "Amran Sulaiman",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Pelindungan Pekerja Migran Indonesia",
+      "abbreviation": "BP2MI",
+      "head": "Mukhtarudin",
+      "coordinator": "Menteri Pelindungan Pekerja Migran"
+    },
+    {
+      "agency": "Badan Pengawasan Keuangan dan Pembangunan",
+      "abbreviation": "BPKP",
+      "head": "Muhammad Yusuf Ateh",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Pengawas Tenaga Nuklir",
+      "abbreviation": "Bapeten",
+      "head": "Zainal Arifin ( Plt. )",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Pengaturan Badan Usaha Milik Negara",
+      "abbreviation": "BP BUMN",
+      "head": "Dony Oskaria",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Pengawas Obat dan Makanan",
+      "abbreviation": "BPOM",
+      "head": "Taruna Ikrar",
+      "coordinator": "Menteri Kesehatan"
+    },
+    {
+      "agency": "Badan Perencanaan Pembangunan Nasional",
+      "abbreviation": "Bappenas",
+      "head": "Rachmat Pambudy",
+      "coordinator": "Menteri Perencanaan Pembangunan Nasional"
+    },
+    {
+      "agency": "Badan Pertanahan Nasional",
+      "abbreviation": "BPN",
+      "head": "Nusron Wahid",
+      "coordinator": "Menteri Agraria dan Tata Ruang"
+    },
+    {
+      "agency": "Badan Pusat Statistik",
+      "abbreviation": "BPS",
+      "head": "Amalia Adininggar Widyasanti",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Nasional Pencarian dan Pertolongan",
+      "abbreviation": "Basarnas",
+      "head": "Mohammad Syafii",
+      "coordinator": "Menteri Perhubungan"
+    },
+    {
+      "agency": "Badan Riset dan Inovasi Nasional",
+      "abbreviation": "BRIN",
+      "head": "Arif Satria",
+      "coordinator": "Presiden"
+    },
+    {
+      "agency": "Badan Siber dan Sandi Negara",
+      "abbreviation": "BSSN",
+      "head": "Nugroho Sulistyo Budi",
+      "coordinator": "Menteri Koordinator Bidang Politik dan Keamanan"
+    },
+    {
+      "agency": "Badan Standardisasi Nasional",
+      "abbreviation": "BSN",
+      "head": "Donny Purnomo",
+      "coordinator": "Menteri Pendidikan Tinggi, Sains, dan Teknologi"
+    },
+    {
+      "agency": "Lembaga Administrasi Negara",
+      "abbreviation": "LAN",
+      "head": "Muhammad Taufiq",
+      "coordinator": "Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi"
+    },
+    {
+      "agency": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "abbreviation": "LKPP",
+      "head": "Sarah Sadiqa",
+      "coordinator": "Menteri Perencanaan Pembangunan Nasional"
+    },
+    {
+      "agency": "Lembaga Ketahanan Nasional Republik Indonesia",
+      "abbreviation": "Lemhannas",
+      "head": "Ace Hasan Syadzily",
+      "coordinator": "Menteri Koordinator Bidang Politik dan Keamanan"
+    },
+    {
+      "agency": "Perpustakaan Nasional Republik Indonesia",
+      "abbreviation": "Perpusnas",
+      "head": "Endang Aminudin Aziz",
+      "coordinator": "Menteri Pendidikan Dasar dan Menengah"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia - Free Download",
+    "description": "Lembaga Pemerintah Nonkementerian (LPNK) Indonesia beserta singkatan, kepala lembaga, dan kementerian koordinatornya. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia | ListBase",
+    "seo_description": "Download Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Lembaga_Pemerintah_Nonkementerian"
+    ]
+  }
+}

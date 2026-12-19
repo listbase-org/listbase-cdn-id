@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-19T02:19:22.140Z",
-  "total_datasets": 721,
-  "total_records": 666337,
+  "generated": "2026-12-19T02:19:33.466Z",
+  "total_datasets": 722,
+  "total_records": 666370,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -16797,6 +16797,31 @@
         "xlsx": {
           "name": "id-kota-menurut-kepadatan-penduduk_ID.xlsx",
           "size": 10635
+        }
+      }
+    },
+    {
+      "id": "id-lembaga-pemerintah-nonkementerian",
+      "name": "Daftar Lembaga Pemerintah Nonkementerian (LPNK) Indonesia",
+      "category": "society",
+      "record_count": 33,
+      "columns": [
+        "agency",
+        "abbreviation",
+        "head",
+        "coordinator"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Lembaga_Pemerintah_Nonkementerian",
+      "updated": "2026-12",
+      "size": 7763,
+      "files": {
+        "csv": {
+          "name": "id-lembaga-pemerintah-nonkementerian_ID.csv",
+          "size": 3151
+        },
+        "xlsx": {
+          "name": "id-lembaga-pemerintah-nonkementerian_ID.xlsx",
+          "size": 8594
         }
       }
     },
