@@ -1,0 +1,904 @@
+{
+  "id": "id-daftar-olahraga",
+  "name": "Daftar Cabang Olahraga",
+  "title": "Daftar Cabang Olahraga",
+  "description": "Daftar cabang olahraga yang dikelompokkan menurut jenisnya: olahraga bola, olahraga balap, olahraga bela diri, dan lain-lain.",
+  "category": "sports",
+  "source": "https://id.wikipedia.org/wiki/Daftar_olahraga",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_olahraga",
+  "updated": "2026-12",
+  "record_count": 217,
+  "columns": [
+    {
+      "key": "sport",
+      "label": "Sport",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sport": "Bola basket /basketball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "(Bola) basket pantai",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola jaring /netball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Slamball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola tangan /handball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Polo air",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola voli /volleyball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "(Bola) voli pantai",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola tekwa /teqball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Boling",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Curling *",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Biliar",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Snooker",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Golf",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Hoki",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Hoki lapangan /field hockey",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Hoki ruangan /indoor hockey",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Hoki es /ice hockey*",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola lantai /floorball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Hoki bawah air /underwater hockey",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Polo",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Petanque",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Lacrosse",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Dodgeball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Keluarga sepak bola",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola pantai",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola futsal",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak takraw",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola Amerika",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola Australia",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola Kanada",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bola rugbi",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Rugbi pantai",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Liga rugbi",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Uni rugbi",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Rugbi 7",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sepak bulu angsa/ jianzi /sepak kenchi",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bola dan tongkat",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bisbol /baseball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Sofbol /softball",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Kasti /rounders",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Kriket",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Olahraga raket",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Bulu tangkis /badminton",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Badmini",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Speedminton /crossminton/speed badminton",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Tenis",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Tenis meja",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Tenis dinding/ skuas",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Soft tenis",
+      "category": "Olahraga bola"
+    },
+    {
+      "sport": "Balap sepeda /cycling",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Balap motor",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Balap mobil",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Berkuda /equestrian",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Reli",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Sepatu roda",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "(ice) skating/ seluncur es *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Seluncur cepat *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Seluncur cepat lintasan pendek *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Seluncur sinkronisasi *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Seluncur indah /figure skating*",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Ski *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Ski gaya bebas *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Ski lintas alam *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Ski lompat /ski jumping*",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Slalom *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Bobsleigh/ bobsled *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Skeleton /tobogganing*",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Luge *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Kombinasi Nordik / Gabungan Nordik *",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Mobil salju",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Dogsled",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Iditarod",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "(lihat pula cabang olahraga air)",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Balap papan",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Skateboard",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar salju/ snowboarding /papan salju/papan luncur salju*",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar udara/ skysurfing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar pasir/ sandboarding",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar angin /windsurfing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar air/surfing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Olahraga air /Akuatik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Loncat indah /diving",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Renang /swimming",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Renang indah /sinkronisasi/syncronized swimming",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Renang perairan terbuka",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Renang maraton",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Renang sirip /finswimming",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Polo air",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Dayung",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Kano",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Kayak",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Arung jeram",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Perahu naga",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Balap layar /sailing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Yachting",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Jet ski",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Menyelam /selam",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Ski air",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar air/surfing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Olahraga udara",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Aerobatik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Aeromodeling",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Balap udara",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Layang gantung /hang gliding/gantolle",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Terbang layang /gliding",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Terjun payung",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Terjun lenting",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Paralayang",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Paramotoring",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Parasut",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Selancar udara/ skysurfing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Cabang atletik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lari",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lari cepat",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lari jarak jauh",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lari halang rintang",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lari gawang",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "(Lari) estafet",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "(Lari) maraton",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Loncat/lompat",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lompat tinggi",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lompat galah",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lompat kodok",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lompat jangkit",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lompat jauh",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lempar",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Tolak peluru",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lempar cakram",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lempar lembing",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Lontar martil",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Jalan",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Jalan cepat",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Jalan jongkok",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Kombinasi",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Dasalomba /dekatlon",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Pancalomba /pentatlon",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Trilomba /triatlon",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Dwilomba /biatlon*",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Aquatlon",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Cabang senam / gimnastik + acrosport",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam aerobik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam artistik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam lantai /floor",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam balok keseimbangan /balance beam",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam kuda-kuda pelana /pommel horse",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam meja lompat /vault",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam gelang-gelang /rings",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam palang tunggal /horizontal bars",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam palang sejajar /parallel bars",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam palang bertingkat /uneven bars",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Senam irama /ritmik",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Simpai",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Bola",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Gada",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Pita",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Trampolining",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Parkour",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Dansa / dancesport",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Pemandu sorak /cheerleading",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Pilates",
+      "category": "Olahraga balap"
+    },
+    {
+      "sport": "Tinju",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Gulat /wrestling",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Judo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Karate",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Taekwondo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Silat",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Wushu",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kickboxing",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Muay Thai",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kempo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Tarung derajat",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Aikido",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Jujutsu",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Sumo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kendo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Hapkido",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Krav maga",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kungfu",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Capoeira",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kabaddi",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kurash",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Arnis /kali/eskrima",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Olahraga target",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Panahan /archery",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Jemparingan",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Kyudo",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Menembak /shooting",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Airsoft / airsoftgun",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Paintball",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Darts",
+      "category": "Olahraga bela diri"
+    },
+    {
+      "sport": "Anggar /fencing",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Angkat besi /weightlifting",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Bridge",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Catur",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Igo",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Xiangqi",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Shogi",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Panjat dinding",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Panjat tebing",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Panjat gunung",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Tari naga",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Barongsai",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Drum band",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Esport/ Olahraga elektronik",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Memancing",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Lempar pisau",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Lomba makan",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Yoga",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Frisbee",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Panco",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Tarik tambang",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Sepak bola meja",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Juggling",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Balap karung",
+      "category": "Lain-lain"
+    },
+    {
+      "sport": "Binaraga",
+      "category": "Lain-lain"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Cabang Olahraga - Free Download",
+    "description": "Daftar cabang olahraga yang dikelompokkan menurut jenisnya: olahraga bola, olahraga balap, olahraga bela diri, dan lain-lain. Contains 217 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Cabang Olahraga | ListBase",
+    "seo_description": "Download Daftar Cabang Olahraga — 217 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 217 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_olahraga"
+    ]
+  }
+}

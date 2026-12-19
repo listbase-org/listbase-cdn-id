@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-19T02:19:33.466Z",
-  "total_datasets": 722,
-  "total_records": 666370,
+  "generated": "2026-12-19T02:19:44.090Z",
+  "total_datasets": 723,
+  "total_records": 666587,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -17074,6 +17074,29 @@
         "xlsx": {
           "name": "id-bulu-tangkis-piala-thomas-uber-sudirman_ID.xlsx",
           "size": 7968
+        }
+      }
+    },
+    {
+      "id": "id-daftar-olahraga",
+      "name": "Daftar Cabang Olahraga",
+      "category": "sports",
+      "record_count": 217,
+      "columns": [
+        "sport",
+        "category"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_olahraga",
+      "updated": "2026-12",
+      "size": 18957,
+      "files": {
+        "csv": {
+          "name": "id-daftar-olahraga_ID.csv",
+          "size": 7469
+        },
+        "xlsx": {
+          "name": "id-daftar-olahraga_ID.xlsx",
+          "size": 10975
         }
       }
     },
