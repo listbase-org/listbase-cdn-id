@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-18T02:21:50.760Z",
-  "total_datasets": 720,
-  "total_records": 666226,
+  "generated": "2026-12-19T02:19:22.140Z",
+  "total_datasets": 721,
+  "total_records": 666337,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -16397,6 +16397,32 @@
         "xlsx": {
           "name": "id-satelit-indonesia_ID.xlsx",
           "size": 10700
+        }
+      }
+    },
+    {
+      "id": "id-tumbuhan-endemik-indonesia",
+      "name": "Daftar Tumbuhan Endemik Indonesia",
+      "category": "science",
+      "record_count": 111,
+      "columns": [
+        "scientific_name",
+        "family",
+        "endemic_region",
+        "local_name",
+        "foreign_name"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_tumbuhan_endemik_Indonesia",
+      "updated": "2026-12",
+      "size": 20817,
+      "files": {
+        "csv": {
+          "name": "id-tumbuhan-endemik-indonesia_ID.csv",
+          "size": 5428
+        },
+        "xlsx": {
+          "name": "id-tumbuhan-endemik-indonesia_ID.xlsx",
+          "size": 10494
         }
       }
     },

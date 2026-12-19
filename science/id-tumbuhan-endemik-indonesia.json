@@ -1,0 +1,828 @@
+{
+  "id": "id-tumbuhan-endemik-indonesia",
+  "name": "Daftar Tumbuhan Endemik Indonesia",
+  "title": "Daftar Tumbuhan Endemik Indonesia",
+  "description": "Daftar tumbuhan endemik Indonesia beserta nama latin, famili, daerah endemisme, nama lokal, dan nama asing.",
+  "category": "science",
+  "source": "https://id.wikipedia.org/wiki/Daftar_tumbuhan_endemik_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_tumbuhan_endemik_Indonesia",
+  "updated": "2026-12",
+  "record_count": 111,
+  "columns": [
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "endemic_region",
+      "label": "Endemic Region",
+      "type": "string"
+    },
+    {
+      "key": "local_name",
+      "label": "Local Name",
+      "type": "string"
+    },
+    {
+      "key": "foreign_name",
+      "label": "Foreign Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "scientific_name": "Aglaia ceramica",
+      "family": "Meliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Amorphophallus titanum",
+      "family": "Araceae",
+      "endemic_region": "Sumatra",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Anaphalis javanica",
+      "family": "Asteraceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Aralia javanica",
+      "family": "Araliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Barringtonia asiatica",
+      "family": "Lecythidaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Keben",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Calophyllum inophyllum",
+      "family": "Calophyllaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Nyamplung",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Canarium kipella",
+      "family": "Burseraceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Casearia flavovirens",
+      "family": "Salicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Cassine koordersii",
+      "family": "Celastraceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Coelogyne pandurata",
+      "family": "Orchidaceae",
+      "endemic_region": "Kalimantan",
+      "local_name": "Anggrek hitam",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Diospyros celebica",
+      "family": "Ebenaceae",
+      "endemic_region": "Sulawesi",
+      "local_name": "Kayu eboni",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Diospyros macrophylla",
+      "family": "Ebenaceae",
+      "endemic_region": "Nusa Tenggara Barat dan Jawa",
+      "local_name": "Ajan Kelicung, Ki areng",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Gigantochloa manggong",
+      "family": "N/A",
+      "endemic_region": "Jawa",
+      "local_name": "Bambu manggong",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Goniothalamus majestatis",
+      "family": "Annonaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Gonystylus glaucescens",
+      "family": "Thymelaeaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Guioa asquamosa",
+      "family": "Sapindaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Guioa malukuensis",
+      "family": "Sapindaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Guioa patentinervis",
+      "family": "Sapindaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Hopea celebica",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Hopea gregaria",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Hopea nigra",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Hopea ovoidea",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia coriacea",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia decalvata",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia lancifolia",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia macrothyrsa",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia talaudensis",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia triandra",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Horsfieldia valida",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Kibatalia wigmani",
+      "family": "Apocynaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema celebica",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema krusemaniana",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema lampongensis",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema losirensis",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema mamillata",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Knema steenisii",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Licuala orbicularis",
+      "family": "Arecaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Limnocitrus littoralis",
+      "family": "Rutaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Lithocarpus crassinervius",
+      "family": "Fagaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Lithocarpus indutus",
+      "family": "Fagaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Lithocarpus kostermansii",
+      "family": "Fagaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Lithocarpus platycarpus",
+      "family": "Fagaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Macropanax concinnus",
+      "family": "Araliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera campnospermoides",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera casturi",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera dewildei",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera lalijiwa",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera taipa",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Mangifera transversalis",
+      "family": "Anacardiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Manilkara kauki",
+      "family": "Sapotaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Sawo kecik",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Metroxylon sagu",
+      "family": "Arecaceae",
+      "endemic_region": "Papua",
+      "local_name": "Pohon Sagu",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Myristica pubicarpa",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Myristica robusta",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Myristica succadanea",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Myristica teijsmannii",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Myristica ultrabasica",
+      "family": "Myristicaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes adnata",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes bongso",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes di atas",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes eustachya",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes inermis",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes jamban",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes mikei",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes naga",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes pitopangii",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes spectabilis",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes sumatrana",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nepenthes tobaica",
+      "family": "Nepenthaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Nothaphoebe javanica",
+      "family": "Lauraceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Parashorea aptera",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Pinanga crassipes",
+      "family": "Arecaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Piper ornatum",
+      "family": "Piperaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": "Celebes pepper"
+    },
+    {
+      "scientific_name": "Pometia pinnata",
+      "family": "Sapindaceae",
+      "endemic_region": "Papua",
+      "local_name": "Matoa",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Prunus adenopoda",
+      "family": "Rosaceae",
+      "endemic_region": "Jawa bagian barat",
+      "local_name": "Ki Beusi",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia arnoldii",
+      "family": "Rafflesiaceae",
+      "endemic_region": "Sumatra",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia borneensis",
+      "family": "Rafflesiaceae",
+      "endemic_region": "Kalimantan",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia cilliata",
+      "family": "Rafflesiaceae",
+      "endemic_region": "Kalimantan Timur",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia horsfilldii",
+      "family": "Rafflesiaceae",
+      "endemic_region": "Jawa",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia micropylora",
+      "family": "Rafflesiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia rochussenii",
+      "family": "Rafflesiaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rafflesia patma",
+      "family": "Rafflesiaceae",
+      "endemic_region": "Jawa Barat",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rhododendron album",
+      "family": "",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Rhododendron wilhelminae",
+      "family": "",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Santalum album",
+      "family": "Santalaceae",
+      "endemic_region": "Nusa Tenggara",
+      "local_name": "Kayu cendana",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Saurauia bogoriensis",
+      "family": "Saurauiaceae",
+      "endemic_region": "Jawa",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Saurauia bracteosa",
+      "family": "Saurauiaceae",
+      "endemic_region": "Jawa dan Bali",
+      "local_name": "Lotrok",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Saurauia cauliflora",
+      "family": "Saurauiaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Ki Leho Beureum",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Schefflera apiculata",
+      "family": "Araliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Schefflera fastigiata",
+      "family": "Araliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Schefflera multifoliolata",
+      "family": "Araliaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea balangeran",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea cara",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea conica",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea domatiosa",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea montigena",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea platyclados",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea rugosa",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Shorea selanica",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Sterculia foetida",
+      "family": "Malvaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Kepuh",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Symplocos costata",
+      "family": "",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Syzygium ampliflorum",
+      "family": "Myrtaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Syzygium discophorum",
+      "family": "Myrtaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Terminalia catappa",
+      "family": "Combretaceae",
+      "endemic_region": "Jawa",
+      "local_name": "Ketapang",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Terminalia kangeanensis",
+      "family": "Combretaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica bantamensis",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica cauliflora",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica flavovirens",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica obovata",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica pentandra",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica soepadmoi",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    },
+    {
+      "scientific_name": "Vatica teysmanniana",
+      "family": "Dipterocarpaceae",
+      "endemic_region": "",
+      "local_name": "",
+      "foreign_name": ""
+    }
+  ],
+  "meta": {
+    "title": "Daftar Tumbuhan Endemik Indonesia - Free Download",
+    "description": "Daftar tumbuhan endemik Indonesia beserta nama latin, famili, daerah endemisme, nama lokal, dan nama asing. Contains 111 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Tumbuhan Endemik Indonesia | ListBase",
+    "seo_description": "Download Daftar Tumbuhan Endemik Indonesia — 111 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 111 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_tumbuhan_endemik_Indonesia"
+    ]
+  }
+}
