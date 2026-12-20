@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-20T02:20:12.345Z",
-  "total_datasets": 724,
-  "total_records": 666660,
+  "generated": "2026-12-20T02:20:24.921Z",
+  "total_datasets": 725,
+  "total_records": 666731,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -7492,6 +7492,32 @@
         "xlsx": {
           "name": "id-tanaman-obat-keluarga_ID.xlsx",
           "size": 9989
+        }
+      }
+    },
+    {
+      "id": "id-tingkat-kematian-kasus-penyakit",
+      "name": "Daftar Tingkat Kematian Kasus Penyakit Manusia",
+      "category": "health",
+      "record_count": 71,
+      "columns": [
+        "disease",
+        "cause",
+        "treatment",
+        "fatality_rate",
+        "notes"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_tingkat_kematian_kasus_penyakit_manusia",
+      "updated": "2026-12",
+      "size": 18777,
+      "files": {
+        "csv": {
+          "name": "id-tingkat-kematian-kasus-penyakit_ID.csv",
+          "size": 9564
+        },
+        "xlsx": {
+          "name": "id-tingkat-kematian-kasus-penyakit_ID.xlsx",
+          "size": 11756
         }
       }
     },

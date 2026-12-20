@@ -1,0 +1,548 @@
+{
+  "id": "id-tingkat-kematian-kasus-penyakit",
+  "name": "Daftar Tingkat Kematian Kasus Penyakit Manusia",
+  "title": "Daftar Tingkat Kematian Kasus Penyakit Manusia",
+  "description": "Daftar penyakit pada manusia beserta penyebab, pengobatan, tingkat kematian kasus, dan catatan.",
+  "category": "health",
+  "source": "https://id.wikipedia.org/wiki/Daftar_tingkat_kematian_kasus_penyakit_manusia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_tingkat_kematian_kasus_penyakit_manusia",
+  "updated": "2026-12",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "disease",
+      "label": "Disease",
+      "type": "string"
+    },
+    {
+      "key": "cause",
+      "label": "Cause",
+      "type": "string"
+    },
+    {
+      "key": "treatment",
+      "label": "Treatment",
+      "type": "string"
+    },
+    {
+      "key": "fatality_rate",
+      "label": "Fatality Rate",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "disease": "Ensefalopati spongiform menular",
+      "cause": "Prion",
+      "treatment": "Tidak ada pengobatan dan tidak dapat disembuhkan",
+      "fatality_rate": "100%",
+      "notes": "100%"
+    },
+    {
+      "disease": "Fibrodysplasia Ossificans Progressiva",
+      "cause": "Autosom",
+      "treatment": "Belum ada pengobatan",
+      "fatality_rate": "~ 100%",
+      "notes": "Kematian hampir selalu hasil dari komplikasi FOP, harapan hidup sekitar 40 tahun"
+    },
+    {
+      "disease": "Tay–Sachs (pra-dewasa)",
+      "cause": "Enzim",
+      "treatment": "Belum ada pengobatan",
+      "fatality_rate": "~ 100%",
+      "notes": "Meskipun dengan peraatan medis tingkat tinggi, bayi dengan penyakit Tay–Sachs biasanya meninggal dalam beberapa tahun dari kemunculan gejala awal. Remaja dengan penyakit ini kemungkinan akan meninggal sejak usia 5–15, sementara pada orang dewasa mungkin sebagian besar tidak akan terpengaruh."
+    },
+    {
+      "disease": "Penyakit tidur",
+      "cause": "Parasit ( Trypanosoma brucei)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 100%",
+      "notes": ""
+    },
+    {
+      "disease": "Penyakit Kala-Azar",
+      "cause": "Parasit ( Leishmania)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 100%",
+      "notes": ""
+    },
+    {
+      "disease": "Naegleriasis",
+      "cause": "Parasit ( Naegleria fowleri )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 99%",
+      "notes": "Amfoterisin B telah menunjukkan kemanjuran, tetapi tidak pada semua pasien. Sekitar 7 orang yang sembuh yang terdokumentasikan."
+    },
+    {
+      "disease": "Rabies",
+      "cause": "Virus ( Lyssavirus )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 99%",
+      "notes": "Dapat dicegah dengan vaksin hingga ~0% CFR dan dapat diobati dengan PEP tapi, begitu gejala muncul, CFR mendekati 100%. Sekitar 16 korban yang terdokumentasi setelah gejala muncul, semua kecuali 3 pasien tidak menerima perawatan Rabies (spesifik) kapan saja sebelum gejala muncul. Dari mereka bertiga, hanya 1 yang selamat tanpa menggunakan koma terapi."
+    },
+    {
+      "disease": "Balamuthia",
+      "cause": "Parasit ( B. mandrillaris )",
+      "treatment": "Oportunistik & Belum ditemukan pengobatan khusus.",
+      "fatality_rate": "~ 99%",
+      "notes": "2 selamat, keduanya memiliki kerusakan otak permanen."
+    },
+    {
+      "disease": "Glanders , sepsis",
+      "cause": "Bakteri ( Burkholderia mallei)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "95%",
+      "notes": "Angka ini turun secara signifikan hingga> 50% dengan pengobatan."
+    },
+    {
+      "disease": "Cacar, Variola major – khususnya tipe ganas atau hemoragik",
+      "cause": "Virus ( Variola )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 95%",
+      "notes": "Angka ini turun signifikan hingga 10% dengan perawatan yang efektif. Telah dibasmi."
+    },
+    {
+      "disease": "Penyakit Ebola – khususnya EBOV",
+      "cause": "Virus ( Ebola )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "83–90%",
+      "notes": "Prognosis membaik dengan perawatan suportif awal seperti yang terlihat pada Wabah virus Ebola di Afrika Barat dan Wabah Ebola Kivu ."
+    },
+    {
+      "disease": "HIV/AIDS",
+      "cause": "Virus ( HIV )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "80–90%",
+      "notes": "Data dihitung selama 5 tahun pertama infeksi di negara maju. HIV tidak membunuh inangnya tetapi pasien biasanya dibunuh oleh penyakit pernapasan, seperti flu atau pneumonia karena defisiensi imun yang disebabkan oleh virus HIV."
+    },
+    {
+      "disease": "Antraks , khususnya paru-paru",
+      "cause": "Bakteri ( Bacillus anthracis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "> 85%",
+      "notes": "Perawatan awal menurunkan CFR menjadi 45% seperti yang terlihat pada serangan Antraks 2001. Antibodi monoklonal (Obilotoxaximab & Raxibacumab) dapat menurunkan penyakit ini lebih lanjut."
+    },
+    {
+      "disease": "Macanine alphaherpesvirus 1",
+      "cause": "Virus ( Macacine alphaherpesvirus 1)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 80%",
+      "notes": "Pengobatan dini termasuk asiklovir dapat meningkatkan prognosis."
+    },
+    {
+      "disease": "Aspergillosis , bentuk paru-paru invasif",
+      "cause": "Fungi ( Aspergillus )",
+      "treatment": "Oportunistik dengan COPD , Tuberkulosis dan kelainan imun",
+      "fatality_rate": "50–90%",
+      "notes": ""
+    },
+    {
+      "disease": "Cacar , Variola major – pada wanita hamil",
+      "cause": "Virus ( Variola )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "> 65%",
+      "notes": ""
+    },
+    {
+      "disease": "Kriptokokosis",
+      "cause": "Fungi ( Cryptococcus )",
+      "treatment": "Bersamaan dengan HIV",
+      "fatality_rate": "40–60%",
+      "notes": "Kematian 6 bulan > = 60% dengan terapi berbasis flukonazol dan 40% dengan terapi berbasis amfercin dalam studi penelitian di negara berpenghasilan rendah dan menengah."
+    },
+    {
+      "disease": "Flu H5N1",
+      "cause": "Virus ( Influenza )",
+      "treatment": "",
+      "fatality_rate": "~ 60%",
+      "notes": ""
+    },
+    {
+      "disease": "Pes bubo",
+      "cause": "Bakteri ( Y. pestis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "5–60%",
+      "notes": ""
+    },
+    {
+      "disease": "Tularemia , pneumonia",
+      "cause": "Bakteri ( Francisella tularensis )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "≤ 60%",
+      "notes": ""
+    },
+    {
+      "disease": "Antraks, tipe usus",
+      "cause": "Bakteri ( Bacillus anthracis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "> 50%",
+      "notes": ""
+    },
+    {
+      "disease": "Penyakit virus Marburg – kombinasi semua wabah",
+      "cause": "Virus ( Marburg )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "23–90%",
+      "notes": "23% pada tahun 1967 ketika pertama kali diidentifikasi dan 90% pada tahun 2004-2005 ketika wabah penyakit terburuk terjadi. Galidesivir diperkirakan dapat mengobati Filoviridae"
+    },
+    {
+      "disease": "Pes pneumonia",
+      "cause": "Bakteri ( Yersinia Pestis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "50%",
+      "notes": ""
+    },
+    {
+      "disease": "Tetanus , bentuk umum",
+      "cause": "Bakteri ( Clostridium tetani )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "50%",
+      "notes": "CFR turun menjadi 10-20% dengan pengobatan yang efektif."
+    },
+    {
+      "disease": "Sindrom Reye",
+      "cause": "Tidak diketahui",
+      "treatment": "",
+      "fatality_rate": "> 40%",
+      "notes": ""
+    },
+    {
+      "disease": "Baylisascariasis",
+      "cause": "Parasit ( Baylisascaris procyonis)",
+      "treatment": "",
+      "fatality_rate": "~40%",
+      "notes": "Dengan terjadinya Neural Larva Migrans; pengobatan dini, agresif diperlukan untuk bertahan hidup, tetapi hanya 2 pemulihan penuh dari NLM yang pernah didokumentasikan."
+    },
+    {
+      "disease": "Pes sepsis",
+      "cause": "Bakteri ( Yersinia Pestis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "30–50%",
+      "notes": ""
+    },
+    {
+      "disease": "Infeksi virus Hanta",
+      "cause": "Virus ( Orthohantavirus )",
+      "treatment": "",
+      "fatality_rate": "36%",
+      "notes": "Ribavirin mungkin merupakan obat untuk HPS dan HFRS tetapi efektivitasnya masih belum diketahui, saat ini, pemulihan spontan dimungkinkan dengan pengobatan suportif."
+    },
+    {
+      "disease": "Middle Eastern Respiratory Syndrome (MERS)",
+      "cause": "Virus ( MERS-CoV )",
+      "treatment": "",
+      "fatality_rate": "35%",
+      "notes": "Galidesivir diperkirakan mampu mengobati Coronaviridae"
+    },
+    {
+      "disease": "Tularemia , tifus",
+      "cause": "Bakteri ( Francisella tularensis)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "3–35%",
+      "notes": ""
+    },
+    {
+      "disease": "Ensefalitis kuda timur",
+      "cause": "Virus ( togavirus )",
+      "treatment": "",
+      "fatality_rate": "~ 33%",
+      "notes": ""
+    },
+    {
+      "disease": "Antraks , tipe gastrointestinal, orofaringeal",
+      "cause": "Bakteri ( Bacillus anthracis)",
+      "treatment": "",
+      "fatality_rate": "10–50%",
+      "notes": ""
+    },
+    {
+      "disease": "Tuberculosis, negatif HIV",
+      "cause": "Bakteri ( Mycobacterium tuberculosis )",
+      "treatment": "Vaksin",
+      "fatality_rate": "43%",
+      "notes": "Vaksin telah dikembangkan tetapi sering diberhentikan karena telah menerima pengujian yang kontroversial dan tidak tepat pada populasi Afrika."
+    },
+    {
+      "disease": "Cacar , Variola major",
+      "cause": "Virus ( Variola )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "30%",
+      "notes": ""
+    },
+    {
+      "disease": "Varicella (cacar air) , pada bayi baru lahir",
+      "cause": "Virus ( Human alphaherpesvirus 3 )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 30%",
+      "notes": "Di mana para ibu terserang penyakit antara 5 hari sebelum, atau 2 hari setelah melahirkan."
+    },
+    {
+      "disease": "Kanker",
+      "cause": "Bermacam-macam",
+      "treatment": "Ditemukan",
+      "fatality_rate": "30%",
+      "notes": "~ 97% akan mati dalam lima tahun jika tidak diobati."
+    },
+    {
+      "disease": "Demam berdarah",
+      "cause": "Virus ( Dengue )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "26%",
+      "notes": "Demam berdarah dengue juga dikenal sebagai demam berdarah parah ."
+    },
+    {
+      "disease": "Sindrom paru-paru virus Hanta",
+      "cause": "Virus ( Orthohantavirus )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~21%",
+      "notes": "Galidesivir diperkirakan bisa mengobati Bunyavirales"
+    },
+    {
+      "disease": "Leptospirosis",
+      "cause": "Bakteri ( Leptospira)",
+      "treatment": "",
+      "fatality_rate": "< 5–30%",
+      "notes": ""
+    },
+    {
+      "disease": "Penyakit legiuner",
+      "cause": "Bakteri ( Legionella)",
+      "treatment": "",
+      "fatality_rate": "~ 15%",
+      "notes": ""
+    },
+    {
+      "disease": "Anoreksia Nervosa",
+      "cause": "Tidak diketahui",
+      "treatment": "Ringkasan kelompok",
+      "fatality_rate": "16%",
+      "notes": ""
+    },
+    {
+      "disease": "Meningokokus",
+      "cause": "Bakteri ( Neisseria meningitidis )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "10–20%",
+      "notes": ""
+    },
+    {
+      "disease": "Demam tifoid",
+      "cause": "Bakteri ( Salmonella )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "10–20%",
+      "notes": ""
+    },
+    {
+      "disease": "Severe acute respiratory syndrome (SARS)",
+      "cause": "Virus ( SARS-CoV )",
+      "treatment": "",
+      "fatality_rate": "11%",
+      "notes": "Galidesivir diperkirakan bisa mengobati Coronaviridae"
+    },
+    {
+      "disease": "Penyakit kapiler usus",
+      "cause": "Paraasit ( Capillaria philippinensis )",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "~ 10%",
+      "notes": ""
+    },
+    {
+      "disease": "Penyakit Kala-Azar",
+      "cause": "Parasit ( Leishmania )",
+      "treatment": "",
+      "fatality_rate": "~ 10%",
+      "notes": ""
+    },
+    {
+      "disease": "Botulisme",
+      "cause": "Bakteri ( Clostridium botulinum )",
+      "treatment": "Ditemukan",
+      "fatality_rate": "< 10%",
+      "notes": "Botulisme bawaan makanan yang tidak diobati diperkirakan ~ 50%"
+    },
+    {
+      "disease": "Difteri , Penyakit pernapasan",
+      "cause": "Bakteri ( Corynebacterium diphtheriae )",
+      "treatment": "Belum ditemukan pengobatan khusus & Belum ada vaksin",
+      "fatality_rate": "~ 5–10%",
+      "notes": ""
+    },
+    {
+      "disease": "Demam kuning",
+      "cause": "Virus ( Flaviviridae )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "7.5%",
+      "notes": ""
+    },
+    {
+      "disease": "Penyakit koronavirus 2019 (COVID-19)",
+      "cause": "Virus ( COVID-19 )",
+      "treatment": "",
+      "fatality_rate": "~6.04%",
+      "notes": "Global, hingga 10 April 2020."
+    },
+    {
+      "disease": "Pertussis (batuk rejan) , bayi di negara berkembang",
+      "cause": "Bakteri ( Bordetella pertussis )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "~ 3.7%",
+      "notes": ""
+    },
+    {
+      "disease": "Cacar , Variola major",
+      "cause": "Virus ( Variola )",
+      "treatment": "Vaksin ditemukan",
+      "fatality_rate": "3%",
+      "notes": ""
+    },
+    {
+      "disease": "Flu Spanyol",
+      "cause": "Virus ( Influenza )",
+      "treatment": "Ditemukan",
+      "fatality_rate": "> 2.5%",
+      "notes": ""
+    },
+    {
+      "disease": "Angiostrongyliasis",
+      "cause": "Parasit ( Angiostrongylus )",
+      "treatment": "",
+      "fatality_rate": "~2.4%",
+      "notes": "Dari kasus Hawaii ."
+    },
+    {
+      "disease": "Campak , di negara berkembang",
+      "cause": "Virus ( Measles morbillivirus )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "~ 1–3%",
+      "notes": "Dapat mencapai 10–30% di beberapa tempat."
+    },
+    {
+      "disease": "Brucellosis",
+      "cause": "Bakteri ( B. melitensis)",
+      "treatment": "Belum ditemukan pengobatan khusus",
+      "fatality_rate": "≤ 2%",
+      "notes": ""
+    },
+    {
+      "disease": "Hepatitis A , dewasa diatas 50 tahun",
+      "cause": "Virus ( Hepatovirus A)",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "~ 1.8%",
+      "notes": ""
+    },
+    {
+      "disease": "Demam lassa",
+      "cause": "Virus ( Lassa mammarenavirus)",
+      "treatment": "",
+      "fatality_rate": "~ 1%",
+      "notes": "15% pada pasien rawat inap; lebih tinggi di beberapa epidemi."
+    },
+    {
+      "disease": "Beguk",
+      "cause": "Virus ( Mumps orthorubulavirus)",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "~ 1%",
+      "notes": ""
+    },
+    {
+      "disease": "Pertussis (batuk rejan) , anak-anak di negara berkembang",
+      "cause": "Bakteri ( Bordetella pertussis )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "~ 1%",
+      "notes": "Untuk anak-anak 1-4 tahun."
+    },
+    {
+      "disease": "Cacar , Variola minor",
+      "cause": "Virus ( Variola )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "1%",
+      "notes": ""
+    },
+    {
+      "disease": "Venezuelan Equine Encephalitis (VEE)",
+      "cause": "Virus ( Venezuelan equine encephalitis virus)",
+      "treatment": "",
+      "fatality_rate": "< 1%",
+      "notes": ""
+    },
+    {
+      "disease": "Antraks kulit",
+      "cause": "Bakteri ( Bacillus anthracis )",
+      "treatment": "",
+      "fatality_rate": "< 1%",
+      "notes": ""
+    },
+    {
+      "disease": "Malaria",
+      "cause": "Parasit ( Plasmodium )",
+      "treatment": "",
+      "fatality_rate": "~ 0.3%",
+      "notes": ""
+    },
+    {
+      "disease": "Hepatitis A",
+      "cause": "Virus ( Hepatovirus A )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "0.1–0.3%",
+      "notes": ""
+    },
+    {
+      "disease": "Flu Asia",
+      "cause": "Virus ( Influenza )",
+      "treatment": "",
+      "fatality_rate": "~ 0.1%",
+      "notes": ""
+    },
+    {
+      "disease": "Flu Hong Kong",
+      "cause": "Virus ( Influenza )",
+      "treatment": "",
+      "fatality_rate": "~ 0.1%",
+      "notes": ""
+    },
+    {
+      "disease": "Influenza A , pandemi tipikal",
+      "cause": "Virus ( Influenza )",
+      "treatment": "",
+      "fatality_rate": "< 0.1%",
+      "notes": ""
+    },
+    {
+      "disease": "Varicella (cacar air) , dewasa",
+      "cause": "Virus ( Human alphaherpesvirus 3 )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "0.02%",
+      "notes": "Perbandingan 1:5,000."
+    },
+    {
+      "disease": "Flu Singapura , anak-anak dibawah 5 tahun",
+      "cause": "Virus ( Picornaviridae )",
+      "treatment": "",
+      "fatality_rate": "0.01%",
+      "notes": "Perbandingan 1:10,000."
+    },
+    {
+      "disease": "Varicella (cacar air) , anak-anak",
+      "cause": "Virus ( Human alphaherpesvirus 3 )",
+      "treatment": "Belum ada vaksin",
+      "fatality_rate": "0.001%",
+      "notes": "Perbandingan 1:100,000."
+    }
+  ],
+  "meta": {
+    "title": "Daftar Tingkat Kematian Kasus Penyakit Manusia - Free Download",
+    "description": "Daftar penyakit pada manusia beserta penyebab, pengobatan, tingkat kematian kasus, dan catatan. Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Tingkat Kematian Kasus Penyakit Manusia | ListBase",
+    "seo_description": "Download Daftar Tingkat Kematian Kasus Penyakit Manusia — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_tingkat_kematian_kasus_penyakit_manusia"
+    ]
+  }
+}
