@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-20T02:20:24.921Z",
-  "total_datasets": 725,
-  "total_records": 666731,
+  "generated": "2026-12-20T02:20:37.194Z",
+  "total_datasets": 726,
+  "total_records": 666746,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -18199,6 +18199,33 @@
         "xlsx": {
           "name": "id-hari-libur-completos_ID.xlsx",
           "size": 80510
+        }
+      }
+    },
+    {
+      "id": "id-hari-libur-pemilu",
+      "name": "Hari Libur Pemilihan Umum di Indonesia",
+      "category": "time",
+      "record_count": 15,
+      "columns": [
+        "year",
+        "date",
+        "day",
+        "election_type",
+        "election",
+        "legal_basis"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Hari_libur_di_Indonesia",
+      "updated": "2026-12",
+      "size": 4868,
+      "files": {
+        "csv": {
+          "name": "id-hari-libur-pemilu_ID.csv",
+          "size": 1352
+        },
+        "xlsx": {
+          "name": "id-hari-libur-pemilu_ID.xlsx",
+          "size": 7535
         }
       }
     },
