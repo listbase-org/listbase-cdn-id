@@ -1,12 +1,12 @@
 {
   "lang": "id",
-  "generated": "2026-12-19T02:19:44.090Z",
-  "total_datasets": 723,
-  "total_records": 666587,
+  "generated": "2026-12-20T02:20:12.345Z",
+  "total_datasets": 724,
+  "total_records": 666660,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -362,6 +362,29 @@
         "xlsx": {
           "name": "id-perusahaan-kelapa-sawit_ID.xlsx",
           "size": 7790
+        }
+      }
+    },
+    {
+      "id": "id-rempah-rempah-indonesia",
+      "name": "Daftar Rempah-rempah Indonesia",
+      "category": "agriculture",
+      "record_count": 73,
+      "columns": [
+        "name",
+        "part_or_group"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_rempah-rempah_Indonesia",
+      "updated": "2026-12",
+      "size": 8242,
+      "files": {
+        "csv": {
+          "name": "id-rempah-rempah-indonesia_ID.csv",
+          "size": 3072
+        },
+        "xlsx": {
+          "name": "id-rempah-rempah-indonesia_ID.xlsx",
+          "size": 8755
         }
       }
     },
