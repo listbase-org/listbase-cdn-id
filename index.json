@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-21T02:37:34.343Z",
-  "total_datasets": 727,
-  "total_records": 666837,
+  "generated": "2026-12-21T02:37:46.107Z",
+  "total_datasets": 728,
+  "total_records": 666897,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -18425,6 +18425,34 @@
         "xlsx": {
           "name": "time-zodiac-signs_ID.xlsx",
           "size": 8773
+        }
+      }
+    },
+    {
+      "id": "id-bangunan-tertinggi-di-indonesia",
+      "name": "Daftar Bangunan Tertinggi di Indonesia",
+      "category": "tourism",
+      "record_count": 60,
+      "columns": [
+        "rank",
+        "building",
+        "city",
+        "height_m",
+        "floors",
+        "built",
+        "notes"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Indonesia",
+      "updated": "2026-12",
+      "size": 13674,
+      "files": {
+        "csv": {
+          "name": "id-bangunan-tertinggi-di-indonesia_ID.csv",
+          "size": 4123
+        },
+        "xlsx": {
+          "name": "id-bangunan-tertinggi-di-indonesia_ID.xlsx",
+          "size": 9657
         }
       }
     },

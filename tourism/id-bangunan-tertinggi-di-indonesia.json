@@ -1,0 +1,601 @@
+{
+  "id": "id-bangunan-tertinggi-di-indonesia",
+  "name": "Daftar Bangunan Tertinggi di Indonesia",
+  "title": "Daftar Bangunan Tertinggi di Indonesia",
+  "description": "Peringkat bangunan tertinggi di Indonesia beserta kota, tinggi dalam meter, jumlah lantai, tahun dibangun, dan catatan.",
+  "category": "tourism",
+  "source": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Indonesia",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "building",
+      "label": "Building",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "height_m",
+      "label": "Height M",
+      "type": "string"
+    },
+    {
+      "key": "floors",
+      "label": "Floors",
+      "type": "number"
+    },
+    {
+      "key": "built",
+      "label": "Built",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "building": "Autograph Tower",
+      "city": "Jakarta",
+      "height_m": "382,9",
+      "floors": "75",
+      "built": "2022",
+      "notes": "T/O Gedung tertinggi di Indonesia dan belahan Bumi selatan ."
+    },
+    {
+      "rank": "2",
+      "building": "Luminary Tower",
+      "city": "Jakarta",
+      "height_m": "304",
+      "floors": "64",
+      "built": "2022",
+      "notes": "T/O"
+    },
+    {
+      "rank": "3",
+      "building": "Gama Tower",
+      "city": "Jakarta",
+      "height_m": "288,6",
+      "floors": "64",
+      "built": "2015",
+      "notes": "Gedung tertinggi di Indonesia dari 2015 hingga 2021"
+    },
+    {
+      "rank": "4",
+      "building": "Azure Tower",
+      "city": "Jakarta",
+      "height_m": "288",
+      "floors": "77",
+      "built": "2022",
+      "notes": "T/O"
+    },
+    {
+      "rank": "5",
+      "building": "Treasury Tower",
+      "city": "Jakarta",
+      "height_m": "279,5",
+      "floors": "57",
+      "built": "2018",
+      "notes": ""
+    },
+    {
+      "rank": "6",
+      "building": "The Jakarta Office Tower",
+      "city": "Jakarta",
+      "height_m": "266",
+      "floors": "59",
+      "built": "2021",
+      "notes": "T/O"
+    },
+    {
+      "rank": "7",
+      "building": "Wisma 46",
+      "city": "Jakarta",
+      "height_m": "261,9",
+      "floors": "51",
+      "built": "1996",
+      "notes": "Gedung tertinggi di Indonesia dari 1996 hingga 2015."
+    },
+    {
+      "rank": "8",
+      "building": "Menara Astra",
+      "city": "Jakarta",
+      "height_m": "261,5",
+      "floors": "49",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "9–10",
+      "building": "Millennium Office Tower",
+      "city": "Jakarta",
+      "height_m": "254",
+      "floors": "53",
+      "built": "2019",
+      "notes": ""
+    },
+    {
+      "rank": "9–10",
+      "building": "Equinox Tower",
+      "city": "Jakarta",
+      "height_m": "254",
+      "floors": "56",
+      "built": "2022",
+      "notes": "T/O"
+    },
+    {
+      "rank": "11",
+      "building": "Raffles Hotel",
+      "city": "Jakarta",
+      "height_m": "253,3",
+      "floors": "52",
+      "built": "2014",
+      "notes": ""
+    },
+    {
+      "rank": "12",
+      "building": "The Pakubuwono Signature",
+      "city": "Jakarta",
+      "height_m": "252",
+      "floors": "50",
+      "built": "2014",
+      "notes": "Bangunan hunian tertinggi di Indonesia."
+    },
+    {
+      "rank": "13",
+      "building": "Trinity Tower",
+      "city": "Jakarta",
+      "height_m": "246",
+      "floors": "50",
+      "built": "2021",
+      "notes": ""
+    },
+    {
+      "rank": "14",
+      "building": "World Capital Tower",
+      "city": "Jakarta",
+      "height_m": "244,3",
+      "floors": "52",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "15",
+      "building": "St Regis Hotel and Residence",
+      "city": "Jakarta",
+      "height_m": "244",
+      "floors": "62",
+      "built": "2021",
+      "notes": "T/O"
+    },
+    {
+      "rank": "16",
+      "building": "Sahid Sudirman Center",
+      "city": "Jakarta",
+      "height_m": "239,8",
+      "floors": "52",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "17–19",
+      "building": "Sinarmas MSIG Tower",
+      "city": "Jakarta",
+      "height_m": "230",
+      "floors": "48",
+      "built": "2014",
+      "notes": ""
+    },
+    {
+      "rank": "17–19",
+      "building": "Menara BCA",
+      "city": "Jakarta",
+      "height_m": "230",
+      "floors": "56",
+      "built": "2007",
+      "notes": ""
+    },
+    {
+      "rank": "17–19",
+      "building": "Casa Domaine Tower 1",
+      "city": "Jakarta",
+      "height_m": "230",
+      "floors": "60",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "20",
+      "building": "Keraton at The Plaza",
+      "city": "Jakarta",
+      "height_m": "225",
+      "floors": "48",
+      "built": "2009",
+      "notes": ""
+    },
+    {
+      "rank": "21",
+      "building": "Mangkuluhur City Apartment Tower A",
+      "city": "Jakarta",
+      "height_m": "224",
+      "floors": "52",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "22",
+      "building": "Menara BTPN",
+      "city": "Jakarta",
+      "height_m": "223",
+      "floors": "48",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "23",
+      "building": "Telkom Landmark Tower 2",
+      "city": "Jakarta",
+      "height_m": "220,2",
+      "floors": "52",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "24",
+      "building": "Equity Tower",
+      "city": "Jakarta",
+      "height_m": "220",
+      "floors": "44",
+      "built": "2010",
+      "notes": ""
+    },
+    {
+      "rank": "25–26",
+      "building": "The Peak 1",
+      "city": "Jakarta",
+      "height_m": "219",
+      "floors": "55",
+      "built": "2008",
+      "notes": "Bangunan kembar tertinggi di Indonesia."
+    },
+    {
+      "rank": "25–26",
+      "building": "The Peak 2",
+      "city": "Jakarta",
+      "height_m": "219",
+      "floors": "55",
+      "built": "2008",
+      "notes": "Bangunan kembar tertinggi di Indonesia."
+    },
+    {
+      "rank": "27–29",
+      "building": "Denpasar Residence 1, Kuningan City",
+      "city": "Jakarta",
+      "height_m": "218",
+      "floors": "58",
+      "built": "2012",
+      "notes": ""
+    },
+    {
+      "rank": "27–29",
+      "building": "Denpasar Residence 2, Kuningan City",
+      "city": "Jakarta",
+      "height_m": "218",
+      "floors": "58",
+      "built": "2012",
+      "notes": ""
+    },
+    {
+      "rank": "27–29",
+      "building": "Capital Place Office Tower",
+      "city": "Jakarta",
+      "height_m": "218",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "30",
+      "building": "The Energy Tower",
+      "city": "Jakarta",
+      "height_m": "217",
+      "floors": "40",
+      "built": "2008",
+      "notes": ""
+    },
+    {
+      "rank": "31–22",
+      "building": "Kempinski Residences",
+      "city": "Jakarta",
+      "height_m": "215",
+      "floors": "58",
+      "built": "2008",
+      "notes": ""
+    },
+    {
+      "rank": "31–22",
+      "building": "Tunjungan Plaza 6",
+      "city": "Surabaya",
+      "height_m": "215",
+      "floors": "52",
+      "built": "2016",
+      "notes": "Bangunan kembar tertinggi di luar Jakarta."
+    },
+    {
+      "rank": "33",
+      "building": "Bakrie Tower",
+      "city": "Jakarta",
+      "height_m": "214",
+      "floors": "50",
+      "built": "2009",
+      "notes": ""
+    },
+    {
+      "rank": "34–35",
+      "building": "International Financial Centre Tower 2",
+      "city": "Jakarta",
+      "height_m": "213",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "34–35",
+      "building": "fX Residence",
+      "city": "Jakarta",
+      "height_m": "213",
+      "floors": "52",
+      "built": "2006",
+      "notes": ""
+    },
+    {
+      "rank": "36–38",
+      "building": "Ritz-Carlton Jakarta Tower A",
+      "city": "Jakarta",
+      "height_m": "212",
+      "floors": "48",
+      "built": "2005",
+      "notes": ""
+    },
+    {
+      "rank": "36–38",
+      "building": "Ritz-Carlton Jakarta Tower B",
+      "city": "Jakarta",
+      "height_m": "212",
+      "floors": "48",
+      "built": "2005",
+      "notes": ""
+    },
+    {
+      "rank": "36–38",
+      "building": "The Tower",
+      "city": "Jakarta",
+      "height_m": "212",
+      "floors": "50",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "39",
+      "building": "PCPD Tower",
+      "city": "Jakarta",
+      "height_m": "211",
+      "floors": "42",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "40–41",
+      "building": "My Home & Ascott Apartment",
+      "city": "Jakarta",
+      "height_m": "210",
+      "floors": "52",
+      "built": "2013",
+      "notes": ""
+    },
+    {
+      "rank": "40–41",
+      "building": "Sequis Centre Tower",
+      "city": "Jakarta",
+      "height_m": "210",
+      "floors": "41",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "42",
+      "building": "Casa Domaine Tower 2",
+      "city": "Jakarta",
+      "height_m": "209,9",
+      "floors": "57",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "43",
+      "building": "WTC 3",
+      "city": "Jakarta",
+      "height_m": "209",
+      "floors": "42",
+      "built": "2017",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "SeaView Condominium Tower J",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "SeaView Condominium Tower K",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "SeaView Condominium Tower L",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "SeaView Condominium Tower M",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "48",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "The City Center Tower 1",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "47",
+      "built": "2012",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "The Plaza Office Tower",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "46",
+      "built": "2009",
+      "notes": ""
+    },
+    {
+      "rank": "44–50",
+      "building": "Residence 8 @ Senopati Tower A",
+      "city": "Jakarta",
+      "height_m": "208",
+      "floors": "51",
+      "built": "2008",
+      "notes": ""
+    },
+    {
+      "rank": "51",
+      "building": "Tokopedia Tower",
+      "city": "Jakarta",
+      "height_m": "207,4",
+      "floors": "51",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "52–54",
+      "building": "Residence 8 @ Senopati Tower B",
+      "city": "Jakarta",
+      "height_m": "205",
+      "floors": "51",
+      "built": "2008",
+      "notes": ""
+    },
+    {
+      "rank": "52–54",
+      "building": "Eternity Tower",
+      "city": "Jakarta",
+      "height_m": "205",
+      "floors": "51",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "52–54",
+      "building": "Infinity Tower",
+      "city": "Jakarta",
+      "height_m": "205",
+      "floors": "51",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "55",
+      "building": "Grand Sungkono Lagoon I",
+      "city": "Surabaya",
+      "height_m": "202",
+      "floors": "48",
+      "built": "2020",
+      "notes": ""
+    },
+    {
+      "rank": "56–57",
+      "building": "Axa Tower Jakarta, Kuningan City",
+      "city": "Jakarta",
+      "height_m": "201",
+      "floors": "45",
+      "built": "2012",
+      "notes": ""
+    },
+    {
+      "rank": "56–57",
+      "building": "The Peak",
+      "city": "Surabaya",
+      "height_m": "201",
+      "floors": "50",
+      "built": "2015",
+      "notes": ""
+    },
+    {
+      "rank": "58",
+      "building": "Neo SOHO",
+      "city": "Jakarta",
+      "height_m": "200+",
+      "floors": "45",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "59",
+      "building": "SOHO capital",
+      "city": "Jakarta",
+      "height_m": "200+",
+      "floors": "47",
+      "built": "2016",
+      "notes": ""
+    },
+    {
+      "rank": "60",
+      "building": "Grand Mercure Lampung, Sinar Laut Tower",
+      "city": "Bandar Lampung",
+      "height_m": "196,5",
+      "floors": "35",
+      "built": "2023",
+      "notes": "Bangunan tertinggi di luar Pulau Jawa"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Bangunan Tertinggi di Indonesia - Free Download",
+    "description": "Peringkat bangunan tertinggi di Indonesia beserta kota, tinggi dalam meter, jumlah lantai, tahun dibangun, dan catatan. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Bangunan Tertinggi di Indonesia | ListBase",
+    "seo_description": "Download Daftar Bangunan Tertinggi di Indonesia — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_bangunan_tertinggi_di_Indonesia"
+    ]
+  }
+}
