@@ -1,0 +1,784 @@
+{
+  "id": "id-pulau-pulau-terluar-indonesia",
+  "name": "Daftar Pulau Terluar Indonesia",
+  "title": "Daftar Pulau Terluar Indonesia",
+  "description": "Pulau-pulau terluar Indonesia beserta koordinat titik terluar, perairan, wilayah administrasi, dan negara terdekat.",
+  "category": "tourism",
+  "source": "https://id.wikipedia.org/wiki/Daftar_pulau_terluar_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_pulau_terluar_Indonesia",
+  "updated": "2026-12",
+  "record_count": 91,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "island",
+      "label": "Island",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "waters",
+      "label": "Waters",
+      "type": "string"
+    },
+    {
+      "key": "administrative_area",
+      "label": "Administrative Area",
+      "type": "string"
+    },
+    {
+      "key": "nearest_country",
+      "label": "Nearest Country",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "island": "Alor",
+      "coordinates": "8°13′50″S 125°7′55″E",
+      "waters": "Selat Ombai",
+      "administrative_area": "Kabupaten Alor , Nusa Tenggara Timur",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "2",
+      "island": "Ararkula",
+      "coordinates": "5°35′42″S 134°49′5″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "3",
+      "island": "Asutubun",
+      "coordinates": "8°3′7″S 131°18′2″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Kepulauan Tanimbar , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "4",
+      "island": "Bangkit",
+      "coordinates": "1°2′52″N 123°6′45″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Bolaang Mongondow , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "5",
+      "island": "Barung",
+      "coordinates": "8°30′30″S 113°17′37″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Jember , Jawa Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "6",
+      "island": "Batarkusu",
+      "coordinates": "8°20′30″S 130°49′16″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Kepulauan Tanimbar , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "7",
+      "island": "Batek",
+      "coordinates": "9°15′30″S 123°59′30″E",
+      "waters": "Laut Sawu",
+      "administrative_area": "Kabupaten Kupang , Nusa Tenggara Timur",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "8",
+      "island": "Batu Bawaikang",
+      "coordinates": "4°44′46″N 125°29′24″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Sangihe , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "9",
+      "island": "Batu Berhanti",
+      "coordinates": "1°11′6″N 103°52′57″E",
+      "waters": "Selat Singapura",
+      "administrative_area": "Kota Batam , Kepulauan Riau",
+      "nearest_country": "Singapura"
+    },
+    {
+      "number": "10",
+      "island": "Batu Goyang",
+      "coordinates": "7°57′1″S 134°11′38″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "11",
+      "island": "Batu Kecil",
+      "coordinates": "5°53′45″S 104°26′26″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Pesisir Barat , Lampung",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "12",
+      "island": "Batu Mandi",
+      "coordinates": "2°52′10″N 100°41′5″E",
+      "waters": "Selat Malaka",
+      "administrative_area": "Kabupaten Bintan , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "13",
+      "island": "Benggala",
+      "coordinates": "5°47′34″N 94°58′21″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Aceh Besar , Aceh",
+      "nearest_country": "India"
+    },
+    {
+      "number": "14",
+      "island": "Bepondi",
+      "coordinates": "0°23′38″S 135°16′27″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Biak Numfor , Papua",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "15",
+      "island": "Berhala",
+      "coordinates": "3°46′38″N 99°30′3″E",
+      "waters": "Selat Malaka",
+      "administrative_area": "Kabupaten Deli Serdang , Sumatera Utara",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "16",
+      "island": "Bras",
+      "coordinates": "0°55′57″N 134°20′30″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Biak Numfor , Papua",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "17",
+      "island": "Budd",
+      "coordinates": "0°32′8″N 130°43′52″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Sorong , Papua Barat Daya",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "18",
+      "island": "Damar",
+      "coordinates": "2°44′29″N 105°22′46″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "19",
+      "island": "Dana (Dona; Ndana; Pamana)",
+      "coordinates": "11°0′36″S 122°52′37″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Rote Ndao , Nusa Tenggara Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "20",
+      "island": "Dana",
+      "coordinates": "10°50′0″S 121°16′57″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Sabu Raijua , Nusa Tenggara Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "21",
+      "island": "Deli",
+      "coordinates": "7°1′0″S 105°31′25″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Pandeglang , Banten",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "22",
+      "island": "Enggano",
+      "coordinates": "5°31′13″S 102°16′0″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Bengkulu Utara , Bengkulu",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "23",
+      "island": "Enu",
+      "coordinates": "7°6′14″S 134°31′19″E",
+      "waters": "Laut Arafuru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "24",
+      "island": "Fani",
+      "coordinates": "1°4′28″N 131°16′49″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Sorong , Papua Barat Daya",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "25",
+      "island": "Fanildo",
+      "coordinates": "0°56′22″N 134°17′44″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Biak Numfor , Papua",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "26",
+      "island": "Gosong Makasar",
+      "coordinates": "3°59′25″N 117°57′42″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Nunukan , Kalimantan Utara",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "27",
+      "island": "Intata",
+      "coordinates": "4°38′38″N 127°9′49″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Talaud , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "28",
+      "island": "Iyu Kecil",
+      "coordinates": "1°11′30″N 103°21′8″E",
+      "waters": "Selat Malaka",
+      "administrative_area": "Kabupaten Karimun , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "29",
+      "island": "Jiew",
+      "coordinates": "0°43′39″N 129°8′30″E",
+      "waters": "Laut Halmahera",
+      "administrative_area": "Kabupaten Halmahera Tengah , Maluku Utara",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "30",
+      "island": "Kakarutan",
+      "coordinates": "4°37′36″N 127°9′53″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Kepulauan Talaud , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "31",
+      "island": "Karang",
+      "coordinates": "7°1′8″S 134°41′26″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "32",
+      "island": "Karaweira",
+      "coordinates": "6°0′9″S 134°54′26″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "33",
+      "island": "Karimun Kecil",
+      "coordinates": "1°9′59″N 103°23′20″E",
+      "waters": "Selat Malaka",
+      "administrative_area": "Kabupaten Karimun , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "34",
+      "island": "Kawalusu",
+      "coordinates": "4°14′6″N 125°18′59″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Sangihe , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "35",
+      "island": "Kawio",
+      "coordinates": "4°40′16″N 125°25′41″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Sangihe , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "36",
+      "island": "Kepala",
+      "coordinates": "2°38′42″N 109°10′4″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "37",
+      "island": "Kisar",
+      "coordinates": "8°6′10″S 127°8′36″E",
+      "waters": "Selat Wetar",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "38",
+      "island": "Kolepon",
+      "coordinates": "8°12′49″S 137°41′24″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Merauke , Papua",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "39",
+      "island": "Kultubai Selatan",
+      "coordinates": "6°49′54″S 134°47′14″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "40",
+      "island": "Kultubai Utara",
+      "coordinates": "6°38′50″S 134°50′12″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "41",
+      "island": "Laag",
+      "coordinates": "5°23′14″S 137°43′7″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Asmat , Papua",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "42",
+      "island": "Larat",
+      "coordinates": "7°14′26″S 131°58′49″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Kepulauan Tanimbar , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "43",
+      "island": "Leti",
+      "coordinates": "8°14′20″S 127°37′50″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "44",
+      "island": "Liki",
+      "coordinates": "1°34′26″S 138°42′57″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Sarmi , Papua",
+      "nearest_country": "Papua Nugini"
+    },
+    {
+      "number": "45",
+      "island": "Lingian",
+      "coordinates": "0°59′55″N 120°12′50″E",
+      "waters": "Selat Makassar",
+      "administrative_area": "Kabupaten Tolitoli , Sulawesi Tengah",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "46",
+      "island": "Liran",
+      "coordinates": "8°3′50″S 125°44′0″E",
+      "waters": "Selat Wetar",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "47",
+      "island": "Makalehi",
+      "coordinates": "2°44′15″N 125°9′28″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Sangihe , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "48",
+      "island": "Mangkai",
+      "coordinates": "3°5′32″N 105°35′0″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "49",
+      "island": "Mangudu",
+      "coordinates": "10°20′8″S 120°5′56″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Sumba Timur , Nusa Tenggara Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "50",
+      "island": "Manterawu",
+      "coordinates": "1°45′47″N 124°43′51″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Bolaang Mongondow , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "51",
+      "island": "Manuk",
+      "coordinates": "7°49′11″S 108°19′18″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Tasikmalaya , Jawa Barat",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "52",
+      "island": "Marampit",
+      "coordinates": "4°46′18″N 127°8′32″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Talaud , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "53",
+      "island": "Maratua",
+      "coordinates": "2°15′12″N 118°38′41″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Berau , Kalimantan Timur",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "54",
+      "island": "Marore",
+      "coordinates": "4°44′14″N 125°28′42″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Sangihe , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "55",
+      "island": "Marsela",
+      "coordinates": "8°13′29″S 129°49′32″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "56",
+      "island": "Meatimiarang",
+      "coordinates": "8°21′9″S 128°30′52″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "57",
+      "island": "Mega",
+      "coordinates": "4°1′12″S 101°1′49″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Bengkulu Utara , Bengkulu",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "58",
+      "island": "Miangas",
+      "coordinates": "5°34′2″N 126°34′54″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Kepulauan Talaud , Sulawesi Utara",
+      "nearest_country": "Filipina"
+    },
+    {
+      "number": "59",
+      "island": "Miossu",
+      "coordinates": "0°20′16″S 132°9′34″E",
+      "waters": "Samudra Pasifik",
+      "administrative_area": "Kabupaten Tambrauw , Papua Barat Daya",
+      "nearest_country": "Palau"
+    },
+    {
+      "number": "60",
+      "island": "Nipa",
+      "coordinates": "1°9′13″N 103°39′11″E",
+      "waters": "Selat Singapura",
+      "administrative_area": "Kota Batam , Kepulauan Riau",
+      "nearest_country": "Singapura"
+    },
+    {
+      "number": "61",
+      "island": "Nongsa",
+      "coordinates": "1°12′29″N 104°4′47″E",
+      "waters": "Selat Singapura",
+      "administrative_area": "Kota Batam , Kepulauan Riau",
+      "nearest_country": "Singapura"
+    },
+    {
+      "number": "62",
+      "island": "Nusakambangan",
+      "coordinates": "7°47′5″S 109°2′34″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Cilacap , Jawa Tengah",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "63",
+      "island": "Panambulai",
+      "coordinates": "6°19′26″S 134°54′53″E",
+      "waters": "Laut Aru",
+      "administrative_area": "Kabupaten Maluku Tenggara , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "64",
+      "island": "Panehan",
+      "coordinates": "8°22′17″S 111°30′41″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Trenggalek , Jawa Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "65",
+      "island": "Pelampong",
+      "coordinates": "1°7′44″N 103°41′58″E",
+      "waters": "Selat Singapura",
+      "administrative_area": "Kota Batam , Kepulauan Riau",
+      "nearest_country": "Singapura"
+    },
+    {
+      "number": "66",
+      "island": "Raya",
+      "coordinates": "4°52′33″N 95°21′46″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Aceh Barat , Aceh",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "67",
+      "island": "Rondo",
+      "coordinates": "6°4′30″N 95°6′45″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kota Sabang , Aceh",
+      "nearest_country": "India"
+    },
+    {
+      "number": "68",
+      "island": "Rusa",
+      "coordinates": "5°16′34″N 95°12′7″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Aceh Besar , Aceh",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "69",
+      "island": "Salando",
+      "coordinates": "1°20′16″N 120°47′31″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Tolitoli , Sulawesi Tengah",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "70",
+      "island": "Salaut Besar",
+      "coordinates": "2°57′51″N 95°23′34″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Aceh Utara , Aceh",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "71",
+      "island": "Sambit",
+      "coordinates": "1°46′53″N 119°2′26″E",
+      "waters": "Laut Sulawesi",
+      "administrative_area": "Kabupaten Berau , Kalimantan Timur",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "72",
+      "island": "Sebatik",
+      "coordinates": "4°10′0″N 117°54′0″E",
+      "waters": "Selat Makassar",
+      "administrative_area": "Kabupaten Nunukan , Kalimantan Utara",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "73",
+      "island": "Sebetul",
+      "coordinates": "4°42′25″N 107°54′20″E",
+      "waters": "Laut Tiongkok Selatan",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Vietnam"
+    },
+    {
+      "number": "74",
+      "island": "Sekatung",
+      "coordinates": "4°47′45″N 108°1′19″E",
+      "waters": "Laut Tiongkok Selatan",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Vietnam"
+    },
+    {
+      "number": "75",
+      "island": "Sekel",
+      "coordinates": "8°24′24″S 111°42′31″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Trenggalek , Jawa Timur",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "76",
+      "island": "Selaru",
+      "coordinates": "8°10′17″S 131°7′31″E",
+      "waters": "Laut Timor",
+      "administrative_area": "Kabupaten Kepulauan Tanimbar , Maluku",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "77",
+      "island": "Semiun",
+      "coordinates": "4°31′9″N 107°43′17″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "78",
+      "island": "Sentut",
+      "coordinates": "1°2′52″N 104°49′50″E",
+      "waters": "Selat Singapura",
+      "administrative_area": "Kabupaten Kepulauan Riau , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "79",
+      "island": "Senua",
+      "coordinates": "4°0′48″N 108°25′4″E",
+      "waters": "Laut Tiongkok Selatan",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "80",
+      "island": "Sibarubaru",
+      "coordinates": "3°17′48″S 100°19′47″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Kepulauan Mentawai , Sumatera Barat",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "81",
+      "island": "Simeuleuceut",
+      "coordinates": "2°31′47″N 95°55′5″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Aceh Barat , Aceh",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "82",
+      "island": "Simuk",
+      "coordinates": "0°5′33″S 97°51′14″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Nias , Sumatera Utara",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "83",
+      "island": "Sinyaunyau",
+      "coordinates": "1°51′58″S 99°4′34″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Kepulauan Mentawai , Sumatera Barat",
+      "nearest_country": "Laut Lepas"
+    },
+    {
+      "number": "84",
+      "island": "Sophialouisa",
+      "coordinates": "8°55′20″S 116°0′8″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Lombok Barat , Nusa Tenggara Barat",
+      "nearest_country": "Australia"
+    },
+    {
+      "number": "85",
+      "island": "Subi Kecil",
+      "coordinates": "3°1′51″N 108°54′52″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "86",
+      "island": "Tokong Belayar",
+      "coordinates": "3°27′4″N 106°16′8″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "87",
+      "island": "Tokong Malang Biru",
+      "coordinates": "2°18′0″N 105°35′47″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "88",
+      "island": "Tokong Nanas",
+      "coordinates": "3°19′52″N 105°57′4″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "89",
+      "island": "Tokongboro",
+      "coordinates": "4°4′1″N 107°26′9″E",
+      "waters": "Laut Natuna",
+      "administrative_area": "Kabupaten Natuna , Kepulauan Riau",
+      "nearest_country": "Malaysia"
+    },
+    {
+      "number": "90",
+      "island": "Wetar",
+      "coordinates": "7°56′50″S 126°28′10″E",
+      "waters": "Laut Banda",
+      "administrative_area": "Kabupaten Maluku Barat Daya , Maluku",
+      "nearest_country": "Timor Leste"
+    },
+    {
+      "number": "91",
+      "island": "Wunga",
+      "coordinates": "1°12′47″N 97°4′48″E",
+      "waters": "Samudra Hindia",
+      "administrative_area": "Kabupaten Nias Utara , Sumatra Utara",
+      "nearest_country": "Laut Lepas"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Pulau Terluar Indonesia - Free Download",
+    "description": "Pulau-pulau terluar Indonesia beserta koordinat titik terluar, perairan, wilayah administrasi, dan negara terdekat. Contains 91 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Pulau Terluar Indonesia | ListBase",
+    "seo_description": "Download Daftar Pulau Terluar Indonesia — 91 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 91 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_pulau_terluar_Indonesia"
+    ]
+  }
+}

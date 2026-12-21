@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-20T02:20:37.194Z",
-  "total_datasets": 726,
-  "total_records": 666746,
+  "generated": "2026-12-21T02:37:34.343Z",
+  "total_datasets": 727,
+  "total_records": 666837,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -18648,6 +18648,33 @@
         "xlsx": {
           "name": "id-pantai-di-jawa_ID.xlsx",
           "size": 7912
+        }
+      }
+    },
+    {
+      "id": "id-pulau-pulau-terluar-indonesia",
+      "name": "Daftar Pulau Terluar Indonesia",
+      "category": "tourism",
+      "record_count": 91,
+      "columns": [
+        "number",
+        "island",
+        "coordinates",
+        "waters",
+        "administrative_area",
+        "nearest_country"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_pulau_terluar_Indonesia",
+      "updated": "2026-12",
+      "size": 24962,
+      "files": {
+        "csv": {
+          "name": "id-pulau-pulau-terluar-indonesia_ID.csv",
+          "size": 10440
+        },
+        "xlsx": {
+          "name": "id-pulau-pulau-terluar-indonesia_ID.xlsx",
+          "size": 11842
         }
       }
     },
