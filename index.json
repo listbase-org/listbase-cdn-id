@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-21T02:37:46.107Z",
-  "total_datasets": 728,
-  "total_records": 666897,
+  "generated": "2026-12-22T02:15:04.302Z",
+  "total_datasets": 729,
+  "total_records": 667010,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -2645,6 +2645,29 @@
         "xlsx": {
           "name": "id-hidangan-jawa_ID.xlsx",
           "size": 9484
+        }
+      }
+    },
+    {
+      "id": "id-hidangan-kalimantan-timur",
+      "name": "Daftar hidangan khas Kalimantan Timur",
+      "category": "food",
+      "record_count": 113,
+      "columns": [
+        "dish",
+        "type"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_hidangan_Kalimantan_Timur",
+      "updated": "2026-12",
+      "size": 9687,
+      "files": {
+        "csv": {
+          "name": "id-hidangan-kalimantan-timur_ID.csv",
+          "size": 3635
+        },
+        "xlsx": {
+          "name": "id-hidangan-kalimantan-timur_ID.xlsx",
+          "size": 8920
         }
       }
     },
