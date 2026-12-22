@@ -1,12 +1,12 @@
 {
   "lang": "id",
-  "generated": "2026-12-22T02:15:04.302Z",
-  "total_datasets": 729,
-  "total_records": 667010,
+  "generated": "2026-12-22T02:15:10.308Z",
+  "total_datasets": 730,
+  "total_records": 667018,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -362,6 +362,29 @@
         "xlsx": {
           "name": "id-perusahaan-kelapa-sawit_ID.xlsx",
           "size": 7790
+        }
+      }
+    },
+    {
+      "id": "id-ras-ayam-lokal-indonesia",
+      "name": "Ras ayam lokal Indonesia",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "breed",
+        "origin"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_ras_ayam",
+      "updated": "2026-12",
+      "size": 1889,
+      "files": {
+        "csv": {
+          "name": "id-ras-ayam-lokal-indonesia_ID.csv",
+          "size": 348
+        },
+        "xlsx": {
+          "name": "id-ras-ayam-lokal-indonesia_ID.xlsx",
+          "size": 6895
         }
       }
     },
