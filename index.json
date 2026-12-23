@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-23T02:34:17.664Z",
-  "total_datasets": 732,
-  "total_records": 667156,
+  "generated": "2026-12-23T02:34:26.680Z",
+  "total_datasets": 733,
+  "total_records": 667205,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "reference",
@@ -9195,6 +9195,30 @@
         "xlsx": {
           "name": "id-kabinet-indonesia_ID.xlsx",
           "size": 9385
+        }
+      }
+    },
+    {
+      "id": "id-kementerian-indonesia",
+      "name": "Kementerian Indonesia saat ini",
+      "category": "politics",
+      "record_count": 49,
+      "columns": [
+        "Kelompok",
+        "Nama Kementerian",
+        "Nama Menteri"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8833,
+      "files": {
+        "csv": {
+          "name": "id-kementerian-indonesia_ID.csv",
+          "size": 3641
+        },
+        "xlsx": {
+          "name": "id-kementerian-indonesia_ID.xlsx",
+          "size": 8600
         }
       }
     },
