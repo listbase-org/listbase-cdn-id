@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-22T02:15:10.308Z",
-  "total_datasets": 730,
-  "total_records": 667018,
+  "generated": "2026-12-23T02:34:07.811Z",
+  "total_datasets": 731,
+  "total_records": 667057,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -16866,6 +16866,36 @@
         "xlsx": {
           "name": "id-ketua-umum-muhammadiyah_ID.xlsx",
           "size": 9314
+        }
+      }
+    },
+    {
+      "id": "id-keuskupan-di-indonesia",
+      "name": "Keuskupan Gereja Katolik di Indonesia",
+      "category": "society",
+      "record_count": 39,
+      "columns": [
+        "No.",
+        "Keuskupan",
+        "Tanggal berdiri",
+        "Katedral",
+        "Cakupan wilayah",
+        "Uskup diosesan",
+        "Tanggal penunjukan",
+        "Regio",
+        "Provinsi gerejawi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20768,
+      "files": {
+        "csv": {
+          "name": "id-keuskupan-di-indonesia_ID.csv",
+          "size": 10493
+        },
+        "xlsx": {
+          "name": "id-keuskupan-di-indonesia_ID.xlsx",
+          "size": 11511
         }
       }
     },
