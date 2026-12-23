@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-23T02:34:07.811Z",
-  "total_datasets": 731,
-  "total_records": 667057,
+  "generated": "2026-12-23T02:34:17.664Z",
+  "total_datasets": 732,
+  "total_records": 667156,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -9114,6 +9114,32 @@
         "xlsx": {
           "name": "id-dinas-kesehatan_ID.xlsx",
           "size": 19540
+        }
+      }
+    },
+    {
+      "id": "id-duta-besar-indonesia",
+      "name": "Duta Besar Indonesia",
+      "category": "politics",
+      "record_count": 99,
+      "columns": [
+        "Perwakilan",
+        "Duta Besar",
+        "Pelantikan",
+        "Kota kedudukan",
+        "Merangkap"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20657,
+      "files": {
+        "csv": {
+          "name": "id-duta-besar-indonesia_ID.csv",
+          "size": 7276
+        },
+        "xlsx": {
+          "name": "id-duta-besar-indonesia_ID.xlsx",
+          "size": 12356
         }
       }
     },

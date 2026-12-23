@@ -1,0 +1,744 @@
+{
+  "id": "id-duta-besar-indonesia",
+  "name": "Duta Besar Indonesia",
+  "title": "Duta Besar Indonesia",
+  "description": "Duta besar dan kepala perwakilan Indonesia di negara dan organisasi internasional: perwakilan, nama duta besar, tanggal pelantikan, kota kedudukan, dan negara yang dirangkap.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 99,
+  "columns": [
+    {
+      "key": "Perwakilan",
+      "label": "Perwakilan",
+      "type": "string"
+    },
+    {
+      "key": "Duta Besar",
+      "label": "Duta Besar",
+      "type": "string"
+    },
+    {
+      "key": "Pelantikan",
+      "label": "Pelantikan",
+      "type": "string"
+    },
+    {
+      "key": "Kota kedudukan",
+      "label": "Kota Kedudukan",
+      "type": "string"
+    },
+    {
+      "key": "Merangkap",
+      "label": "Merangkap",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Perwakilan": "Afganistan",
+      "Duta Besar": "",
+      "Pelantikan": "",
+      "Kota kedudukan": "Kabul",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Afrika Selatan",
+      "Duta Besar": "Saud Purwanto Krisnawan",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Pretoria",
+      "Merangkap": "Botswana Eswatini Lesotho SADC"
+    },
+    {
+      "Perwakilan": "Aljazair",
+      "Duta Besar": "Yusron Bahauddin Ambary",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Alger",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Amerika Serikat",
+      "Duta Besar": "Dwisuryo Indroyono Soesilo",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Washington, D.C.",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Arab Saudi",
+      "Duta Besar": "Abdul Aziz Ahmad",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Riyadh",
+      "Merangkap": "Organisasi Kerja Sama Islam"
+    },
+    {
+      "Perwakilan": "Argentina",
+      "Duta Besar": "Sulaiman Syarif",
+      "Pelantikan": "25 Oktober 2023",
+      "Kota kedudukan": "Buenos Aires",
+      "Merangkap": "Paraguay Uruguay"
+    },
+    {
+      "Perwakilan": "Australia",
+      "Duta Besar": "Siswo Pramono",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Canberra",
+      "Merangkap": "Vanuatu"
+    },
+    {
+      "Perwakilan": "Austria",
+      "Duta Besar": "Damos Dumoli Agusman",
+      "Pelantikan": "17 November 2021",
+      "Kota kedudukan": "Wina",
+      "Merangkap": "Slovenia CTBTO IAEA OPEC OPEC Fund UNIDO UNOV"
+    },
+    {
+      "Perwakilan": "Azerbaijan",
+      "Duta Besar": "Berlian Helmy",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Baku",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Bahrain",
+      "Duta Besar": "Ardi Hermawan",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Manama",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Bangladesh",
+      "Duta Besar": "Listyowati",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Dhaka",
+      "Merangkap": "Nepal"
+    },
+    {
+      "Perwakilan": "Belanda",
+      "Duta Besar": "Laurentius Amrih Jinangkung",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Den Haag",
+      "Merangkap": "OPCW"
+    },
+    {
+      "Perwakilan": "Belgia",
+      "Duta Besar": "Andy Rachmianto",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Brussels",
+      "Merangkap": "Luksemburg Uni Eropa"
+    },
+    {
+      "Perwakilan": "Bosnia dan Herzegovina",
+      "Duta Besar": "Manahan M.P Sitompul",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Sarajevo",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Brasil",
+      "Duta Besar": "Andhika Chrisnayudhanto",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Brasilia",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Britania Raya",
+      "Duta Besar": "Desra Percaya",
+      "Pelantikan": "26 Oktober 2020",
+      "Kota kedudukan": "London",
+      "Merangkap": "Irlandia IMO"
+    },
+    {
+      "Perwakilan": "Brunei",
+      "Duta Besar": "Achmad Ubaedillah",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Bandar Seri Begawan",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Bulgaria",
+      "Duta Besar": "Listiana Operananta",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Sofia",
+      "Merangkap": "Albania Makedonia Utara"
+    },
+    {
+      "Perwakilan": "Ceko",
+      "Duta Besar": "Rini Prihtyasmiarsi",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Praha",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Chili",
+      "Duta Besar": "Vedi Kurnia Buana",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Santiago",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Denmark",
+      "Duta Besar": "Siti Nugraha Mauludiah",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Kopenhagen",
+      "Merangkap": "Lituania"
+    },
+    {
+      "Perwakilan": "Ekuador",
+      "Duta Besar": "Imam As'ari",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Quito",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Etiopia",
+      "Duta Besar": "Faizal Chery Sidharta",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Addis Ababa",
+      "Merangkap": "Djibouti Eritrea Uni Afrika"
+    },
+    {
+      "Perwakilan": "Fiji",
+      "Duta Besar": "Dupito Darma Simamora",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Suva",
+      "Merangkap": "Kiribati Nauru Tuvalu"
+    },
+    {
+      "Perwakilan": "Filipina",
+      "Duta Besar": "Agus Widjojo",
+      "Pelantikan": "12 Januari 2022",
+      "Kota kedudukan": "Manila",
+      "Merangkap": "Kepulauan Marshall Palau"
+    },
+    {
+      "Perwakilan": "Finlandia",
+      "Duta Besar": "Hersindaru Arwityo Ibnu Wisoho Wahyutomo",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Helsinki",
+      "Merangkap": "Estonia"
+    },
+    {
+      "Perwakilan": "Hungaria",
+      "Duta Besar": "Penny Dewi Herasati",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Budapest",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "India",
+      "Duta Besar": "Ina Hagniningtyas Krisnamurthi",
+      "Pelantikan": "17 November 2021",
+      "Kota kedudukan": "New Delhi",
+      "Merangkap": "Bhutan"
+    },
+    {
+      "Perwakilan": "Irak",
+      "Duta Besar": "Didik Eko Pujianto",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Baghdad",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Iran",
+      "Duta Besar": "Rolliansyah Soemirat",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Tehran",
+      "Merangkap": "Turkmenistan"
+    },
+    {
+      "Perwakilan": "Italia",
+      "Duta Besar": "Junimart Girsang",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Roma",
+      "Merangkap": "Malta San Marino Siprus FAO IFAD UNIDROIT WFP"
+    },
+    {
+      "Perwakilan": "Jepang",
+      "Duta Besar": "Nurmala Kartini Pandjaitan Sjahrir",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Tokyo",
+      "Merangkap": "Mikronesia"
+    },
+    {
+      "Perwakilan": "Jerman",
+      "Duta Besar": "Abdul Kadir Jailani",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Berlin",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Kamboja",
+      "Duta Besar": "Santo Darmosumarto",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Phnom Penh",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Kamerun",
+      "Duta Besar": "Agung Cahaya Sumirat",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Yaounde",
+      "Merangkap": "Chad Gabon Guinea Khatulistiwa Republik Kongo Republik Afrika Tengah"
+    },
+    {
+      "Perwakilan": "Kanada",
+      "Duta Besar": "Muhsin Syihab",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Ottawa",
+      "Merangkap": "ICAO"
+    },
+    {
+      "Perwakilan": "Kazakhstan",
+      "Duta Besar": "Fadjroel Rachman",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Astana",
+      "Merangkap": "Tajikistan"
+    },
+    {
+      "Perwakilan": "Kenya",
+      "Duta Besar": "Witjaksono Adji",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Nairobi",
+      "Merangkap": "Republik Demokratik Kongo Somalia Uganda UNEP UN-HABITAT"
+    },
+    {
+      "Perwakilan": "Kolombia",
+      "Duta Besar": "Tatang Budie Utama Razak",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Bogota",
+      "Merangkap": "Antigua dan Barbuda Saint Kitts dan Nevis Barbados"
+    },
+    {
+      "Perwakilan": "Korea Selatan",
+      "Duta Besar": "Cecep Herawan",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Seoul",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Korea Utara",
+      "Duta Besar": "Gina Yoginda",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Pyongyang",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Kroasia",
+      "Duta Besar": "Suwartini Wirta",
+      "Pelantikan": "17 November 2021",
+      "Kota kedudukan": "Zagreb",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Kuba",
+      "Duta Besar": "Simon Djatmoko Irwantoro Soekarno",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Havana",
+      "Merangkap": "Bahama Republik Dominika Haiti Jamaika"
+    },
+    {
+      "Perwakilan": "Kuwait",
+      "Duta Besar": "Lena Maryana Mukti",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Kuwait City",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Laos",
+      "Duta Besar": "Grata Endah Werdaningtyas",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Vientiane",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Lebanon",
+      "Duta Besar": "Dicky Komar",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Beirut",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Libya",
+      "Duta Besar": "",
+      "Pelantikan": "",
+      "Kota kedudukan": "Tripoli",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Madagaskar",
+      "Duta Besar": "Lanang Seputro Kuasa Usaha Tetap",
+      "Pelantikan": "5 Februari 2024",
+      "Kota kedudukan": "Antananarivo",
+      "Merangkap": "Komoro Mauritius Seychelles"
+    },
+    {
+      "Perwakilan": "Malaysia",
+      "Duta Besar": "Mohammad Iman Hascarya Kusumo",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Kuala Lumpur",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Maroko",
+      "Duta Besar": "Yuyu Sutisna",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Rabat",
+      "Merangkap": "Mauritania"
+    },
+    {
+      "Perwakilan": "Meksiko",
+      "Duta Besar": "Toferry Primanda Soetikno",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Mexico City",
+      "Merangkap": "Belize El Salvador Guatemala"
+    },
+    {
+      "Perwakilan": "Mesir",
+      "Duta Besar": "Kuncoro Giri Waseso",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Kairo",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Mozambik",
+      "Duta Besar": "Kartika Candra Negara",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Maputo",
+      "Merangkap": "Malawi"
+    },
+    {
+      "Perwakilan": "Myanmar",
+      "Duta Besar": "",
+      "Pelantikan": "",
+      "Kota kedudukan": "Yangon",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Namibia",
+      "Duta Besar": "Mirza Nurhidayat",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Windhoek",
+      "Merangkap": "Angola"
+    },
+    {
+      "Perwakilan": "Nigeria",
+      "Duta Besar": "Bambang Suharto",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Abuja",
+      "Merangkap": "Benin Burkina Faso Ghana Liberia Niger Sao Tome dan Principe Togo ECOWAS"
+    },
+    {
+      "Perwakilan": "Norwegia",
+      "Duta Besar": "Teuku Faizasyah",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Oslo",
+      "Merangkap": "Islandia"
+    },
+    {
+      "Perwakilan": "Oman",
+      "Duta Besar": "Mohamad Irzan Djohan",
+      "Pelantikan": "14 September 2020",
+      "Kota kedudukan": "Muscat",
+      "Merangkap": "Yaman"
+    },
+    {
+      "Perwakilan": "Pakistan",
+      "Duta Besar": "Chandra Warsenanto Sukotjo",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Islamabad",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Panama",
+      "Duta Besar": "Hendra Halim",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Panama City",
+      "Merangkap": "Honduras Kosta Rika Nikaragua"
+    },
+    {
+      "Perwakilan": "Papua Nugini",
+      "Duta Besar": "Okto Dorinus Manik",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Port Moresby",
+      "Merangkap": "Kepulauan Solomon"
+    },
+    {
+      "Perwakilan": "PBB di Jenewa",
+      "Duta Besar": "Sidharto Reza Suryodipuro",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Jenewa",
+      "Merangkap": "WTO"
+    },
+    {
+      "Perwakilan": "PBB di New York",
+      "Duta Besar": "Umar Hadi",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "New York",
+      "Merangkap": "ISA"
+    },
+    {
+      "Perwakilan": "Perbara",
+      "Duta Besar": "Derry Aman",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Jakarta",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Peru",
+      "Duta Besar": "Ricky Suhendar",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Lima",
+      "Merangkap": "Bolivia"
+    },
+    {
+      "Perwakilan": "Polandia",
+      "Duta Besar": "",
+      "Pelantikan": "",
+      "Kota kedudukan": "Warsawa",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Portugal",
+      "Duta Besar": "Susi Marleny Bachsin",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Lisabon",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Prancis",
+      "Duta Besar": "Mohamad Oemar",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Paris",
+      "Merangkap": "Andorra Monako UNESCO"
+    },
+    {
+      "Perwakilan": "Qatar",
+      "Duta Besar": "Syahda Guruh Langkah Samudera",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Doha",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Rumania",
+      "Duta Besar": "Meidyatama Suryodiningrat",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Bukares",
+      "Merangkap": "Moldova"
+    },
+    {
+      "Perwakilan": "Rusia",
+      "Duta Besar": "Jose Antonio Morato Tavares",
+      "Pelantikan": "26 Oktober 2020",
+      "Kota kedudukan": "Moskwa",
+      "Merangkap": "Belarus"
+    },
+    {
+      "Perwakilan": "Selandia Baru",
+      "Duta Besar": "Fientje Maritje Suebu",
+      "Pelantikan": "12 Januari 2022",
+      "Kota kedudukan": "Wellington",
+      "Merangkap": "Kepulauan Cook Niue Samoa Barat Tonga"
+    },
+    {
+      "Perwakilan": "Senegal",
+      "Duta Besar": "Ardian Wicaksono",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Dakar",
+      "Merangkap": "Gambia Guinea Guinea-Bissau Mali Pantai Gading Sierra Leone Tanjung Verde"
+    },
+    {
+      "Perwakilan": "Serbia",
+      "Duta Besar": "Andreano Erwin",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Beograd",
+      "Merangkap": "Montenegro"
+    },
+    {
+      "Perwakilan": "Singapura",
+      "Duta Besar": "Hotmangaraja Pandjaitan",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Singapura",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Slowakia",
+      "Duta Besar": "Rediyanto Heru Nurcahyo",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Bratislava",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Spanyol",
+      "Duta Besar": "Muhammad Najib",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Madrid",
+      "Merangkap": "UNWTO"
+    },
+    {
+      "Perwakilan": "Sri Lanka",
+      "Duta Besar": "Dewi Gustina Tobing",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Kolombo",
+      "Merangkap": "Maladewa"
+    },
+    {
+      "Perwakilan": "Sudan",
+      "Duta Besar": "Sunarko",
+      "Pelantikan": "12 Januari 2022",
+      "Kota kedudukan": "Khartoum",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Suriah",
+      "Duta Besar": "Lukman Hakim Siregar",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Damaskus",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Suriname",
+      "Duta Besar": "Agus Priyono",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Paramaribo",
+      "Merangkap": "Guyana CARICOM"
+    },
+    {
+      "Perwakilan": "Swedia",
+      "Duta Besar": "Yayan Ganda Hayat Mulyana",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Stockholm",
+      "Merangkap": "Latvia"
+    },
+    {
+      "Perwakilan": "Swiss",
+      "Duta Besar": "I Gede Ngurah Swajaya",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Bern",
+      "Merangkap": "Liechtenstein"
+    },
+    {
+      "Perwakilan": "Taiwan",
+      "Duta Besar": "Arif Sulistiyo",
+      "Pelantikan": "19 September 2024",
+      "Kota kedudukan": "Taipei",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Takhta Suci",
+      "Duta Besar": "Michael Trias Kuncahyono",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Roma",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Tanzania",
+      "Duta Besar": "Tri Yogo Jatmiko",
+      "Pelantikan": "17 November 2021",
+      "Kota kedudukan": "Dar es Salaam",
+      "Merangkap": "Burundi Rwanda"
+    },
+    {
+      "Perwakilan": "Thailand",
+      "Duta Besar": "Hari Prabowo",
+      "Pelantikan": "19 Desember 2025",
+      "Kota kedudukan": "Bangkok",
+      "Merangkap": "UNESCAP"
+    },
+    {
+      "Perwakilan": "Timor Leste",
+      "Duta Besar": "",
+      "Pelantikan": "",
+      "Kota kedudukan": "Dili",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Tiongkok",
+      "Duta Besar": "Djauhari Oratmangun",
+      "Pelantikan": "20 Februari 2018",
+      "Kota kedudukan": "Beijing",
+      "Merangkap": "Mongolia"
+    },
+    {
+      "Perwakilan": "Tunisia",
+      "Duta Besar": "Zuhairi Misrawi",
+      "Pelantikan": "17 November 2021",
+      "Kota kedudukan": "Tunis",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Turki",
+      "Duta Besar": "Achmad Rizal Purnama",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Ankara",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Uni Emirat Arab",
+      "Duta Besar": "Judha Nugraha",
+      "Pelantikan": "25 Agustus 2025",
+      "Kota kedudukan": "Abu Dhabi",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Ukraina",
+      "Duta Besar": "Arief Basalamah",
+      "Pelantikan": "26 Juni 2023",
+      "Kota kedudukan": "Kyiv",
+      "Merangkap": "Armenia Georgia"
+    },
+    {
+      "Perwakilan": "Uzbekistan",
+      "Duta Besar": "Siti Ruhaini Dzuhayatin",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Tashkent",
+      "Merangkap": "Kirgizstan"
+    },
+    {
+      "Perwakilan": "Venezuela",
+      "Duta Besar": "Fikry Cassidy",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Caracas",
+      "Merangkap": "Dominika Grenada Saint Lucia Saint Vincent dan Grenadine Trinidad dan Tobago"
+    },
+    {
+      "Perwakilan": "Vietnam",
+      "Duta Besar": "Adam Mulawarman Tugio",
+      "Pelantikan": "8 Oktober 2025",
+      "Kota kedudukan": "Hanoi",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Yordania",
+      "Duta Besar": "Ade Padmo Sarwono",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Amman",
+      "Merangkap": "Palestina"
+    },
+    {
+      "Perwakilan": "Yunani",
+      "Duta Besar": "Bebeb Abdul Kurnia Nugraha Djundjunan",
+      "Pelantikan": "25 Oktober 2021",
+      "Kota kedudukan": "Athena",
+      "Merangkap": ""
+    },
+    {
+      "Perwakilan": "Zimbabwe",
+      "Duta Besar": "Arief Hidayat",
+      "Pelantikan": "24 Maret 2025",
+      "Kota kedudukan": "Harare",
+      "Merangkap": "Zambia"
+    }
+  ],
+  "meta": {
+    "title": "Duta Besar Indonesia - Free Download",
+    "description": "Duta besar dan kepala perwakilan Indonesia di negara dan organisasi internasional: perwakilan, nama duta besar, tanggal pelantikan, kota kedudukan, dan negara yang dirangkap. Contains 99 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Duta Besar Indonesia | ListBase",
+    "seo_description": "Download Duta Besar Indonesia — 99 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 99 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
