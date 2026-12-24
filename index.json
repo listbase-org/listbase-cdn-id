@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-23T02:34:26.680Z",
-  "total_datasets": 733,
-  "total_records": 667205,
+  "generated": "2026-12-24T02:32:10.645Z",
+  "total_datasets": 734,
+  "total_records": 667370,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -8955,6 +8955,31 @@
         "xlsx": {
           "name": "id-lagu-anak_ID.xlsx",
           "size": 11599
+        }
+      }
+    },
+    {
+      "id": "id-lagu-banjar-menurut-pencipta",
+      "name": "Daftar Lagu-Lagu Banjar menurut Pencipta",
+      "category": "music",
+      "record_count": 165,
+      "columns": [
+        "song",
+        "composer",
+        "singer",
+        "note"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_pencipta_lagu-lagu_Banjar",
+      "updated": "2026-12",
+      "size": 22463,
+      "files": {
+        "csv": {
+          "name": "id-lagu-banjar-menurut-pencipta_ID.csv",
+          "size": 7940
+        },
+        "xlsx": {
+          "name": "id-lagu-banjar-menurut-pencipta_ID.xlsx",
+          "size": 11728
         }
       }
     },
