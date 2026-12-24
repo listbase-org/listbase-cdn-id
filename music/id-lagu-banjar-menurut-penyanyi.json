@@ -1,0 +1,726 @@
+{
+  "id": "id-lagu-banjar-menurut-penyanyi",
+  "name": "Daftar Lagu-Lagu Banjar menurut Penyanyi",
+  "title": "Daftar Lagu-Lagu Banjar menurut Penyanyi",
+  "description": "Daftar lagu-lagu Banjar (Kalimantan Selatan) yang dikelompokkan menurut penyanyi yang membawakannya, beserta penciptanya bila tercantum, menurut Wikipedia bahasa Indonesia.",
+  "category": "music",
+  "source": "https://id.wikipedia.org/wiki/Daftar_penyanyi_lagu-lagu_Banjar",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_penyanyi_lagu-lagu_Banjar",
+  "updated": "2026-12",
+  "record_count": 137,
+  "columns": [
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "composer",
+      "label": "Composer",
+      "type": "string"
+    },
+    {
+      "key": "singer",
+      "label": "Singer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "song": "Talambat Badatang",
+      "composer": "Syarifuddin, MS",
+      "singer": "Abdul Basid Ismail"
+    },
+    {
+      "song": "Pagat Kasih",
+      "composer": "Syarifuddin, MS",
+      "singer": "Abdul Basid Ismail"
+    },
+    {
+      "song": "Palihara Tanah Banyu",
+      "composer": "Syarifuddin, MS",
+      "singer": "Abdul Basid Ismail"
+    },
+    {
+      "song": "Do'a Gasan Uma",
+      "composer": "Syarifuddin, MS",
+      "singer": "Abdul Basid Ismail"
+    },
+    {
+      "song": "B u s u",
+      "composer": "A. Hamid",
+      "singer": "A. Hamid"
+    },
+    {
+      "song": "Siti Ropeah",
+      "composer": "",
+      "singer": "A. Hamid"
+    },
+    {
+      "song": "Kapala Pusing",
+      "composer": "",
+      "singer": "A. Hamid"
+    },
+    {
+      "song": "Salbiah",
+      "composer": "Arina Group",
+      "singer": "A. Ghani Samatha"
+    },
+    {
+      "song": "Badatang",
+      "composer": "Arina Group",
+      "singer": "A. Ghani Samatha"
+    },
+    {
+      "song": "Kambang Goyang",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "A. Ghani Samatha"
+    },
+    {
+      "song": "Kada Sakapur Sirih",
+      "composer": "A. Hamid",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Manuntut Janji",
+      "composer": "A. Hamid",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Cinta Tapatri",
+      "composer": "A. Hamid",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Jimus Barata",
+      "composer": "A. Hamid",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Maras Di Aku",
+      "composer": "",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Arbayah",
+      "composer": "",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Kada Sakapur Sirih",
+      "composer": "",
+      "singer": "Adhi Saladri"
+    },
+    {
+      "song": "Papadah",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Agus Achmadi"
+    },
+    {
+      "song": "Apo Kayan",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Agus Achmadi"
+    },
+    {
+      "song": "Tabuk Lubang",
+      "composer": "Udi S. / Rento Saky",
+      "singer": "Al Rizal"
+    },
+    {
+      "song": "Radio Dangdut",
+      "composer": "Udi S. / Ririn S. / Wahab Y.",
+      "singer": "Al Rizal"
+    },
+    {
+      "song": "Pacar Hanyar",
+      "composer": "Udi S. / Wahab Y.",
+      "singer": "Al Rizal"
+    },
+    {
+      "song": "Shalala Cinta",
+      "composer": "Udi S. / Ririn S.",
+      "singer": "Al Rizal"
+    },
+    {
+      "song": "Rosalinda",
+      "composer": "Udi S. / Ririn S.",
+      "singer": "Al Rizal"
+    },
+    {
+      "song": "Sambal Raman",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Pangeran Suriansyah",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Paris Barantai",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Damarwulan",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Curiak",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Oto Biru",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Diang Katinting",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Kambang Barenteng",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Di Hunjuran Mahakam",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Bismillah Kata Bamula",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Puhun Rambai",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Bagasing Balogo",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Anang Ardiansyah"
+    },
+    {
+      "song": "Suanang",
+      "composer": "Arina Group",
+      "singer": "Ani Purnama"
+    },
+    {
+      "song": "Raja Egal",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Penari Gandut",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Jasa Uma",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Panjarat Hati",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Maampar Sajadah",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Kasasahangan",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Nyanyian Sungai",
+      "composer": "A. Hamka",
+      "singer": "Arif Maulana"
+    },
+    {
+      "song": "Dayung Asmara",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Jalinan Cinta",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Boneka Cinta",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Saruan Sakampung",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Kisah Kelabu",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Kada Parcaya",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Cinta Kasih",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Watas Penantian",
+      "composer": "",
+      "singer": "Astiyan"
+    },
+    {
+      "song": "Musik Panting",
+      "composer": "Syarifuddin, MS",
+      "singer": "Ayib Khan"
+    },
+    {
+      "song": "Nasib Si Pandukuhan",
+      "composer": "Syarifuddin, MS",
+      "singer": "Ayib Khan"
+    },
+    {
+      "song": "Sarung Samarinda",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Dahneial"
+    },
+    {
+      "song": "Pagat Larangan",
+      "composer": "",
+      "singer": "Dedi Arman"
+    },
+    {
+      "song": "Si Panjang Balikat",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Deddy Pur"
+    },
+    {
+      "song": "Anak Pipit",
+      "composer": "Koleksi RB Surabaya",
+      "singer": "Deddy Pur"
+    },
+    {
+      "song": "Halin",
+      "composer": "Koleksi SR Banjarmasin",
+      "singer": "Deddy Pur"
+    },
+    {
+      "song": "Jawaban Karindangan",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Ranjang Wasi",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Minta Ikatan",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Tanda Babakti",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Oh Dimapa",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Kilau Utas",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Harta Warisan",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Bahambur Kambang",
+      "composer": "Nanang Irwan",
+      "singer": "Elly Tamala"
+    },
+    {
+      "song": "Jangan Malandau",
+      "composer": "",
+      "singer": "Emma Rahman"
+    },
+    {
+      "song": "Talanjur",
+      "composer": "Syarifuddin, MS",
+      "singer": "Emilia Agus"
+    },
+    {
+      "song": "Dandaman Banua",
+      "composer": "Syarifuddin, MS",
+      "singer": "Emilia Agus"
+    },
+    {
+      "song": "Sungai Martapura",
+      "composer": "Syarifuddin, MS",
+      "singer": "Emilia Agus"
+    },
+    {
+      "song": "Bahuma Surung",
+      "composer": "Syarifuddin, MS",
+      "singer": "Emilia Agus"
+    },
+    {
+      "song": "Managih Janji",
+      "composer": "Drs. Nurhasan, MM.",
+      "singer": "Emilia Borneo"
+    },
+    {
+      "song": "Anak Pipit",
+      "composer": "Hamiedan AC",
+      "singer": "Fenny Bauty"
+    },
+    {
+      "song": "Kaganangan Waktu di Pantai",
+      "composer": "Hamiedan Air Conditioner",
+      "singer": "Fenny Bauty"
+    },
+    {
+      "song": "Japin Rantauan",
+      "composer": "A. Hamid",
+      "singer": "Fitri"
+    },
+    {
+      "song": "Maronca-ronca",
+      "composer": "",
+      "singer": "Helda"
+    },
+    {
+      "song": "Dimapa Pang Lagi",
+      "composer": "",
+      "singer": "Helda"
+    },
+    {
+      "song": "Latifah",
+      "composer": "H. Anang Ardiansyah - Ayamudintifani",
+      "singer": "Helmy"
+    },
+    {
+      "song": "Ma Iwak",
+      "composer": "H. Anang Ardiansyah",
+      "singer": "Helmy"
+    },
+    {
+      "song": "Ampar-ampar Pisang",
+      "composer": "Hamiedan AC",
+      "singer": "Henny Purwonegoro"
+    },
+    {
+      "song": "Asam Pauh Dalima Pauh",
+      "composer": "Hamiedan AC",
+      "singer": "Henny Purwonegoro"
+    },
+    {
+      "song": "Ingat-Ingat",
+      "composer": "Udi S. / Rento Saky",
+      "singer": "Helvy Maryand"
+    },
+    {
+      "song": "Hahar Dahulu",
+      "composer": "Udi S. / Eko Saky",
+      "singer": "Helvy Maryand"
+    },
+    {
+      "song": "Diigut Cinta",
+      "composer": "Udi S. / Rento Saky / Wahab Y.",
+      "singer": "Helvy Maryand"
+    },
+    {
+      "song": "Ditikin Sadikit",
+      "composer": "Udi S. / Eko Saky",
+      "singer": "Helvy Maryand"
+    },
+    {
+      "song": "Marista",
+      "composer": "A. Hamid",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Balisah",
+      "composer": "A. Hamid",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Jimus Barata",
+      "composer": "A. Hamid",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Babuah Duka",
+      "composer": "",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Kawin Lari",
+      "composer": "",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Marista II",
+      "composer": "",
+      "singer": "Ita Riswana"
+    },
+    {
+      "song": "Manimang Bulan",
+      "composer": "",
+      "singer": "John Tralala"
+    },
+    {
+      "song": "Buruk Sikuan",
+      "composer": "",
+      "singer": "John Tralala"
+    },
+    {
+      "song": "Yun Apan Yun Nana",
+      "composer": "Hamiedan AC",
+      "singer": "Kadir Komdan"
+    },
+    {
+      "song": "Pantun Papadah",
+      "composer": "",
+      "singer": "Kalbiah"
+    },
+    {
+      "song": "Lasung Balenggang",
+      "composer": "",
+      "singer": "Kalbiah"
+    },
+    {
+      "song": "Jimat Japang",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Kuta Martapura",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Badatang",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Diang Kakamban Kuning",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Gingsi",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Ading Sayang",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Kamana Hilangnya",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Kada Kasampaian",
+      "composer": "",
+      "singer": "Khaidir Ali"
+    },
+    {
+      "song": "Sapu Tangan Babuncu Ampat",
+      "composer": "Zaini - Tabaneo Group",
+      "singer": "Lucy Koes Endang"
+    },
+    {
+      "song": "Tatangis",
+      "composer": "Hamiedan AC",
+      "singer": "Lucy Koes Endang"
+    },
+    {
+      "song": "Putri Junjung Buih",
+      "composer": "Hamka",
+      "singer": "Meggy Z"
+    },
+    {
+      "song": "Pesta Pantai Pagatan",
+      "composer": "Hamka",
+      "singer": "Meggy Z"
+    },
+    {
+      "song": "Banua Permata",
+      "composer": "Hamka",
+      "singer": "Meggy Z"
+    },
+    {
+      "song": "Damar Dua",
+      "composer": "A. Thamrin",
+      "singer": "Mila Karmila"
+    },
+    {
+      "song": "Pambatangan",
+      "composer": "Fadly Zour",
+      "singer": "Mila Karmila"
+    },
+    {
+      "song": "Ampat Lima",
+      "composer": "Anang Ardiansyah",
+      "singer": "Mila Karmila"
+    },
+    {
+      "song": "Singgah di Lanting",
+      "composer": "S. Hendro",
+      "singer": "Mila Karmila"
+    },
+    {
+      "song": "Ahui",
+      "composer": "Taboneo",
+      "singer": "Mila Karmila"
+    },
+    {
+      "song": "Taungut",
+      "composer": "",
+      "singer": "M. Aini"
+    },
+    {
+      "song": "Kaganangan",
+      "composer": "",
+      "singer": "M. Aini"
+    },
+    {
+      "song": "Galuh Langkar",
+      "composer": "",
+      "singer": "Nana"
+    },
+    {
+      "song": "Maskot Banua Banjar",
+      "composer": "",
+      "singer": "Nana"
+    },
+    {
+      "song": "Tali Kasih",
+      "composer": "",
+      "singer": "Nana"
+    },
+    {
+      "song": "Kota Saribu Sungai",
+      "composer": "",
+      "singer": "Nana"
+    },
+    {
+      "song": "Karindangan",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Batimung",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Bapukung",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Adat Kawin",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Oh Dimapa",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Takajut Rami",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Karindangan 2",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Cagar Batatai",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Balauk Mandai",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Tatarang Upih",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Tanah Bumbu",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Mantra Badatang",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Pasan Uma",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Kana Pamantang",
+      "composer": "Nanang Irwan",
+      "singer": "Nanang Irwan"
+    },
+    {
+      "song": "Maayun Anak",
+      "composer": "Syarifuddin, MS",
+      "singer": "Nasrullah,SE/ Annas"
+    },
+    {
+      "song": "Sisigan Sungai",
+      "composer": "Syarifuddin, MS",
+      "singer": "Nasrullah,SE/ Annas"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Lagu-Lagu Banjar menurut Penyanyi - Free Download",
+    "description": "Daftar lagu-lagu Banjar (Kalimantan Selatan) yang dikelompokkan menurut penyanyi yang membawakannya, beserta penciptanya bila tercantum, menurut Wikipedia bahasa Indonesia. Contains 137 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Lagu-Lagu Banjar menurut Penyanyi | ListBase",
+    "seo_description": "Download Daftar Lagu-Lagu Banjar menurut Penyanyi — 137 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 137 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_penyanyi_lagu-lagu_Banjar"
+    ]
+  }
+}
