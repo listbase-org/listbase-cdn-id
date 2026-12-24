@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-24T02:32:19.877Z",
-  "total_datasets": 735,
-  "total_records": 667507,
+  "generated": "2026-12-24T02:32:28.405Z",
+  "total_datasets": 736,
+  "total_records": 667531,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1254,6 +1254,32 @@
         "xlsx": {
           "name": "id-menteri-pendidikan-tinggi_ID.xlsx",
           "size": 7514
+        }
+      }
+    },
+    {
+      "id": "id-olimpiade-sains-nasional-edisi",
+      "name": "Daftar Edisi Olimpiade Sains Nasional Indonesia",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "edition",
+        "year",
+        "host_city",
+        "dates",
+        "overall_champion"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Olimpiade_Sains_Nasional_Indonesia",
+      "updated": "2026-12",
+      "size": 6915,
+      "files": {
+        "csv": {
+          "name": "id-olimpiade-sains-nasional-edisi_ID.csv",
+          "size": 2559
+        },
+        "xlsx": {
+          "name": "id-olimpiade-sains-nasional-edisi_ID.xlsx",
+          "size": 8062
         }
       }
     },
