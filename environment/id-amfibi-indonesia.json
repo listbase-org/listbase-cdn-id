@@ -1,0 +1,1010 @@
+{
+  "id": "id-amfibi-indonesia",
+  "name": "Daftar Amfibi di Indonesia",
+  "title": "Daftar Amfibi di Indonesia",
+  "description": "Daftar spesies amfibi di Indonesia beserta nama ilmiah, nama Indonesia, nama Inggris, status konservasi IUCN, dan ordo/kelompoknya.",
+  "category": "environment",
+  "source": "https://id.wikipedia.org/wiki/Daftar_amfibi_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_amfibi_di_Indonesia",
+  "updated": "2026-12",
+  "record_count": 137,
+  "columns": [
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "indonesian_name",
+      "label": "Indonesian Name",
+      "type": "string"
+    },
+    {
+      "key": "english_name",
+      "label": "English Name",
+      "type": "string"
+    },
+    {
+      "key": "conservation_status",
+      "label": "Conservation Status",
+      "type": "string"
+    },
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "scientific_name": "Lechriodus aganoposis",
+      "indonesian_name": "Mosinoub morobe",
+      "english_name": "Morobe cannibal frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Lechriodus melanopyga",
+      "indonesian_name": "Mosinoub wokan",
+      "english_name": "Wokan cannibal frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Lechriodus platyceps",
+      "indonesian_name": "Mosinoub arfak",
+      "english_name": "Arfak cannibal frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Philautus mjobergi",
+      "indonesian_name": "Katak berauk",
+      "english_name": "Murud Bubble-nest Frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Leptobrachella baluensis",
+      "indonesian_name": "Katak-serasah kinabalu",
+      "english_name": "Kinabalu litter frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Leptobrachella natunae",
+      "indonesian_name": "Katak-serasah natuna",
+      "english_name": "Natuna litter frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Leptobrachella serasanae",
+      "indonesian_name": "Katak-serasah serasan",
+      "english_name": "Striped litter frog",
+      "conservation_status": "NT",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Leptobrachium hendricksoni",
+      "indonesian_name": "Bangkong-serasah totol",
+      "english_name": "Spotted litter frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Leptobrachium nigrops",
+      "indonesian_name": "Bangkong-serasah mata-hitam",
+      "english_name": "Black-eyed litter frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Megophrys montana",
+      "indonesian_name": "Katak-tanduk jawa",
+      "english_name": "Javan horned frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenophrys aceras",
+      "indonesian_name": "Katak-tanduk melayu",
+      "english_name": "Perak horned frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Choerophryne laurini",
+      "indonesian_name": "Rosua wandamen",
+      "english_name": "Wanndamen albericus frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Choerophryne variegata",
+      "indonesian_name": "Rosua biasa",
+      "english_name": "Common rainforest frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Polypedates pseudotilophus",
+      "indonesian_name": "Katak-pohon kuping jawa",
+      "english_name": "False file-eared tree frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Asterophrys turpicola",
+      "indonesian_name": "Katak-belukar papua",
+      "english_name": "New Guinean bush frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Asterophrys basipalmata",
+      "indonesian_name": "Kako tawarin",
+      "english_name": "Tawarin land frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Asterophrys turpicola",
+      "indonesian_name": "Kako puncak jaya",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Asterophrys kosarek",
+      "indonesian_name": "Kako kosarek",
+      "english_name": "Kosarek land frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Asterophrys macrorhyncha",
+      "indonesian_name": "Kako sougb",
+      "english_name": "Manikion land frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula derongo",
+      "indonesian_name": "Kako-lumpur baliem",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Duttaphrynus totol",
+      "indonesian_name": "Bangkong-buduk totol",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Duttaphrynus melanostictus",
+      "indonesian_name": "Bangkong-buduk kolong",
+      "english_name": "Asian common toad",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Duttaphrynus valhallae",
+      "indonesian_name": "Bangkong-buduk pulo weh",
+      "english_name": "Pulo weh toad",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Duttaphrynus sumatranus",
+      "indonesian_name": "Bangkong-buduk lubuk selasi",
+      "english_name": "Sumatran toad",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Glyphoglossus brooksii",
+      "indonesian_name": "Belengkok kerinci",
+      "english_name": "Brook's squat frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Glyphoglossus volzi",
+      "indonesian_name": "Belengkok kalimantan",
+      "english_name": "Sarawak squat frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops boettgeri",
+      "indonesian_name": "Lotu galela",
+      "english_name": "Boettger's callulops frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops dubius",
+      "indonesian_name": "Lotu maluku",
+      "english_name": "Moluccan callulops frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops fuscus",
+      "indonesian_name": "Lotu coklat",
+      "english_name": "Brown callulops frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops kopsteini",
+      "indonesian_name": "Lotu sanana",
+      "english_name": "Kopstein's callulops frog",
+      "conservation_status": "EN",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops personatus",
+      "indonesian_name": "Lotu maprik",
+      "english_name": "Maprik callulops frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Callulops robustus",
+      "indonesian_name": "Lotu papua",
+      "english_name": "Robust callulops frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Chaperina fusca",
+      "indonesian_name": "Katak perut-jagung",
+      "english_name": "Saffron bellied frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Choerophryne proboscidea",
+      "indonesian_name": "Katak bekantan",
+      "english_name": "Proboscis mountain frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cophixalus balbus",
+      "indonesian_name": "Krokro gagap",
+      "english_name": "Stuttering rainforest frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cophixalus biroi",
+      "indonesian_name": "Krokro taritatu",
+      "english_name": "Sattleberg rainforest frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cophixalus montanus",
+      "indonesian_name": "Krokro gunung",
+      "english_name": "Mountain rainforest frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cophixalus tetzlaffi",
+      "indonesian_name": "Krokro fakfak",
+      "english_name": "Fakfak rainforest frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula exspectata",
+      "indonesian_name": "Mankenken yapen",
+      "english_name": "Yapen mehely frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula major",
+      "indonesian_name": "Mankenken besar",
+      "english_name": "Great mehely frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula obsti",
+      "indonesian_name": "Mankenken wondiwoi",
+      "english_name": "Wondiwoi mehely frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula pipiens",
+      "indonesian_name": "Mankenken wirui",
+      "english_name": "Wirui mehely frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Copiula tyleri",
+      "indonesian_name": "Mankenken sepik",
+      "english_name": "Sepik mehely frog",
+      "conservation_status": "CC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Gastrophrynoides borneensis",
+      "indonesian_name": "Katak-lepuh kalimantan",
+      "english_name": "Borneo narrowmouth frog",
+      "conservation_status": "CC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus nigrinus",
+      "indonesian_name": "Mawata hitam",
+      "english_name": "Black mawatta-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus picoides",
+      "indonesian_name": "Mawata wandamen",
+      "english_name": "Wandamen mawatta-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus rufescens",
+      "indonesian_name": "Mawata merah",
+      "english_name": "Red mawatta-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus sextus",
+      "indonesian_name": "Mawata nabire",
+      "english_name": "Nabire mawatta-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus tetraphonus",
+      "indonesian_name": "Mawata pancanada",
+      "english_name": "Four-note mawatta-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Hylophorbus wondiwoi",
+      "indonesian_name": "Mawata wondiwoi",
+      "english_name": "Wondiwoi mawatta-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Kalophrynus bunguranus",
+      "indonesian_name": "Perentong keriput",
+      "english_name": "Indonesian grainy-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Kalophrynus heterochirus",
+      "indonesian_name": "Perentong beragam",
+      "english_name": "Variable sticky-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Kalophrynus minusculus",
+      "indonesian_name": "Perentong kecil",
+      "english_name": "Small sticky-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Kalophrynus subterrestris",
+      "indonesian_name": "Perentong gorong-gorong",
+      "english_name": "Burrowing grainy-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Kaloula baleata",
+      "indonesian_name": "Belentung",
+      "english_name": "Muller's narrowmouth toad",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Mantophryne lateralis",
+      "indonesian_name": "Katak hitam viktoria",
+      "english_name": "Victoria archipelago frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Microhyla palmipes",
+      "indonesian_name": "Percil berselaput",
+      "english_name": "Palmated Chorus Frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Microhyla superciliaris",
+      "indonesian_name": "Percil melayu",
+      "english_name": "Batu Cave Rice Frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne riyantoi",
+      "indonesian_name": "Obusi berselaput",
+      "english_name": "Mekongga cross-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne albopunctata",
+      "indonesian_name": "Obusi totol-putih",
+      "english_name": "White-dotted cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne asplenicola",
+      "indonesian_name": "Obusi pakis-haji",
+      "english_name": "Nestfern cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne atrigularis",
+      "indonesian_name": "Obusi bertatah",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne biroi",
+      "indonesian_name": "Obusi dobonsoro",
+      "english_name": "New Guinea cross-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne brevicrus",
+      "indonesian_name": "Obusi habema",
+      "english_name": "Habbema-lake cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne celebensis",
+      "indonesian_name": "Obusi sulawesi",
+      "english_name": "Celebes cross-frog",
+      "conservation_status": "VU",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne clamata",
+      "indonesian_name": "Obusi bising",
+      "english_name": "Noisy cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne crucifer",
+      "indonesian_name": "Obusi biasa",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne flava",
+      "indonesian_name": "Obusi kuning",
+      "english_name": "Yellowish cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne idenburgensis",
+      "indonesian_name": "Obusi pilimsit",
+      "english_name": "Idenburg's cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne jeffersoniana",
+      "indonesian_name": "Obusi komodo",
+      "english_name": "Komodo cross-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne kapisa",
+      "indonesian_name": "Obusi rawa",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne minuta",
+      "indonesian_name": "Obusi kecil",
+      "english_name": "Small cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne moluccensis",
+      "indonesian_name": "Obusi maluku",
+      "english_name": "Moluccan cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne parkeri",
+      "indonesian_name": "Obusi hutan-sagu",
+      "english_name": "Parker cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne pseudasplenicola",
+      "indonesian_name": "Obusi iras-iras",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne rookmakeri",
+      "indonesian_name": "Obusi flores",
+      "english_name": "Flores cross-frog",
+      "conservation_status": "EN",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne sibilans",
+      "indonesian_name": "Obusi siul",
+      "english_name": "Whistling cross-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Oreophryne unicolor",
+      "indonesian_name": "Obusi polos",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Sphenophryne brevicrus",
+      "indonesian_name": "Kabanem kecil",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Sphenophryne cornuta",
+      "indonesian_name": "Kabanem biasa",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Sphenophryne schlaginhaufeni",
+      "indonesian_name": "Kabanem schlaginhaufen",
+      "english_name": "Schlaginhaufen's land horned-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Pulchrana siberu",
+      "indonesian_name": "Katak-pulau siberut",
+      "english_name": "Siberut island frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina anorbis",
+      "indonesian_name": "Jefan mamberamo",
+      "english_name": "Fly river fanged-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina arfakiana",
+      "indonesian_name": "Jefan arfak",
+      "english_name": "Arfak fanged-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina macrops",
+      "indonesian_name": "Jefan besar",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina multisica",
+      "indonesian_name": "Jefan monggona",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina obesa",
+      "indonesian_name": "Jefan gempal",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina adisca",
+      "indonesian_name": "Jefan gorong-gorong",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina bouwensi",
+      "indonesian_name": "Jefan merak",
+      "english_name": "Ocellated snouted frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina eiponis",
+      "indonesian_name": "Jefan eipomek",
+      "english_name": "Eipomek snouted-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina mimima",
+      "indonesian_name": "Jefan kecil",
+      "english_name": "-",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Xenorhina oxycephala",
+      "indonesian_name": "Jefan kepala-tajam",
+      "english_name": "Sharp-headed snouted-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Chiromantis nauli",
+      "indonesian_name": "Bencok nauli",
+      "english_name": "Nauli bubble-nest frog",
+      "conservation_status": "EN",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Chiromantis baladika",
+      "indonesian_name": "Bencok sumatra",
+      "english_name": "Sumatran bubble-nest frog",
+      "conservation_status": "NT",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Chiromantis trilaksonoi",
+      "indonesian_name": "Bencok sawah",
+      "english_name": "Paddy-field bubble-nest frog",
+      "conservation_status": "EN",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Fejervarya iskandari",
+      "indonesian_name": "Bangkong sukabumi",
+      "english_name": "Sukabumi wart-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Fejervarya verruculosa",
+      "indonesian_name": "Bangkong sunda",
+      "english_name": "Sundas wart-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Huia masonii",
+      "indonesian_name": "Kongkang-jeram jawa",
+      "english_name": "Javan torrent-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Huia modigliani",
+      "indonesian_name": "Kongkang-jeram kerinci",
+      "english_name": "Kerinci torrent-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Huia sumatrana",
+      "indonesian_name": "Kongkang-jeram sumatra",
+      "english_name": "Sumatran torrent-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes arathooni",
+      "indonesian_name": "Katak-kutil djikoro",
+      "english_name": "Djikoro wart-frog",
+      "conservation_status": "VU",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes asperatus",
+      "indonesian_name": "Katak purut",
+      "english_name": "Rough-backed frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes blythii",
+      "indonesian_name": "Katak-gembong biasa",
+      "english_name": "Blyth's river frog",
+      "conservation_status": "NT",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes dammermani",
+      "indonesian_name": "Katak-kutil sumbawa",
+      "english_name": "Dammerman's wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes finchi",
+      "indonesian_name": "Katak-kutil sabah",
+      "english_name": "Finch's wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes grunniens",
+      "indonesian_name": "Katak-kutil ambon",
+      "english_name": "Amboina wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes heinrichi",
+      "indonesian_name": "Katak-kutil dumoga",
+      "english_name": "-",
+      "conservation_status": "VU",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes kadarsani",
+      "indonesian_name": "Katak-kutil lembata",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes kenepaiensis",
+      "indonesian_name": "Katak-kutil kenepai",
+      "english_name": "Kenepai wart frog",
+      "conservation_status": "VU",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes macrodon",
+      "indonesian_name": "Katak-gembong bertaring",
+      "english_name": "Fanged river frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes malesianus",
+      "indonesian_name": "Katak-gembong melayu",
+      "english_name": "Malay river frog",
+      "conservation_status": "NT",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes microdiscus",
+      "indonesian_name": "Katak-kutil kerdil",
+      "english_name": "Dwarf wart-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes microtympanum",
+      "indonesian_name": "Katak-kutil sulawesi",
+      "english_name": "Celebes wart frog",
+      "conservation_status": "EN",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes modestus",
+      "indonesian_name": "Katak-kutil maluku",
+      "english_name": "Moluccan wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes rhacodus",
+      "indonesian_name": "Katak-kutil pohon",
+      "english_name": "-",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes shompenorum",
+      "indonesian_name": "Katak-kutil nikobar",
+      "english_name": "Shompen wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Limnonectes tweediei",
+      "indonesian_name": "Katak-kutil ulu-kali",
+      "english_name": "Tweedie's wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Meristogenys kinabaluensis",
+      "indonesian_name": "Kongkang-jeram kinabalu",
+      "english_name": "Kinabalu wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Meristogenys phaeomerus",
+      "indonesian_name": "Kongkang-jeram kapit",
+      "english_name": "Kapit wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Meristogenys poecilus",
+      "indonesian_name": "Kongkang-jeram kalimantan",
+      "english_name": "Malay borneo wart frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Occidozyga celebensis",
+      "indonesian_name": "Bancet sulawesi",
+      "english_name": "Celebes puddle frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Occidozyga floresiana",
+      "indonesian_name": "Bancet flores",
+      "english_name": "Flores puddle frog",
+      "conservation_status": "VU",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Occidozyga semipalmata",
+      "indonesian_name": "Bancet lowah",
+      "english_name": "Lowah puddle frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Occidozyga sumatrana",
+      "indonesian_name": "Bancet rawa",
+      "english_name": "Sumatran puddle frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer batantae",
+      "indonesian_name": "Sodofa batanta",
+      "english_name": "Batanta wrinkled ground-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer bimaculatus",
+      "indonesian_name": "Sodofa wondiwoi",
+      "english_name": "Wondiwoi wrinkled ground-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer cheesmanae",
+      "indonesian_name": "Sodofa dofonsoro",
+      "english_name": "Cheesman's wrinkled ground-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer cryptotis",
+      "indonesian_name": "Sodofa utowa",
+      "english_name": "Utowa wrinkled ground-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer papuensis",
+      "indonesian_name": "Sodofa papua",
+      "english_name": "Papuan wrinkled ground-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Cornufer punctata",
+      "indonesian_name": "Sodofa totol",
+      "english_name": "Dotted wrinkled ground-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana arfaki",
+      "indonesian_name": "Lepang arfak",
+      "english_name": "Arfak mountain-frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana aurata",
+      "indonesian_name": "Lepang emas",
+      "english_name": "Golden mountain-frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana alberti",
+      "indonesian_name": "Lepang nusa tenggara",
+      "english_name": "Lesser sundas frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana florensis",
+      "indonesian_name": "Lepang flores",
+      "english_name": "Floresian frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana garritor",
+      "indonesian_name": "Lepang eilogo",
+      "english_name": "Eilogo state frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana grisea",
+      "indonesian_name": "Lepang gunung",
+      "english_name": "Went mountain frog",
+      "conservation_status": "DD",
+      "order": "Anura"
+    },
+    {
+      "scientific_name": "Papurana jimiensis",
+      "indonesian_name": "Lepang jimi",
+      "english_name": "Jimi river frog",
+      "conservation_status": "LC",
+      "order": "Anura"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Amfibi di Indonesia - Free Download",
+    "description": "Daftar spesies amfibi di Indonesia beserta nama ilmiah, nama Indonesia, nama Inggris, status konservasi IUCN, dan ordo/kelompoknya. Contains 137 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Amfibi di Indonesia | ListBase",
+    "seo_description": "Download Daftar Amfibi di Indonesia — 137 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 137 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_amfibi_di_Indonesia"
+    ]
+  }
+}
