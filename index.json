@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-25T02:17:12.464Z",
-  "total_datasets": 737,
-  "total_records": 667754,
+  "generated": "2026-12-25T02:17:21.566Z",
+  "total_datasets": 738,
+  "total_records": 668873,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -8109,6 +8109,32 @@
         "xlsx": {
           "name": "id-bahasa-terancam-di-indonesia_ID.xlsx",
           "size": 9535
+        }
+      }
+    },
+    {
+      "id": "id-kata-serapan-bahasa-arab",
+      "name": "Daftar Kata Serapan dari Bahasa Arab dalam Bahasa Indonesia",
+      "category": "language",
+      "record_count": 1119,
+      "columns": [
+        "word",
+        "origin",
+        "group",
+        "letter",
+        "entry"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_kata_serapan_dari_bahasa_Arab_dalam_bahasa_Indonesia",
+      "updated": "2026-12",
+      "size": 198931,
+      "files": {
+        "csv": {
+          "name": "id-kata-serapan-bahasa-arab_ID.csv",
+          "size": 92949
+        },
+        "xlsx": {
+          "name": "id-kata-serapan-bahasa-arab_ID.xlsx",
+          "size": 49730
         }
       }
     },
