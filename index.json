@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-24T02:32:28.405Z",
-  "total_datasets": 736,
-  "total_records": 667531,
+  "generated": "2026-12-25T02:17:12.464Z",
+  "total_datasets": 737,
+  "total_records": 667754,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -16588,6 +16588,29 @@
         "xlsx": {
           "name": "id-ikan-air-tawar-endemik-indonesia_ID.xlsx",
           "size": 21515
+        }
+      }
+    },
+    {
+      "id": "id-ilmuwan-indonesia",
+      "name": "Daftar Ilmuwan Indonesia",
+      "category": "science",
+      "record_count": 223,
+      "columns": [
+        "name",
+        "field"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_ilmuwan_Indonesia",
+      "updated": "2026-12",
+      "size": 17657,
+      "files": {
+        "csv": {
+          "name": "id-ilmuwan-indonesia_ID.csv",
+          "size": 6701
+        },
+        "xlsx": {
+          "name": "id-ilmuwan-indonesia_ID.xlsx",
+          "size": 11626
         }
       }
     },
