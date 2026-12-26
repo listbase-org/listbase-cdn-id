@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-25T02:17:30.265Z",
-  "total_datasets": 739,
-  "total_records": 669010,
+  "generated": "2026-12-26T02:36:36.942Z",
+  "total_datasets": 740,
+  "total_records": 669018,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -18526,6 +18526,30 @@
         "xlsx": {
           "name": "id-hari-penting_ID.xlsx",
           "size": 20174
+        }
+      }
+    },
+    {
+      "id": "id-hari-raya-hindu",
+      "name": "Daftar Hari Raya Hindu di Indonesia",
+      "category": "time",
+      "record_count": 8,
+      "columns": [
+        "nama_hari_raya",
+        "tanggal_2025",
+        "deskripsi"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_Hari_Raya_Hindu_di_Indonesia",
+      "updated": "2026-12",
+      "size": 2954,
+      "files": {
+        "csv": {
+          "name": "id-hari-raya-hindu_ID.csv",
+          "size": 889
+        },
+        "xlsx": {
+          "name": "id-hari-raya-hindu_ID.xlsx",
+          "size": 7266
         }
       }
     },
