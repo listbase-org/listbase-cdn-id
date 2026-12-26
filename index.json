@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-26T02:36:36.942Z",
-  "total_datasets": 740,
-  "total_records": 669018,
+  "generated": "2026-12-26T02:36:46.991Z",
+  "total_datasets": 741,
+  "total_records": 669366,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -560,6 +560,35 @@
         "xlsx": {
           "name": "id-lembaga-amil-zakat_ID.xlsx",
           "size": 9400
+        }
+      }
+    },
+    {
+      "id": "id-marga-batak",
+      "name": "Daftar marga Batak",
+      "category": "culture",
+      "record_count": 348,
+      "columns": [
+        "nama_marga",
+        "angkola",
+        "karo",
+        "mandailing",
+        "pakpak",
+        "simalungun",
+        "toba",
+        "keterangan"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_marga_Batak",
+      "updated": "2026-12",
+      "size": 82599,
+      "files": {
+        "csv": {
+          "name": "id-marga-batak_ID.csv",
+          "size": 24814
+        },
+        "xlsx": {
+          "name": "id-marga-batak_ID.xlsx",
+          "size": 18741
         }
       }
     },
