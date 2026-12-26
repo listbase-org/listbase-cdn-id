@@ -1,0 +1,250 @@
+{
+  "id": "id-kejaksaan-tinggi",
+  "name": "Daftar Kejaksaan Tinggi di Indonesia",
+  "title": "Daftar Kejaksaan Tinggi di Indonesia",
+  "description": "Daftar Kejaksaan Tinggi di Indonesia beserta wilayah hukum, lokasi kantor, dan situs web.",
+  "category": "law",
+  "source": "https://id.wikipedia.org/wiki/Kejaksaan_Tinggi",
+  "source_url": "https://id.wikipedia.org/wiki/Kejaksaan_Tinggi",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "nama",
+      "label": "Nama",
+      "type": "string"
+    },
+    {
+      "key": "wilayah_hukum",
+      "label": "Wilayah Hukum",
+      "type": "string"
+    },
+    {
+      "key": "kantor",
+      "label": "Kantor",
+      "type": "string"
+    },
+    {
+      "key": "situs_web",
+      "label": "Situs Web",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nama": "Kejaksaan Tinggi Aceh",
+      "wilayah_hukum": "Aceh",
+      "kantor": "Banda Aceh",
+      "situs_web": "kejati-aceh.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sumatera Utara",
+      "wilayah_hukum": "Sumatera Utara",
+      "kantor": "Medan",
+      "situs_web": "kejati-sumaterautara.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sumatera Barat",
+      "wilayah_hukum": "Sumatera Barat",
+      "kantor": "Padang",
+      "situs_web": "kejati-sumaterabarat.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Riau",
+      "wilayah_hukum": "Riau",
+      "kantor": "Pekanbaru",
+      "situs_web": "kejati-riau.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kepulauan Riau",
+      "wilayah_hukum": "Kepulauan Riau",
+      "kantor": "Tanjung Pinang",
+      "situs_web": ""
+    },
+    {
+      "nama": "Kejaksaan Tinggi Jambi",
+      "wilayah_hukum": "Jambi",
+      "kantor": "Kota Jambi",
+      "situs_web": "kejati-jambi.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Bengkulu",
+      "wilayah_hukum": "Bengkulu",
+      "kantor": "Kota Bengkulu",
+      "situs_web": "kejati-bengkulu.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sumatera Selatan",
+      "wilayah_hukum": "Sumatera Selatan",
+      "kantor": "Palembang",
+      "situs_web": ""
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kepulauan Bangka Belitung",
+      "wilayah_hukum": "Kepulauan Bangka Belitung",
+      "kantor": "Bangka Tengah",
+      "situs_web": ""
+    },
+    {
+      "nama": "Kejaksaan Tinggi Lampung",
+      "wilayah_hukum": "Lampung",
+      "kantor": "Kota Bandar Lampung",
+      "situs_web": "kejati-lampung.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Daerah Khusus Jakarta",
+      "wilayah_hukum": "Daerah Khusus Jakarta",
+      "kantor": "Jakarta Selatan",
+      "situs_web": "kejati-dkijakarta.kejaksaan.info"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Banten",
+      "wilayah_hukum": "Banten",
+      "kantor": "Serang",
+      "situs_web": "kejati-banten.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Jawa Barat",
+      "wilayah_hukum": "Jawa Barat",
+      "kantor": "Bandung",
+      "situs_web": "kejati-jawabarat.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Jawa Tengah",
+      "wilayah_hukum": "Jawa Tengah",
+      "kantor": "Semarang",
+      "situs_web": "kejati-jawatengah.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Daerah Istimewa Yogyakarta",
+      "wilayah_hukum": "Daerah Istimewa Yogyakarta",
+      "kantor": "Kota Yogyakarta",
+      "situs_web": "kejati-diy.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Jawa Timur",
+      "wilayah_hukum": "Jawa Timur",
+      "kantor": "Surabaya",
+      "situs_web": "kejati-jatim.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kalimantan Barat",
+      "wilayah_hukum": "Kalimantan Barat",
+      "kantor": "Pontianak",
+      "situs_web": "kejati-kalbar.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kalimantan Tengah",
+      "wilayah_hukum": "Kalimantan Tengah",
+      "kantor": "Palangka Raya",
+      "situs_web": "kejati-kalimantantengah.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kalimantan Selatan",
+      "wilayah_hukum": "Kalimantan Selatan",
+      "kantor": "Banjarmasin",
+      "situs_web": "kejati-kalimantanselatan.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kalimantan Timur",
+      "wilayah_hukum": "Kalimantan Timur",
+      "kantor": "Samarinda",
+      "situs_web": "kejati-kaltim.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Kalimantan Utara",
+      "wilayah_hukum": "Kalimantan Utara",
+      "kantor": "Tanjung Selor",
+      "situs_web": ""
+    },
+    {
+      "nama": "Kejaksaan Tinggi Bali",
+      "wilayah_hukum": "Bali",
+      "kantor": "Denpasar",
+      "situs_web": "kejati-bali.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Nusa Tenggara Barat",
+      "wilayah_hukum": "Nusa Tenggara Barat",
+      "kantor": "Mataram",
+      "situs_web": "kejati-ntb.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Nusa Tenggara Timur",
+      "wilayah_hukum": "Nusa Tenggara Timur",
+      "kantor": "Kupang",
+      "situs_web": ""
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sulawesi Utara",
+      "wilayah_hukum": "Sulawesi Utara",
+      "kantor": "Manado",
+      "situs_web": "kejati-sulawesiutara.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Gorontalo",
+      "wilayah_hukum": "Gorontalo",
+      "kantor": "Bone Bolango",
+      "situs_web": "kejati-gorontalo.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sulawesi Tengah",
+      "wilayah_hukum": "Sulawesi Tengah",
+      "kantor": "Palu",
+      "situs_web": "kejati-sulteng.kejaksaan.info"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sulawesi Tenggara",
+      "wilayah_hukum": "Sulawesi Tenggara",
+      "kantor": "Kendari",
+      "situs_web": "kejati-sultra.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sulawesi Selatan",
+      "wilayah_hukum": "Sulawesi Selatan",
+      "kantor": "Makassar",
+      "situs_web": "kejati-sulawesiselatan.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Sulawesi Barat",
+      "wilayah_hukum": "Sulawesi Barat",
+      "kantor": "Mamuju",
+      "situs_web": "kejati-sulawesibarat.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Maluku Utara",
+      "wilayah_hukum": "Maluku Utara",
+      "kantor": "Ternate",
+      "situs_web": "kejati-malut.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Maluku",
+      "wilayah_hukum": "Maluku",
+      "kantor": "Ambon",
+      "situs_web": "kejati-maluku.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Papua Barat",
+      "wilayah_hukum": "Papua Barat",
+      "kantor": "Manokwari",
+      "situs_web": "kejati-papuabarat.kejaksaan.go.id"
+    },
+    {
+      "nama": "Kejaksaan Tinggi Papua",
+      "wilayah_hukum": "Papua",
+      "kantor": "Jayapura",
+      "situs_web": "kejati-papua.kejaksaan.go.id"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Kejaksaan Tinggi di Indonesia - Free Download",
+    "description": "Daftar Kejaksaan Tinggi di Indonesia beserta wilayah hukum, lokasi kantor, dan situs web. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Kejaksaan Tinggi di Indonesia | ListBase",
+    "seo_description": "Download Daftar Kejaksaan Tinggi di Indonesia — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Kejaksaan_Tinggi"
+    ]
+  }
+}
