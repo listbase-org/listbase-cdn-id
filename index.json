@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-26T02:36:56.702Z",
-  "total_datasets": 742,
-  "total_records": 669400,
+  "generated": "2026-12-28T02:18:49.973Z",
+  "total_datasets": 743,
+  "total_records": 669422,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -7406,6 +7406,30 @@
         "xlsx": {
           "name": "id-angka-harapan-hidup-indonesia_ID.xlsx",
           "size": 6990
+        }
+      }
+    },
+    {
+      "id": "id-institusi-kesehatan-advent",
+      "name": "Daftar Institusi Kesehatan Advent di Indonesia",
+      "category": "health",
+      "record_count": 22,
+      "columns": [
+        "name",
+        "address",
+        "type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3910,
+      "files": {
+        "csv": {
+          "name": "id-institusi-kesehatan-advent_ID.csv",
+          "size": 1253
+        },
+        "xlsx": {
+          "name": "id-institusi-kesehatan-advent_ID.xlsx",
+          "size": 7277
         }
       }
     },
