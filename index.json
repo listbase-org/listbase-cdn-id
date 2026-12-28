@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-28T02:18:49.973Z",
-  "total_datasets": 743,
-  "total_records": 669422,
+  "generated": "2026-12-28T02:18:59.343Z",
+  "total_datasets": 744,
+  "total_records": 669439,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -8086,6 +8086,29 @@
         "xlsx": {
           "name": "id-taman-makam-pahlawan_ID.xlsx",
           "size": 17464
+        }
+      }
+    },
+    {
+      "id": "id-tempat-bersejarah-nasional",
+      "name": "Daftar Nasional Tempat Bersejarah di Indonesia",
+      "category": "history",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "location"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2459,
+      "files": {
+        "csv": {
+          "name": "id-tempat-bersejarah-nasional_ID.csv",
+          "size": 507
+        },
+        "xlsx": {
+          "name": "id-tempat-bersejarah-nasional_ID.xlsx",
+          "size": 7098
         }
       }
     },
