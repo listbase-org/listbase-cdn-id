@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-28T02:18:59.343Z",
-  "total_datasets": 744,
-  "total_records": 669439,
+  "generated": "2026-12-28T02:19:07.881Z",
+  "total_datasets": 745,
+  "total_records": 669487,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "environment",
@@ -1630,6 +1630,32 @@
         "xlsx": {
           "name": "id-festival-film-indonesia_ID.xlsx",
           "size": 7649
+        }
+      }
+    },
+    {
+      "id": "id-film-animasi-indonesia",
+      "name": "Daftar Film Animasi Indonesia",
+      "category": "entertainment",
+      "record_count": 48,
+      "columns": [
+        "release_year",
+        "title",
+        "studio",
+        "animation_type",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9916,
+      "files": {
+        "csv": {
+          "name": "id-film-animasi-indonesia_ID.csv",
+          "size": 3326
+        },
+        "xlsx": {
+          "name": "id-film-animasi-indonesia_ID.xlsx",
+          "size": 9002
         }
       }
     },
