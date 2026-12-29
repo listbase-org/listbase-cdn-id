@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-28T02:19:07.881Z",
-  "total_datasets": 745,
-  "total_records": 669487,
+  "generated": "2026-12-29T02:25:05.123Z",
+  "total_datasets": 746,
+  "total_records": 669509,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -17549,6 +17549,31 @@
         "xlsx": {
           "name": "id-daftar-olahraga_ID.xlsx",
           "size": 10975
+        }
+      }
+    },
+    {
+      "id": "id-juara-liga-bola-basket",
+      "name": "Juara Liga Bola Basket Indonesia",
+      "category": "sports",
+      "record_count": 22,
+      "columns": [
+        "season",
+        "champion",
+        "final_result",
+        "runner_up"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Liga_Bola_Basket_Indonesia",
+      "updated": "2026-12",
+      "size": 5052,
+      "files": {
+        "csv": {
+          "name": "id-juara-liga-bola-basket_ID.csv",
+          "size": 1563
+        },
+        "xlsx": {
+          "name": "id-juara-liga-bola-basket_ID.xlsx",
+          "size": 7593
         }
       }
     },
