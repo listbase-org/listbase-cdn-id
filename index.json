@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-29T02:25:05.123Z",
-  "total_datasets": 746,
-  "total_records": 669509,
+  "generated": "2026-12-29T02:25:17.047Z",
+  "total_datasets": 747,
+  "total_records": 669527,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -1039,6 +1039,34 @@
         "xlsx": {
           "name": "id-orang-terkaya-indonesia-forbes-2025_ID.xlsx",
           "size": 8175
+        }
+      }
+    },
+    {
+      "id": "id-pdb-menurut-lapangan-usaha",
+      "name": "Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023)",
+      "category": "economy",
+      "record_count": 18,
+      "columns": [
+        "economic_group",
+        "sector",
+        "value_2022_trillion_idr",
+        "value_2023_trillion_idr",
+        "constant_growth",
+        "gdp_contribution_2023",
+        "group_gdp_contribution_2023"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Ekonomi_Indonesia",
+      "updated": "2026-12",
+      "size": 7577,
+      "files": {
+        "csv": {
+          "name": "id-pdb-menurut-lapangan-usaha_ID.csv",
+          "size": 1649
+        },
+        "xlsx": {
+          "name": "id-pdb-menurut-lapangan-usaha_ID.xlsx",
+          "size": 8032
         }
       }
     },

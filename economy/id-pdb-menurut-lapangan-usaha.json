@@ -1,0 +1,223 @@
+{
+  "id": "id-pdb-menurut-lapangan-usaha",
+  "name": "Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023)",
+  "title": "Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023)",
+  "description": "Nilai PDB Indonesia menurut lapangan usaha dalam triliun rupiah pada 2022 dan 2023, serta pertumbuhan dan kontribusi terhadap PDB.",
+  "category": "economy",
+  "source": "https://id.wikipedia.org/wiki/Ekonomi_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Ekonomi_Indonesia",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "economic_group",
+      "label": "Economic Group",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "value_2022_trillion_idr",
+      "label": "Value 2022 Trillion Idr",
+      "type": "string"
+    },
+    {
+      "key": "value_2023_trillion_idr",
+      "label": "Value 2023 Trillion Idr",
+      "type": "string"
+    },
+    {
+      "key": "constant_growth",
+      "label": "Constant Growth",
+      "type": "string"
+    },
+    {
+      "key": "gdp_contribution_2023",
+      "label": "Gdp Contribution 2023",
+      "type": "string"
+    },
+    {
+      "key": "group_gdp_contribution_2023",
+      "label": "Group Gdp Contribution 2023",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "economic_group": "Pertanian",
+      "sector": "Pertanian, Kehutanan, dan Perikanan",
+      "value_2022_trillion_idr": "2.428,9",
+      "value_2023_trillion_idr": "2.617,7",
+      "constant_growth": "1,30%",
+      "gdp_contribution_2023": "12,53%",
+      "group_gdp_contribution_2023": "12,53%"
+    },
+    {
+      "economic_group": "Industri",
+      "sector": "Pertambangan dan Penggalian",
+      "value_2022_trillion_idr": "2.393,4",
+      "value_2023_trillion_idr": "2.198,0",
+      "constant_growth": "6,12%",
+      "gdp_contribution_2023": "10,52%",
+      "group_gdp_contribution_2023": "40,18%"
+    },
+    {
+      "economic_group": "Industri",
+      "sector": "Industri Pengolahan",
+      "value_2022_trillion_idr": "3.591,8",
+      "value_2023_trillion_idr": "3.900,1",
+      "constant_growth": "4,64%",
+      "gdp_contribution_2023": "18,67%",
+      "group_gdp_contribution_2023": "40,18%"
+    },
+    {
+      "economic_group": "Industri",
+      "sector": "Pengadaan Listrik dan Gas",
+      "value_2022_trillion_idr": "204,7",
+      "value_2023_trillion_idr": "218,2",
+      "constant_growth": "4,91%",
+      "gdp_contribution_2023": "1,04%",
+      "group_gdp_contribution_2023": "40,18%"
+    },
+    {
+      "economic_group": "Industri",
+      "sector": "Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",
+      "value_2022_trillion_idr": "12,5",
+      "value_2023_trillion_idr": "13,3",
+      "constant_growth": "4,90%",
+      "gdp_contribution_2023": "0,06%",
+      "group_gdp_contribution_2023": "40,18%"
+    },
+    {
+      "economic_group": "Industri",
+      "sector": "Konstruksi",
+      "value_2022_trillion_idr": "1.913,0",
+      "value_2023_trillion_idr": "2.072,4",
+      "constant_growth": "4,85%",
+      "gdp_contribution_2023": "9,92%",
+      "group_gdp_contribution_2023": "40,18%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Perdagangan Besar dan Eceran; Reparasi Mobil dan Sepeda Motor",
+      "value_2022_trillion_idr": "2.516,7",
+      "value_2023_trillion_idr": "2.702,4",
+      "constant_growth": "4,85%",
+      "gdp_contribution_2023": "12,94%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Transportasi dan Pergudangan",
+      "value_2022_trillion_idr": "983,5",
+      "value_2023_trillion_idr": "1.231,2",
+      "constant_growth": "13,96%",
+      "gdp_contribution_2023": "5,89%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Penyediaan Akomodasi dan Makan Minum",
+      "value_2022_trillion_idr": "472,0",
+      "value_2023_trillion_idr": "526,3",
+      "constant_growth": "10,01%",
+      "gdp_contribution_2023": "2,52%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Informasi dan Komunikasi",
+      "value_2022_trillion_idr": "812,7",
+      "value_2023_trillion_idr": "883,6",
+      "constant_growth": "7,59%",
+      "gdp_contribution_2023": "4,23%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Jasa Keuangan dan Asuransi",
+      "value_2022_trillion_idr": "809,4",
+      "value_2023_trillion_idr": "869,2",
+      "constant_growth": "4,77%",
+      "gdp_contribution_2023": "4,16%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Real Estat",
+      "value_2022_trillion_idr": "488,3",
+      "value_2023_trillion_idr": "505,5",
+      "constant_growth": "1,43%",
+      "gdp_contribution_2023": "2,42%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Jasa Perusahaan",
+      "value_2022_trillion_idr": "341,4",
+      "value_2023_trillion_idr": "383,1",
+      "constant_growth": "8,24%",
+      "gdp_contribution_2023": "1,83%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",
+      "value_2022_trillion_idr": "604,9",
+      "value_2023_trillion_idr": "616,4",
+      "constant_growth": "1,50%",
+      "gdp_contribution_2023": "2,95%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Jasa Pendidikan",
+      "value_2022_trillion_idr": "566,5",
+      "value_2023_trillion_idr": "583,6",
+      "constant_growth": "1,78%",
+      "gdp_contribution_2023": "2,79%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Jasa Kesehatan dan Kegiatan Sosial",
+      "value_2022_trillion_idr": "236,2",
+      "value_2023_trillion_idr": "252,0",
+      "constant_growth": "4,66%",
+      "gdp_contribution_2023": "1,21%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "Jasa",
+      "sector": "Jasa Lainnya",
+      "value_2022_trillion_idr": "354,2",
+      "value_2023_trillion_idr": "405,2",
+      "constant_growth": "10,52%",
+      "gdp_contribution_2023": "1,94%",
+      "group_gdp_contribution_2023": "42,91%"
+    },
+    {
+      "economic_group": "",
+      "sector": "Pajak Dikurangi Subsidi atas Produk",
+      "value_2022_trillion_idr": "858,0",
+      "value_2023_trillion_idr": "914,2",
+      "constant_growth": "4,94%",
+      "gdp_contribution_2023": "4,38%",
+      "group_gdp_contribution_2023": "4,38%"
+    }
+  ],
+  "meta": {
+    "title": "Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023) - Free Download",
+    "description": "Nilai PDB Indonesia menurut lapangan usaha dalam triliun rupiah pada 2022 dan 2023, serta pertumbuhan dan kontribusi terhadap PDB. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023) | ListBase",
+    "seo_description": "Download Produk domestik bruto Indonesia menurut lapangan usaha (2022–2023) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Ekonomi_Indonesia"
+    ]
+  }
+}
