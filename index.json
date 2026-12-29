@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-29T02:25:17.047Z",
-  "total_datasets": 747,
-  "total_records": 669527,
+  "generated": "2026-12-29T02:25:29.038Z",
+  "total_datasets": 748,
+  "total_records": 669540,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -16818,6 +16818,29 @@
         "xlsx": {
           "name": "id-ilmuwan-indonesia_ID.xlsx",
           "size": 11626
+        }
+      }
+    },
+    {
+      "id": "id-lembaga-penelitian",
+      "name": "Lembaga penelitian di Indonesia",
+      "category": "science",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Kategori:Lembaga_penelitian_di_Indonesia",
+      "updated": "2026-12",
+      "size": 5262,
+      "files": {
+        "csv": {
+          "name": "id-lembaga-penelitian_ID.csv",
+          "size": 3294
+        },
+        "xlsx": {
+          "name": "id-lembaga-penelitian_ID.xlsx",
+          "size": 8038
         }
       }
     },
