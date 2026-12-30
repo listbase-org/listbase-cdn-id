@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-30T02:26:24.148Z",
-  "total_datasets": 750,
-  "total_records": 669669,
+  "generated": "2026-12-30T02:26:32.991Z",
+  "total_datasets": 751,
+  "total_records": 669687,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -1197,6 +1197,30 @@
         "xlsx": {
           "name": "id-ump-dki-jakarta_ID.xlsx",
           "size": 7985
+        }
+      }
+    },
+    {
+      "id": "id-jenjang-pendidikan-berdasarkan-usia",
+      "name": "Jenjang Pendidikan di Indonesia berdasarkan Usia",
+      "category": "education",
+      "record_count": 18,
+      "columns": [
+        "education_level",
+        "grade",
+        "age_or_duration"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Pendidikan_di_Indonesia",
+      "updated": "2026-12",
+      "size": 4446,
+      "files": {
+        "csv": {
+          "name": "id-jenjang-pendidikan-berdasarkan-usia_ID.csv",
+          "size": 1449
+        },
+        "xlsx": {
+          "name": "id-jenjang-pendidikan-berdasarkan-usia_ID.xlsx",
+          "size": 7362
         }
       }
     },
