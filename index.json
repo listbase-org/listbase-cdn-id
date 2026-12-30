@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-30T02:26:14.421Z",
-  "total_datasets": 749,
-  "total_records": 669658,
+  "generated": "2026-12-30T02:26:24.148Z",
+  "total_datasets": 750,
+  "total_records": 669669,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -2709,6 +2709,36 @@
         "xlsx": {
           "name": "id-simpanan-bank-per-provinsi_ID.xlsx",
           "size": 7696
+        }
+      }
+    },
+    {
+      "id": "id-uang-kertas-rupiah-sebelum-2014",
+      "name": "Uang Kertas Rupiah Indonesia Seri sebelum 2014",
+      "category": "finance",
+      "record_count": 11,
+      "columns": [
+        "denomination",
+        "emission_year",
+        "latest_series_year",
+        "length_mm",
+        "width_mm",
+        "dominant_color",
+        "front_image",
+        "back_image",
+        "watermark"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Rupiah",
+      "updated": "2026-12",
+      "size": 5683,
+      "files": {
+        "csv": {
+          "name": "id-uang-kertas-rupiah-sebelum-2014_ID.csv",
+          "size": 1339
+        },
+        "xlsx": {
+          "name": "id-uang-kertas-rupiah-sebelum-2014_ID.xlsx",
+          "size": 7751
         }
       }
     },

@@ -1,0 +1,192 @@
+{
+  "id": "id-uang-kertas-rupiah-sebelum-2014",
+  "name": "Uang Kertas Rupiah Indonesia Seri sebelum 2014",
+  "title": "Uang Kertas Rupiah Indonesia Seri sebelum 2014",
+  "description": "Daftar uang kertas rupiah Indonesia sebelum tahun 2014, mencakup nilai, ukuran, warna, gambar depan dan belakang, serta tanda air.",
+  "category": "finance",
+  "source": "https://id.wikipedia.org/wiki/Rupiah",
+  "source_url": "https://id.wikipedia.org/wiki/Rupiah",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    },
+    {
+      "key": "emission_year",
+      "label": "Emission Year",
+      "type": "number"
+    },
+    {
+      "key": "latest_series_year",
+      "label": "Latest Series Year",
+      "type": "number"
+    },
+    {
+      "key": "length_mm",
+      "label": "Length Mm",
+      "type": "number"
+    },
+    {
+      "key": "width_mm",
+      "label": "Width Mm",
+      "type": "number"
+    },
+    {
+      "key": "dominant_color",
+      "label": "Dominant Color",
+      "type": "string"
+    },
+    {
+      "key": "front_image",
+      "label": "Front Image",
+      "type": "string"
+    },
+    {
+      "key": "back_image",
+      "label": "Back Image",
+      "type": "string"
+    },
+    {
+      "key": "watermark",
+      "label": "Watermark",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denomination": "Rp100",
+      "emission_year": "1992",
+      "latest_series_year": "2000",
+      "length_mm": "136",
+      "width_mm": "68",
+      "dominant_color": "Merah",
+      "front_image": "Kapal Phinisi",
+      "back_image": "Krakatau",
+      "watermark": "Ki Hajar Dewantara"
+    },
+    {
+      "denomination": "Rp500",
+      "emission_year": "1992",
+      "latest_series_year": "2000",
+      "length_mm": "140",
+      "width_mm": "68",
+      "dominant_color": "Hijau",
+      "front_image": "Orang utan",
+      "back_image": "Rumah tradisional Kalimantan Timur",
+      "watermark": "Haji Oemar Said Tjokroaminoto"
+    },
+    {
+      "denomination": "Rp1.000",
+      "emission_year": "1992",
+      "latest_series_year": "2006",
+      "length_mm": "",
+      "width_mm": "",
+      "dominant_color": "Biru",
+      "front_image": "Danau Toba",
+      "back_image": "Lompat Batu Pulau Nias",
+      "watermark": ""
+    },
+    {
+      "denomination": "Rp1.000",
+      "emission_year": "2000",
+      "latest_series_year": "2012",
+      "length_mm": "141",
+      "width_mm": "65",
+      "dominant_color": "Biru",
+      "front_image": "Kapten Pattimura",
+      "back_image": "Pulau Tidore dan Pulau Maitara",
+      "watermark": "Cut Nyak Meutia"
+    },
+    {
+      "denomination": "Rp2.000",
+      "emission_year": "2009",
+      "latest_series_year": "2013",
+      "length_mm": "141",
+      "width_mm": "65",
+      "dominant_color": "Abu-abu",
+      "front_image": "Pangeran Antasari",
+      "back_image": "Tarian Adat Dayak",
+      "watermark": "Pangeran Antasari"
+    },
+    {
+      "denomination": "Rp5.000",
+      "emission_year": "2001",
+      "latest_series_year": "2013",
+      "length_mm": "143",
+      "width_mm": "65",
+      "dominant_color": "Hijau",
+      "front_image": "Tuanku Imam Bonjol",
+      "back_image": "Pengrajin tenun Pandai Sikek-Sumatera Barat",
+      "watermark": "Cut Nyak Meutia"
+    },
+    {
+      "denomination": "Rp10.000",
+      "emission_year": "2005",
+      "latest_series_year": "2009",
+      "length_mm": "148",
+      "width_mm": "72",
+      "dominant_color": "Merah Ungu",
+      "front_image": "Sultan Mahmud Badaruddin II",
+      "back_image": "Rumah Limas",
+      "watermark": "Sultan Mahmud Badaruddin II"
+    },
+    {
+      "denomination": "Rp10.000",
+      "emission_year": "2010",
+      "latest_series_year": "2013",
+      "length_mm": "148",
+      "width_mm": "72",
+      "dominant_color": "Biru Ungu",
+      "front_image": "Sultan Mahmud Badaruddin II",
+      "back_image": "Rumah Limas",
+      "watermark": "Sultan Mahmud Badaruddin II"
+    },
+    {
+      "denomination": "Rp20.000",
+      "emission_year": "2004",
+      "latest_series_year": "2013",
+      "length_mm": "152",
+      "width_mm": "72",
+      "dominant_color": "Hijau",
+      "front_image": "Otto Iskandardinata",
+      "back_image": "Pemetik Teh",
+      "watermark": "Otto Iskandardinata"
+    },
+    {
+      "denomination": "Rp50.000",
+      "emission_year": "2005",
+      "latest_series_year": "2013",
+      "length_mm": "152",
+      "width_mm": "72",
+      "dominant_color": "Biru",
+      "front_image": "I Gusti Ngurah Rai",
+      "back_image": "Pura Ulun Danu Bratan",
+      "watermark": "I Gusti Ngurah Rai"
+    },
+    {
+      "denomination": "Rp100.000",
+      "emission_year": "2004",
+      "latest_series_year": "2013",
+      "length_mm": "151",
+      "width_mm": "65",
+      "dominant_color": "Merah muda",
+      "front_image": "Sukarno dan Mohammad Hatta",
+      "back_image": "Gedung DPR/MPR",
+      "watermark": "Garuda Pancasila"
+    }
+  ],
+  "meta": {
+    "title": "Uang Kertas Rupiah Indonesia Seri sebelum 2014 - Free Download",
+    "description": "Daftar uang kertas rupiah Indonesia sebelum tahun 2014, mencakup nilai, ukuran, warna, gambar depan dan belakang, serta tanda air. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Uang Kertas Rupiah Indonesia Seri sebelum 2014 | ListBase",
+    "seo_description": "Download Uang Kertas Rupiah Indonesia Seri sebelum 2014 — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Rupiah"
+    ]
+  }
+}
