@@ -1,0 +1,1000 @@
+{
+  "id": "id-bahasa-di-sulawesi",
+  "name": "Daftar Bahasa di Sulawesi",
+  "title": "Daftar Bahasa di Sulawesi",
+  "description": "Daftar bahasa di Sulawesi menurut rumpun bahasa, beserta kode ISO 639-3, jumlah penutur, dan dialek.",
+  "category": "language",
+  "source": "https://id.wikipedia.org/wiki/Daftar_bahasa_di_Sulawesi",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_bahasa_di_Sulawesi",
+  "updated": "2026-12",
+  "record_count": 118,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "iso_639_3",
+      "label": "Iso 639 3",
+      "type": "string"
+    },
+    {
+      "key": "speakers",
+      "label": "Speakers",
+      "type": "number"
+    },
+    {
+      "key": "dialects",
+      "label": "Dialects",
+      "type": "string"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Andio",
+      "iso_639_3": "bzb",
+      "speakers": "1.700",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bada",
+      "iso_639_3": "bhz",
+      "speakers": "10.000",
+      "dialects": "Bada, Ako",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bahonsuai",
+      "iso_639_3": "bsu",
+      "speakers": "200",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Balaesang",
+      "iso_639_3": "bls",
+      "speakers": "3.200",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Balantak",
+      "iso_639_3": "blz",
+      "speakers": "30.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bambam",
+      "iso_639_3": "ptu",
+      "speakers": "22.000",
+      "dialects": "Bambam Hulu, Salu Mokanam, Bumal, Mehalaan, Pattae’, Matangnga, Issilita’, Pakkau",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Banggai",
+      "iso_639_3": "bgz",
+      "speakers": "125.000",
+      "dialects": "Banggai barat, Banggai timur",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Baras",
+      "iso_639_3": "brs",
+      "speakers": "250",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Batui",
+      "iso_639_3": "zbt",
+      "speakers": "2.900",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Behoa",
+      "iso_639_3": "bep",
+      "speakers": "8.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Boano",
+      "iso_639_3": "bzl",
+      "speakers": "2.700",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bobongko",
+      "iso_639_3": "bgb",
+      "speakers": "1.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bonerate",
+      "iso_639_3": "bna",
+      "speakers": "9.500",
+      "dialects": "Bonerate, Kalaotoa",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Bungku",
+      "iso_639_3": "bkz",
+      "speakers": "21.500",
+      "dialects": "Bungku, Routa, Tulambatu, Torete (To Rete), Landawe, Waia",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Busoa",
+      "iso_639_3": "bup",
+      "speakers": "2.300",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Cia-cia",
+      "iso_639_3": "cia",
+      "speakers": "79.000",
+      "dialects": "Kaesabu, Sampolawa (Mambulu-Laporo), Wabula, Masiri",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Dondo",
+      "iso_639_3": "dok",
+      "speakers": "13.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaili Da'a",
+      "iso_639_3": "kzf",
+      "speakers": "35.000",
+      "dialects": "Da'a (Pekawa, Pekava, Pakawa), Inde",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaili Ledo",
+      "iso_639_3": "lew",
+      "speakers": "234.000",
+      "dialects": "Ledo (Palu), Doi (Pantoloan Dan Kayumalue), Ado (Pakuli), Edo, Tado (Ri Io, To ri Io, Torio, Toriu), Tara (Parigi), Rai (Sindue-Tawaili, Tawaili-Sindue), Raio (Kori), Ija (Sigi), Taa (Palolo), Ta’a (Sausu, Dolago-Sausu).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaili Rai",
+      "iso_639_3": "lew",
+      "speakers": "100.000",
+      "dialects": "Mamboro, Taipa, Tawaeli, Nupabomba, Wombo, Labuan, Toaya, Sindue tobata, Sirenja",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaili Doi",
+      "iso_639_3": "doi",
+      "speakers": "27.000",
+      "dialects": "Pantoloan (Pantoloan panau, Ova, Lambagu, Wara, Kayumaboko, Limoyo), Kayumalue, Guntarano",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaili Unde",
+      "iso_639_3": "unz",
+      "speakers": "20.000",
+      "dialects": "Lole, Ganti",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kaimbulawa",
+      "iso_639_3": "zka",
+      "speakers": "2.200",
+      "dialects": "Lontoi, Kambe-Kambero",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kalao",
+      "iso_639_3": "kly",
+      "speakers": "500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kamaru",
+      "iso_639_3": "kgx",
+      "speakers": "3.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kioko",
+      "iso_639_3": "ues",
+      "speakers": "1.000",
+      "dialects": "Kioko, Kombowa",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kodeoha",
+      "iso_639_3": "vko",
+      "speakers": "1.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Koroni",
+      "iso_639_3": "xkq",
+      "speakers": "500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kulisusu",
+      "iso_639_3": "vkl",
+      "speakers": "22.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Kumbewaha",
+      "iso_639_3": "xks",
+      "speakers": "3.400",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Laiyolo",
+      "iso_639_3": "lji",
+      "speakers": "800",
+      "dialects": "Barang-Barang (Loa, Loa', Lowa), Laiyolo (Lajolo, Layolo)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Lasalimu",
+      "iso_639_3": "llm",
+      "speakers": "1.700",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Lauje",
+      "iso_639_3": "law",
+      "speakers": "44.000",
+      "dialects": "Ampibabo",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Liabuku",
+      "iso_639_3": "lix",
+      "speakers": "75",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Lindu",
+      "iso_639_3": "kwl",
+      "speakers": "2.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Moma",
+      "iso_639_3": "myl",
+      "speakers": "5.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Mori Atas",
+      "iso_639_3": "mzq",
+      "speakers": "16.100",
+      "dialects": "Aikoa",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Mori Bawah",
+      "iso_639_3": "xmz",
+      "speakers": "16.100",
+      "dialects": "Tambe’e, Nahina, Petasia, Soroako, Karonsie",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Moronene",
+      "iso_639_3": "mqn",
+      "speakers": "37.000",
+      "dialects": "Wita Ea (Rumbia, Poleang), Tokotu’a (Tokotu'a/Kabaena)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Muna",
+      "iso_639_3": "mnb",
+      "speakers": "300.000",
+      "dialects": "Muna baku (Muna utara), Tiworo (Muna timur), Gu, Lakudo, Mawasangka, Kadatua, Siompu, Katobengke, Burukene, Laompo, Kapontori",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Napu",
+      "iso_639_3": "npy",
+      "speakers": "6.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Padoe",
+      "iso_639_3": "pdo",
+      "speakers": "6.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Pamona",
+      "iso_639_3": "pmf",
+      "speakers": "106.000",
+      "dialects": "Pamona, Laiwonu (Iba), Rapangkaka (Aria), Tomoni, Tobau (Tobao, Tobalo, Bare'e), Tokondindi, Topada, Taa (Wana, Topotaa)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Pancana",
+      "iso_639_3": "pnp",
+      "speakers": "6.000",
+      "dialects": "Kapontori (Akido), Kalende (Lawele), Labuandiri",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Pendau",
+      "iso_639_3": "ums",
+      "speakers": "4.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Rahambuu",
+      "iso_639_3": "raz",
+      "speakers": "5.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Rampi",
+      "iso_639_3": "lje",
+      "speakers": "8.000",
+      "dialects": "Rampi (Lambu), Rato",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Saluan",
+      "iso_639_3": "loe",
+      "speakers": "74.000",
+      "dialects": "Loinang (Saluan pesisir, Lingketeng), Baloa’ Kohumamahon, Kahumamahon, Luwuk, Kintom-Pagimana-Boalemo",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Sarudu",
+      "iso_639_3": "sdu",
+      "speakers": "4.000",
+      "dialects": "Nunu', Kulu (Lariang)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Sedoa",
+      "iso_639_3": "tvw",
+      "speakers": "600",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Taje",
+      "iso_639_3": "pee",
+      "speakers": "350",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tajio",
+      "iso_639_3": "tdj",
+      "speakers": "12.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Taloki",
+      "iso_639_3": "tlk",
+      "speakers": "500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tolaki",
+      "iso_639_3": "lbw",
+      "speakers": "281.000",
+      "dialects": "Wiwirano (Nohina), Asera (Asera Wanua, Noie), Konawe (Kendari, Tambuoki, Kioki), Mekongga (Kolaka, Bingkokak, Norio, Tamboki, Konio), Laiwui",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tomadino",
+      "iso_639_3": "tdi",
+      "speakers": "600",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tombelala",
+      "iso_639_3": "ttp",
+      "speakers": "1.100",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tomini",
+      "iso_639_3": "txm",
+      "speakers": "30.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Topoiyo",
+      "iso_639_3": "toy",
+      "speakers": "2.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Totoli",
+      "iso_639_3": "txe",
+      "speakers": "25.000",
+      "dialects": "Binontoan, Lakuan, Lalos, Kalangkangan, Nopi, Tambun",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tukang Besi Selatan",
+      "iso_639_3": "bhq",
+      "speakers": "130.000",
+      "dialects": "Binongko, Bonerate, Tomea (Tomia)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Tukang Besi Utara",
+      "iso_639_3": "khc",
+      "speakers": "120.000",
+      "dialects": "Kaledupa (Kahedupa), Wanci (Wanji, Wanje, Wangi- Wangi)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Uma",
+      "iso_639_3": "ppk",
+      "speakers": "20.000",
+      "dialects": "Winatu (Uma utara), Tobaku (Uma barat, Dompa, Ompa), Tolee' (Uma timur), Kantewu (Uma tengah), Aria (Uma selatan), Benggaulu (Bingkolu), Bana",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Waru",
+      "iso_639_3": "wru",
+      "speakers": "350",
+      "dialects": "Waru, Lalomerui",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Wawonii",
+      "iso_639_3": "wow",
+      "speakers": "22.000",
+      "dialects": "Wawonii, Menui",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Wolio",
+      "iso_639_3": "wlo",
+      "speakers": "65.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi",
+      "name": "Wotu",
+      "iso_639_3": "wtw",
+      "speakers": "5.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Bantik",
+      "iso_639_3": "bnq",
+      "speakers": "11.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Bintauna",
+      "iso_639_3": "bne",
+      "speakers": "12.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Bolango",
+      "iso_639_3": "bld",
+      "speakers": "18.500",
+      "dialects": "Bolango, Atinggola",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Buol",
+      "iso_639_3": "blf",
+      "speakers": "75.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Gorontalo",
+      "iso_639_3": "gor",
+      "speakers": "900.000",
+      "dialects": "Gorontalo timur, Kwandang, Gorontalo kota, Tilamuta, Limboto",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Kaidipang",
+      "iso_639_3": "kzp",
+      "speakers": "25.700",
+      "dialects": "Kaidipang, Kodipang, Bolaang Itang (Bolang Itang)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Lolak",
+      "iso_639_3": "llq",
+      "speakers": "3.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Mongondow",
+      "iso_639_3": "mog",
+      "speakers": "900.000",
+      "dialects": "Lolayan, Dumoga, Pasi",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Ponosakan",
+      "iso_639_3": "pns",
+      "speakers": "3.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Ratahan",
+      "iso_639_3": "rth",
+      "speakers": "30.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Sangir",
+      "iso_639_3": "sxn",
+      "speakers": "255.000",
+      "dialects": "Siau, Manganitu, Tamako, Tabukang utara (Tabukang, Tabukan), Tabukang selatan, Tabukang tengah, Kandar, Taruna, Tagulandang (Tahulandang).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Suwawa",
+      "iso_639_3": "swu",
+      "speakers": "21.000",
+      "dialects": "Bunda",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Talaud",
+      "iso_639_3": "tld",
+      "speakers": "60.000",
+      "dialects": "Kaburuang, Karakelong selatan (Karakelong, Karakelang), Nenusa-Maingas, Essang, Arangka’a, Dapalan (Riung), Awit, Beo, Lirang (Salibabu, Salebabu).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Tombulu",
+      "iso_639_3": "tom",
+      "speakers": "90.000",
+      "dialects": "Taratara, Tomohon",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Tondano",
+      "iso_639_3": "tdn",
+      "speakers": "80.000",
+      "dialects": "Tondano, Kakas (Ka’kas), Remboken",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Tonsawang",
+      "iso_639_3": "tnw",
+      "speakers": "20.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Tonsea",
+      "iso_639_3": "txs",
+      "speakers": "60.000",
+      "dialects": "Maumbi, Airmadidi, Likupang, Kauditan, Kalabat Atas",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Filipina",
+      "name": "Tontemboan",
+      "iso_639_3": "tnt",
+      "speakers": "150.000",
+      "dialects": "Langoan, Tompaso (Makelai, Makela'i-Maotow), Sonder (Matanai, Matana'i-Maore')",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Melayik",
+      "name": "Melayu Makassar",
+      "iso_639_3": "mfp",
+      "speakers": "1.880.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Melayik",
+      "name": "Melayu Manado",
+      "iso_639_3": "xmm",
+      "speakers": "850.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sama-Bajau",
+      "name": "Bajau Indonesia",
+      "iso_639_3": "bdl",
+      "speakers": "150.000",
+      "dialects": "Jampea, Same', Matalaang, Sulamu, Kajoa, Roti, Jaya Bakti, Poso, Togian 1, Togian 2, Wallace.",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Aralle-Tabulahan",
+      "iso_639_3": "atq",
+      "speakers": "12.000",
+      "dialects": "Aralle, Tabulahan, Mambi",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Bentong",
+      "iso_639_3": "bnu",
+      "speakers": "25.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Budong-Budong",
+      "iso_639_3": "bdx",
+      "speakers": "70",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Bugis",
+      "iso_639_3": "bug",
+      "speakers": "3.500.000",
+      "dialects": "Bone (Palakka, Dua Boccoe, Mare), Pangkep (Pangkajene), Camba, Sidrap (Sidenrang, Pinrang Utara, Alitta), Pasangkayu (Ugi Riawa), Sinjai (Enna, Palattae, Bulukumba), Soppeng (Kessi), Wajo, Barru (Pare-Pare, Nepo, Soppeng Riaja, Tompo, Tanete), Sawitto (Pinrang), Luwu (Luwu', Bua Ponrang, Wara, Malangke-Ussu).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Bonerate",
+      "iso_639_3": "bna",
+      "speakers": "9.500",
+      "dialects": "Bonerate, Karumpa",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Campalagian",
+      "iso_639_3": "cml",
+      "speakers": "30.000",
+      "dialects": "Campalagian, Buku",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Dakka",
+      "iso_639_3": "dkk",
+      "speakers": "1.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Duri",
+      "iso_639_3": "mvp",
+      "speakers": "95.000",
+      "dialects": "Cakke, Kalosi",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Enrekang",
+      "iso_639_3": "ptt",
+      "speakers": "50.000",
+      "dialects": "Enrekang, Ranga, Pattinjo (Letta-Batulappa-Kassa)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Kalao",
+      "iso_639_3": "kly",
+      "speakers": "500",
+      "dialects": "Laiyolo, Wotu",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Kalumpang",
+      "iso_639_3": "kli",
+      "speakers": "12.000",
+      "dialects": "Karataun, Mablei, Mangki (E'da), Bone Hau (Ta'da)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Konjo Pegunungan",
+      "iso_639_3": "kjk",
+      "speakers": "150.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Konjo Pesisir",
+      "iso_639_3": "kjc",
+      "speakers": "125.000",
+      "dialects": "Konjo Pesisir (Ara, Bira), Tana Toa (Tana Towa, Konjo Hitam, Kajang), Bantaeng (Bonthain).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Laiyolo",
+      "iso_639_3": "lji",
+      "speakers": "800",
+      "dialects": "Lowa, Laiyolo",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Lemolang",
+      "iso_639_3": "ley",
+      "speakers": "2.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Maiwa",
+      "iso_639_3": "wmm",
+      "speakers": "50.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Makassar",
+      "iso_639_3": "mak",
+      "speakers": "1.600.000",
+      "dialects": "Gowa (Goa, Lakiung), Turatea (Jeneponto), Maros-Pangkep",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Malimpung",
+      "iso_639_3": "mli",
+      "speakers": "5.000",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Mamasa",
+      "iso_639_3": "mqj",
+      "speakers": "106.000",
+      "dialects": "Mamasa utara, Mamasa tengah, Pattae' (Mamasa selatan, Patta' Binuang, Binuang, Tae', Binuang-Paki-Batetanga-Anteapi).",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Mamuju",
+      "iso_639_3": "mqx",
+      "speakers": "65.000",
+      "dialects": "Mamuju, Sumare-Rangas, Padang, Sinyonyoi",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Mandar",
+      "iso_639_3": "mdr",
+      "speakers": "200.000",
+      "dialects": "Majene, Balanipa (Napo-Tinambung), Malunda, Pamboang, Sendana (Cenrana, Tjendana)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Panasuan",
+      "iso_639_3": "psn",
+      "speakers": "800",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Pannei",
+      "iso_639_3": "pnc",
+      "speakers": "9.000",
+      "dialects": "Tapango, Bulo",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Seko Padang",
+      "iso_639_3": "skx",
+      "speakers": "5.000",
+      "dialects": "Lodang, Hono' (Wono)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Seko Tengah",
+      "iso_639_3": "sko",
+      "speakers": "2.500",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Selayar",
+      "iso_639_3": "sly",
+      "speakers": "90.000",
+      "dialects": "makassar",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Tae'",
+      "iso_639_3": "rob",
+      "speakers": "250.000",
+      "dialects": "Rongkong, Luwu selatan, Luwu utara, Bua, Toala', Palili'",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Talondo'",
+      "iso_639_3": "tln",
+      "speakers": "400",
+      "dialects": "-",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Toala'",
+      "iso_639_3": "tlz",
+      "speakers": "30.000",
+      "dialects": "Toala', Palili'",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Toraja",
+      "iso_639_3": "sda",
+      "speakers": "500.000",
+      "dialects": "Makale (Tallulembangna), Rantepao (Kesu’), Toraja Barat (West Toraja, Mappa-Pana)",
+      "source": "Ethnologue"
+    },
+    {
+      "group": "Rumpun bahasa Sulawesi Selatan",
+      "name": "Ulumanda'",
+      "iso_639_3": "ulm",
+      "speakers": "30.000",
+      "dialects": "Sondoang, Tappalang, Botteng",
+      "source": "Ethnologue"
+    }
+  ],
+  "meta": {
+    "title": "Daftar Bahasa di Sulawesi - Free Download",
+    "description": "Daftar bahasa di Sulawesi menurut rumpun bahasa, beserta kode ISO 639-3, jumlah penutur, dan dialek. Contains 118 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daftar Bahasa di Sulawesi | ListBase",
+    "seo_description": "Download Daftar Bahasa di Sulawesi — 118 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 118 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_bahasa_di_Sulawesi"
+    ]
+  }
+}

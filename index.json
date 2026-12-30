@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-29T02:25:29.038Z",
-  "total_datasets": 748,
-  "total_records": 669540,
+  "generated": "2026-12-30T02:26:14.421Z",
+  "total_datasets": 749,
+  "total_records": 669658,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -8216,6 +8216,33 @@
         "xlsx": {
           "name": "id-bahasa-di-maluku_ID.xlsx",
           "size": 10158
+        }
+      }
+    },
+    {
+      "id": "id-bahasa-di-sulawesi",
+      "name": "Daftar Bahasa di Sulawesi",
+      "category": "language",
+      "record_count": 118,
+      "columns": [
+        "group",
+        "name",
+        "iso_639_3",
+        "speakers",
+        "dialects",
+        "source"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_bahasa_di_Sulawesi",
+      "updated": "2026-12",
+      "size": 27261,
+      "files": {
+        "csv": {
+          "name": "id-bahasa-di-sulawesi_ID.csv",
+          "size": 11745
+        },
+        "xlsx": {
+          "name": "id-bahasa-di-sulawesi_ID.xlsx",
+          "size": 13069
         }
       }
     },
