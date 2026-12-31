@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-31T02:28:46.919Z",
-  "total_datasets": 753,
-  "total_records": 669807,
+  "generated": "2026-12-31T02:28:58.461Z",
+  "total_datasets": 754,
+  "total_records": 669832,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -616,6 +616,29 @@
         "xlsx": {
           "name": "id-masjid_ID.xlsx",
           "size": 21941
+        }
+      }
+    },
+    {
+      "id": "id-motif-dan-jenis-batik",
+      "name": "Motif dan Jenis Batik Indonesia",
+      "category": "culture",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Kategori:Motif_batik",
+      "updated": "2026-12",
+      "size": 8511,
+      "files": {
+        "csv": {
+          "name": "id-motif-dan-jenis-batik_ID.csv",
+          "size": 5986
+        },
+        "xlsx": {
+          "name": "id-motif-dan-jenis-batik_ID.xlsx",
+          "size": 9368
         }
       }
     },
