@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-31T02:28:04.896Z",
-  "total_datasets": 752,
-  "total_records": 669717,
+  "generated": "2026-12-31T02:28:46.919Z",
+  "total_datasets": 753,
+  "total_records": 669807,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -2998,6 +2998,29 @@
         "xlsx": {
           "name": "id-hidangan-palembang_ID.xlsx",
           "size": 9803
+        }
+      }
+    },
+    {
+      "id": "id-hidangan-sulawesi-selatan",
+      "name": "Daftar Hidangan Khas Sulawesi Selatan",
+      "category": "food",
+      "record_count": 90,
+      "columns": [
+        "name",
+        "type"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_masakan_Indonesia",
+      "updated": "2026-12",
+      "size": 7290,
+      "files": {
+        "csv": {
+          "name": "id-hidangan-sulawesi-selatan_ID.csv",
+          "size": 2236
+        },
+        "xlsx": {
+          "name": "id-hidangan-sulawesi-selatan_ID.xlsx",
+          "size": 8395
         }
       }
     },
