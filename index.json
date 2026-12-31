@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2026-12-30T02:26:32.991Z",
-  "total_datasets": 751,
-  "total_records": 669687,
+  "generated": "2026-12-31T02:28:04.896Z",
+  "total_datasets": 752,
+  "total_records": 669717,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tourism",
@@ -18859,6 +18859,30 @@
         "xlsx": {
           "name": "id-mangsa-pranata-mangsa_ID.xlsx",
           "size": 7161
+        }
+      }
+    },
+    {
+      "id": "id-nama-hari-parhalaan-batak",
+      "name": "Nama Hari dalam Kalender Batak (Parhalaan)",
+      "category": "time",
+      "record_count": 30,
+      "columns": [
+        "week",
+        "day_number",
+        "day_name"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Parhalaan",
+      "updated": "2026-12",
+      "size": 4292,
+      "files": {
+        "csv": {
+          "name": "id-nama-hari-parhalaan-batak_ID.csv",
+          "size": 929
+        },
+        "xlsx": {
+          "name": "id-nama-hari-parhalaan-batak_ID.xlsx",
+          "size": 7403
         }
       }
     },
