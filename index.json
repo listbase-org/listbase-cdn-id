@@ -1,12 +1,12 @@
 {
   "lang": "id",
-  "generated": "2026-12-31T02:28:58.461Z",
-  "total_datasets": 754,
-  "total_records": 669832,
+  "generated": "2027-01-01T02:30:29.212Z",
+  "total_datasets": 755,
+  "total_records": 669848,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -408,6 +408,30 @@
         "xlsx": {
           "name": "id-rempah-rempah-indonesia_ID.xlsx",
           "size": 8755
+        }
+      }
+    },
+    {
+      "id": "id-ritual-subak-bali",
+      "name": "Ritual pertanian dalam sistem Subak di Bali",
+      "category": "agriculture",
+      "record_count": 16,
+      "columns": [
+        "ritual",
+        "timing",
+        "purpose"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Subak",
+      "updated": "2027-01",
+      "size": 4506,
+      "files": {
+        "csv": {
+          "name": "id-ritual-subak-bali_ID.csv",
+          "size": 2134
+        },
+        "xlsx": {
+          "name": "id-ritual-subak-bali_ID.xlsx",
+          "size": 7719
         }
       }
     },
