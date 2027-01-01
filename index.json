@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2027-01-01T02:30:29.212Z",
-  "total_datasets": 755,
-  "total_records": 669848,
+  "generated": "2027-01-01T02:30:43.198Z",
+  "total_datasets": 756,
+  "total_records": 669897,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "environment",
@@ -1700,6 +1700,33 @@
         "xlsx": {
           "name": "id-acara-kuis-tv_ID.xlsx",
           "size": 25716
+        }
+      }
+    },
+    {
+      "id": "id-acara-televisi-terpanjang",
+      "name": "Acara televisi terpanjang di Indonesia",
+      "category": "entertainment",
+      "record_count": 49,
+      "columns": [
+        "title",
+        "duration",
+        "network",
+        "first_aired",
+        "last_aired",
+        "notes"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_acara_televisi_terpanjang_di_Indonesia",
+      "updated": "2027-01",
+      "size": 12793,
+      "files": {
+        "csv": {
+          "name": "id-acara-televisi-terpanjang_ID.csv",
+          "size": 4988
+        },
+        "xlsx": {
+          "name": "id-acara-televisi-terpanjang_ID.xlsx",
+          "size": 9510
         }
       }
     },
