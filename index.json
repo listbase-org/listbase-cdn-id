@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2027-01-01T02:30:43.198Z",
-  "total_datasets": 756,
-  "total_records": 669897,
+  "generated": "2027-01-01T02:30:54.419Z",
+  "total_datasets": 757,
+  "total_records": 669910,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -7611,6 +7611,30 @@
         "xlsx": {
           "name": "id-angka-harapan-hidup-indonesia_ID.xlsx",
           "size": 6990
+        }
+      }
+    },
+    {
+      "id": "id-flu-burung-kasus-manusia",
+      "name": "Kasus flu burung pada manusia di Indonesia (2005–2017)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "cases",
+        "deaths"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Flu_burung_di_Indonesia",
+      "updated": "2027-01",
+      "size": 2584,
+      "files": {
+        "csv": {
+          "name": "id-flu-burung-kasus-manusia_ID.csv",
+          "size": 233
+        },
+        "xlsx": {
+          "name": "id-flu-burung-kasus-manusia_ID.xlsx",
+          "size": 6974
         }
       }
     },
