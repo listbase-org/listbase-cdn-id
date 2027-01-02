@@ -1,0 +1,216 @@
+{
+  "id": "id-perjanjian-internasional-ham",
+  "name": "Perjanjian internasional hak asasi manusia yang diikuti Indonesia",
+  "title": "Perjanjian internasional hak asasi manusia yang diikuti Indonesia",
+  "description": "Daftar perjanjian internasional di bidang hak asasi manusia yang diikuti Indonesia, termasuk tanggal penandatanganan, pengesahan, serta deklarasi atau reservasi.",
+  "category": "law",
+  "source": "https://id.wikipedia.org/wiki/Daftar_perjanjian_internasional_di_bidang_Hak_Asasi_Manusia_dan_lingkungan_hidup_yang_diikuti_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_perjanjian_internasional_di_bidang_Hak_Asasi_Manusia_dan_lingkungan_hidup_yang_diikuti_Indonesia",
+  "updated": "2027-01",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "treaty",
+      "label": "Treaty",
+      "type": "string"
+    },
+    {
+      "key": "organization",
+      "label": "Organization",
+      "type": "string"
+    },
+    {
+      "key": "treaty_date",
+      "label": "Treaty Date",
+      "type": "string"
+    },
+    {
+      "key": "signed",
+      "label": "Signed",
+      "type": "string"
+    },
+    {
+      "key": "ratification_date",
+      "label": "Ratification Date",
+      "type": "string"
+    },
+    {
+      "key": "ratification_format",
+      "label": "Ratification Format",
+      "type": "string"
+    },
+    {
+      "key": "ratification_instrument",
+      "label": "Ratification Instrument",
+      "type": "string"
+    },
+    {
+      "key": "reservations",
+      "label": "Reservations",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "treaty": "Konvensi Hak-Hak Politik Wanita; (Convention on the Political Rights of Women)",
+      "organization": "PBB",
+      "treaty_date": "31 Maret 1953",
+      "signed": "31 Maret 1953",
+      "ratification_date": "16 Desember 1958",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 68/1958",
+      "reservations": "Indonesia menolak mengikatkan diri pada kalimat terakhir pasal 7 dan keseluruhan pasal 9."
+    },
+    {
+      "treaty": "Konvensi Internasional tentang Penghapusan Segala Bentuk Diskriminasi Rasial; (International Convention on the Elimination of All Forms of Racial Discrimination)",
+      "organization": "PBB",
+      "treaty_date": "7 Maret 1966",
+      "signed": "tidak; menandatangani",
+      "ratification_date": "25 Juni 1999",
+      "ratification_format": "Aksesi",
+      "ratification_instrument": "UU 29/1999",
+      "reservations": "Indonesia menolak mengikatkan diri pada ketentuan pasal 22, yaitu mengenai penyelesaian perselisihan melalui Mahkamah Internasional (ICJ), kecuali dengan kesepakatan para Pihak."
+    },
+    {
+      "treaty": "Kovenan Internasional tentang Hak-Hak Ekonomi, Sosial, dan Budaya; (International Covenant on Economic, Social, and Cultural Rights)",
+      "organization": "PBB",
+      "treaty_date": "16 Desember 1966",
+      "signed": "tidak; menandatangani",
+      "ratification_date": "23 Februari 2006",
+      "ratification_format": "Aksesi",
+      "ratification_instrument": "UU 11/2005",
+      "reservations": "menyatakan frasa \"hak menentukan nasib sendiri\" pada pasal 1 tidak berlaku untuk bagian masyarakat yang berada pada suatu negara merdeka berdaulat, dan tidak dapat dimaknai sebagai izin atau dukungan atas segala tindakan yang bermaksud memecah atau merusak integritas teritorial atau keutuhan politik suatu negara yang merdeka dan berdaulat."
+    },
+    {
+      "treaty": "Kovenan Internasional tentang Hak-Hak Sipil dan Politik; (International Covenant on Civil and Political Rights)",
+      "organization": "PBB",
+      "treaty_date": "16 Desember 1966",
+      "signed": "tidak; menandatangani",
+      "ratification_date": "23 Februari 2006",
+      "ratification_format": "Aksesi",
+      "ratification_instrument": "UU 12/2005",
+      "reservations": "menyatakan frasa \"hak menentukan nasib sendiri\" pada pasal 1 tidak berlaku untuk bagian masyarakat yang berada pada suatu negara merdeka berdaulat, dan tidak dapat dimaknai sebagai izin atau dukungan atas segala tindakan yang bermaksud memecah atau merusak integritas teritorial atau keutuhan politik suatu negara yang merdeka dan berdaulat."
+    },
+    {
+      "treaty": "Konvensi mengenai Penghapusan Segala Bentuk Diskriminasi terhadap Wanita; (Convention on the Elimination of All Forms of Discrimination against Women)",
+      "organization": "PBB",
+      "treaty_date": "18 Desember 1979",
+      "signed": "29 Juli 1980",
+      "ratification_date": "13 September 1984",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 7/1984",
+      "reservations": "Indonesia menolak mengikatkan diri pada ketentuan pasal 29, yaitu mengenai penyelesaian perselisihan melalui arbitrase atau Mahkamah Internasional (ICJ), kecuali dengan kesepakatan para Pihak."
+    },
+    {
+      "treaty": "Protokol Opsional Konvensi mengenai Penghapusan Segala Bentuk Diskriminasi terhadap Wanita; (Optional Protocol to the Convention on the Elimination of All Forms of Discrimination against Women)",
+      "organization": "PBB",
+      "treaty_date": "6 Oktober 1999",
+      "signed": "28 Februari 2000",
+      "ratification_date": "belum disahkan",
+      "ratification_format": "",
+      "ratification_instrument": "",
+      "reservations": ""
+    },
+    {
+      "treaty": "Konvensi Menentang Penyiksaan dan Perlakuan atau Penghukuman Lain yang Kejam, Tidak Manusiawi, atau Merendahkan Martabat Manusia; (Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment)",
+      "organization": "PBB",
+      "treaty_date": "10 Desember 1984",
+      "signed": "23 Oktober 1985",
+      "ratification_date": "28 Oktober 1998",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 5/1998",
+      "reservations": "Indonesia menyatakan bahwa ketentuan pasal 20 ayat 1,2, dan 3 harus diterapkan dengan tetap tunduk pada prinsip kedaulatan negara dan integritas teritorial.; Indonesia menolak mengikatkan diri pada ketentuan pasal 30 ayat 1, yaitu mengenai penyelesaian perselisihan melalui Mahkamah Internasional (ICJ), kecuali dengan kesepakatan para Pihak."
+    },
+    {
+      "treaty": "International Convention against Apartheid in Sports",
+      "organization": "PBB",
+      "treaty_date": "10 Desember 1985",
+      "signed": "16 Mei 1986",
+      "ratification_date": "23 Juli 1993",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "Keppres 48/1993",
+      "reservations": ""
+    },
+    {
+      "treaty": "Konvensi tentang Hak-Hak Anak; (Convention on the Rights of the Child)",
+      "organization": "PBB",
+      "treaty_date": "20 November 1989",
+      "signed": "26 Januari 1990",
+      "ratification_date": "5 September 1990",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "Keppres 36/1990",
+      "reservations": "Sebelumnya Indonesia melakukan reservasi atas ketentuan pasal 1, 14, 16, 17, 21, 22, dan 29. Meski demikian, Indonesia memutuskan mencabut reservasi tersebut pada 2 Februari 2005."
+    },
+    {
+      "treaty": "Perubahan terhadap Pasal 43 ayat (2) Konvensi tentang Hak-Hak Anak; (Amendment to article 43 (2) of the Convention on the Rights of the Child)",
+      "organization": "PBB",
+      "treaty_date": "12 Desember 1995",
+      "signed": "",
+      "ratification_date": "17 Desember 1998",
+      "ratification_format": "Penerimaan (Acceptance)",
+      "ratification_instrument": "Keppres 65/1998",
+      "reservations": ""
+    },
+    {
+      "treaty": "Protokol Opsional Konvensi Hak-hak Anak Mengenai Keterlibatan Anak Dalam Konflik Bersenjata; (Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflict)",
+      "organization": "PBB",
+      "treaty_date": "25 Mei 2000",
+      "signed": "24 September 2001",
+      "ratification_date": "24 September 2012",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 9/2012",
+      "reservations": "Indonesia menyatakan bahwa usia minimum rekrutmen sukarela untuk menjadi prajurit Tentara Nasional Indonesia (TNI) adalah 18 tahun yang mana sesuai dengan ketentuan UU No. 34 Tahun 2004. Rekrutmen anggota TNI bersifat terbuka serta mensyaratkan bukti akta kelahiran dan persetujuan orang tua atau wali yang sah, termasuk bagi mereka yang telah berusia 18 tahun."
+    },
+    {
+      "treaty": "Protokol Opsional Konvensi Hak-hak Anak Mengenai Penjualan Anak, Prostitusi Anak, dan Pornografi Anak; (Optional Protocol to the Convention on the Rights of the Child on the sale of children, child prostitution and child pornography)",
+      "organization": "PBB",
+      "treaty_date": "25 Mei 2000",
+      "signed": "24 September 2001",
+      "ratification_date": "24 September 2012",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 10/2012",
+      "reservations": ""
+    },
+    {
+      "treaty": "Konvensi International Mengenai Perlindungan Hak-Hak Seluruh Pekerja Migran dan Anggota Keluarganya; (International Convention on the Protection of the Rights of All Migrant Workers and Members of their Families)",
+      "organization": "PBB",
+      "treaty_date": "18 Desember 1990",
+      "signed": "22 September 2004",
+      "ratification_date": "31 Mei 2012",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 6/2012",
+      "reservations": ""
+    },
+    {
+      "treaty": "Konvensi Mengenai Hak-hak Penyandang Disabilitas; (Convention on the Rights of Persons with Disabilities)",
+      "organization": "PBB",
+      "treaty_date": "13 Desember 2006",
+      "signed": "30 Maret 2007",
+      "ratification_date": "30 November 2011",
+      "ratification_format": "Ratifikasi",
+      "ratification_instrument": "UU 19/2011",
+      "reservations": ""
+    },
+    {
+      "treaty": "Konvensi Internasional tentang Perlindungan terhadap Semua Orang dari Tindakan Penghilangan Secara Paksa; (International Convention for the Protection of All Persons from Enforced Disappearance)",
+      "organization": "PBB",
+      "treaty_date": "20 Desember 2006",
+      "signed": "27 September 2010",
+      "ratification_date": "belum disahkan",
+      "ratification_format": "",
+      "ratification_instrument": "",
+      "reservations": ""
+    }
+  ],
+  "meta": {
+    "title": "Perjanjian internasional hak asasi manusia yang diikuti Indonesia - Free Download",
+    "description": "Daftar perjanjian internasional di bidang hak asasi manusia yang diikuti Indonesia, termasuk tanggal penandatanganan, pengesahan, serta deklarasi atau reservasi. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Perjanjian internasional hak asasi manusia yang diikuti Indonesia | ListBase",
+    "seo_description": "Download Perjanjian internasional hak asasi manusia yang diikuti Indonesia — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_perjanjian_internasional_di_bidang_Hak_Asasi_Manusia_dan_lingkungan_hidup_yang_diikuti_Indonesia"
+    ]
+  }
+}

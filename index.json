@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2027-01-02T02:21:36.418Z",
-  "total_datasets": 759,
-  "total_records": 669940,
+  "generated": "2027-01-02T02:21:45.437Z",
+  "total_datasets": 760,
+  "total_records": 669955,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "math",
@@ -9130,6 +9130,35 @@
         "xlsx": {
           "name": "id-pengadilan-tinggi-agama_ID.xlsx",
           "size": 7855
+        }
+      }
+    },
+    {
+      "id": "id-perjanjian-internasional-ham",
+      "name": "Perjanjian internasional hak asasi manusia yang diikuti Indonesia",
+      "category": "law",
+      "record_count": 15,
+      "columns": [
+        "treaty",
+        "organization",
+        "treaty_date",
+        "signed",
+        "ratification_date",
+        "ratification_format",
+        "ratification_instrument",
+        "reservations"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_perjanjian_internasional_di_bidang_Hak_Asasi_Manusia_dan_lingkungan_hidup_yang_diikuti_Indonesia",
+      "updated": "2027-01",
+      "size": 11209,
+      "files": {
+        "csv": {
+          "name": "id-perjanjian-internasional-ham_ID.csv",
+          "size": 5766
+        },
+        "xlsx": {
+          "name": "id-perjanjian-internasional-ham_ID.xlsx",
+          "size": 9185
         }
       }
     },
