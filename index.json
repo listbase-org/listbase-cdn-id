@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2027-01-01T02:30:54.419Z",
-  "total_datasets": 757,
-  "total_records": 669910,
+  "generated": "2027-01-02T02:21:26.783Z",
+  "total_datasets": 758,
+  "total_records": 669918,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2353,6 +2353,32 @@
         "xlsx": {
           "name": "id-satuan-ukuran-temperature_ID.xlsx",
           "size": 7017
+        }
+      }
+    },
+    {
+      "id": "id-spesies-punah-di-indonesia",
+      "name": "Spesies hewan dan tumbuhan yang punah di Indonesia",
+      "category": "environment",
+      "record_count": 8,
+      "columns": [
+        "name",
+        "distribution",
+        "notes",
+        "status",
+        "last_identified"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_spesies_punah_dan_lazarus_di_Indonesia",
+      "updated": "2027-01",
+      "size": 5888,
+      "files": {
+        "csv": {
+          "name": "id-spesies-punah-di-indonesia_ID.csv",
+          "size": 3217
+        },
+        "xlsx": {
+          "name": "id-spesies-punah-di-indonesia_ID.xlsx",
+          "size": 8373
         }
       }
     },

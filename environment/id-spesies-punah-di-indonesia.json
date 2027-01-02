@@ -1,0 +1,107 @@
+{
+  "id": "id-spesies-punah-di-indonesia",
+  "name": "Spesies hewan dan tumbuhan yang punah di Indonesia",
+  "title": "Spesies hewan dan tumbuhan yang punah di Indonesia",
+  "description": "Daftar spesies hewan dan tumbuhan di Indonesia yang tercatat punah atau punah di alam liar, beserta sebaran dan waktu terakhir teridentifikasi.",
+  "category": "environment",
+  "source": "https://id.wikipedia.org/wiki/Daftar_spesies_punah_dan_lazarus_di_Indonesia",
+  "source_url": "https://id.wikipedia.org/wiki/Daftar_spesies_punah_dan_lazarus_di_Indonesia",
+  "updated": "2027-01",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "distribution",
+      "label": "Distribution",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "last_identified",
+      "label": "Last Identified",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Harimau bali (Panthera tigris sondaica) Balinese tiger",
+      "distribution": "Ditemukan diterutama di Bali Barat, di padang rumput, bukit pasir, serta hutan bakau",
+      "notes": "Spesies ini punah karena diburu oleh penjajah Belanda sebagai hiburan dan objek sirkus, masyarakat Bali juga suka memburu karena mereka percaya bagian-bagian tertentu harimau merupakan jimat yang mendatangkan tuah bagi pemiliknya. Sebelumnya harimau Bali memiliki nama ilmiah Panthera tigris balica, tetapi penelitian terbaru pada 2017 menunjukkan bahwa subspesies ini adalah sama dengan subspesies harimau jawa.",
+      "status": "EX",
+      "last_identified": "1930±"
+    },
+    {
+      "name": "Harimau jawa (Panthera tigris sondaica) Javan tiger",
+      "distribution": "Hampir ditemukan di seluruh area hutan dan pegunungan Pulau Jawa, termasuk Banten, Jawa Barat, Yogyakarta dan Jawa Timur",
+      "notes": "Spesies ini punah karena diburu oleh penjajah Belanda sebagai hiburan, sebagian lain juga dibunuh oleh warga lokal karena memangsa ternak dan membunuh warga sekitar.",
+      "status": "EX",
+      "last_identified": "1980±"
+    },
+    {
+      "name": "Pari-kecil jawa (Urolophus javanica) Javan stingaree",
+      "distribution": "Perairan Jakarta",
+      "notes": "Pari-kecil jawa hanya diketahui dan dideskripsikan melalui spesimen betina tunggal yang ditemukan 150 tahun lalu di pasar setempat. Pari ini diduga punah karena penangkapan berlebih dan degradasi ekosistem",
+      "status": "EX",
+      "last_identified": "1864"
+    },
+    {
+      "name": "Trulek jawa (Vanellus macropterus) Javan lapwing",
+      "distribution": "Mendiami rawa-rawa luas seperti stepa di delta sungai dan di belakang bukit pasir pantai di Jawa. Spesies ini secara historis dikenal dari dua daerah di pulau Jawa, satu di barat sepanjang pantai utara dan satu di timur sepanjang pantai selatan.",
+      "notes": "Burung ini terakhir dilihat pada 2001 di hutan Sawangan, Jawa Timur oleh komunitas kehutanan lokal. Burung ini sempat dinyatakan punah pada 1996 oleh IUCN, tetapi pada 2000 dinaikkan menjadi kritis (CR). Pada 2018-2019 IUCN kembali melakukan survei dan menyatakan bahwa spesies ini sangat berkemungkinan punah. Bertahun-tahun tidak lagi ditemukan, burung ini akhirnya resmi dinyatakan punah pada 2026.",
+      "status": "EX",
+      "last_identified": "2001"
+    },
+    {
+      "name": "Udang-kali kaki-halus (Macrobrachium leptodactylus) Slender-fingered river-prawn",
+      "distribution": "Jawa Barat",
+      "notes": "Spesies udang air tawar jni secara luas dianggap telah punah. Spesies ini terakhir diketahui dari spesimen yang dikumpulkan di Jawa, Indonesia, pada tahun 1888.",
+      "status": "EX",
+      "last_identified": "1888"
+    },
+    {
+      "name": "Honje betawi (Etlingera heyneana) Batavian torchginger",
+      "distribution": "Jakarta",
+      "notes": "Pertama kali dideskripsikan oleh Theodoric Valeton di Jakarta, terakhir kali diteliti pada tahun 1921 dan dinyatakan punah pada 2019.",
+      "status": "EX",
+      "last_identified": "1921"
+    },
+    {
+      "name": "Mangga kasturi (Mangifera casturi) Kalimantan musk mango",
+      "distribution": "Banjarmasin, Kalimantan",
+      "notes": "Spesies ini dideskripsikan oleh André Joseph Guillaume Henri Kostermans pada tahun 1993. Spesies ini telah punah di alam liar karena penebangan ilegal, tetapi masih dapat ditemukan di beberapa perkebunan lokal dan koleksi kebun raya.",
+      "status": "EW",
+      "last_identified": "1998"
+    },
+    {
+      "name": "Kapulaga sumatra (Amomum sumatranum) Sumatran cardamom",
+      "distribution": "Sumatra",
+      "notes": "Kapulaga sumatra merupakan tumbuhan geofit berumbi yang tumbuh di bioma tropis basah, Sumatra. Pertama kali dideskripsikan pada 1921 dengan nama ilmiah Elettariopsis sumatrana. Tumbuhan ini kemudian dinyatakan punah di alam liar pada 2020, tetapi masih dapat dijumpai di beberapa kebun lokal dan lembaga konservasi.",
+      "status": "EW",
+      "last_identified": "1921"
+    }
+  ],
+  "meta": {
+    "title": "Spesies hewan dan tumbuhan yang punah di Indonesia - Free Download",
+    "description": "Daftar spesies hewan dan tumbuhan di Indonesia yang tercatat punah atau punah di alam liar, beserta sebaran dan waktu terakhir teridentifikasi. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Spesies hewan dan tumbuhan yang punah di Indonesia | ListBase",
+    "seo_description": "Download Spesies hewan dan tumbuhan yang punah di Indonesia — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://id.wikipedia.org/wiki/Daftar_spesies_punah_dan_lazarus_di_Indonesia"
+    ]
+  }
+}
