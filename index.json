@@ -1,8 +1,8 @@
 {
   "lang": "id",
-  "generated": "2027-01-02T02:21:26.783Z",
-  "total_datasets": 758,
-  "total_records": 669918,
+  "generated": "2027-01-02T02:21:36.418Z",
+  "total_datasets": 759,
+  "total_records": 669940,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -8291,6 +8291,31 @@
         "xlsx": {
           "name": "id-prasasti-nusantara_ID.xlsx",
           "size": 15012
+        }
+      }
+    },
+    {
+      "id": "id-sultan-banten",
+      "name": "Daftar Sultan Banten",
+      "category": "history",
+      "record_count": 22,
+      "columns": [
+        "period",
+        "name",
+        "other_names",
+        "notes"
+      ],
+      "source": "https://id.wikipedia.org/wiki/Daftar_Sultan_Banten",
+      "updated": "2027-01",
+      "size": 6902,
+      "files": {
+        "csv": {
+          "name": "id-sultan-banten_ID.csv",
+          "size": 3716
+        },
+        "xlsx": {
+          "name": "id-sultan-banten_ID.xlsx",
+          "size": 8233
         }
       }
     },
